@@ -1,9 +1,9 @@
 {
- "zebrano": "2026-11-29T14:05:34Z",
+ "zebrano": "2026-11-29T14:21:26Z",
  "kanalow_ok": 31,
  "kanalow_bledy": 3,
  "niepelny": false,
- "wpisow": 415,
+ "wpisow": 429,
  "kanaly": [
   {
    "zrodlo": "BBC News",
@@ -93,9 +93,8 @@
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "url": "https://tvn24.pl/najnowsze.xml",
-   "status": "blad",
-   "wpisow": 0,
-   "komunikat": "HTTPError: HTTP Error 403: Forbidden"
+   "status": "ok",
+   "wpisow": 15
   },
   {
    "zrodlo": "Polsat News",
@@ -129,9 +128,8 @@
    "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
    "url": "https://tvn24.pl/tvnwarszawa/najnowsze.xml",
-   "status": "blad",
-   "wpisow": 0,
-   "komunikat": "HTTPError: HTTP Error 403: Forbidden"
+   "status": "ok",
+   "wpisow": 15
   },
   {
    "zrodlo": "RMF24 Warszawa",
@@ -207,8 +205,9 @@
    "zrodlo": "Dental Tribune",
    "kategoria": "Stomatologia",
    "url": "https://www.dental-tribune.com/feed/",
-   "status": "ok",
-   "wpisow": 1
+   "status": "blad",
+   "wpisow": 0,
+   "komunikat": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "zrodlo": "Dentistry.co.uk",
@@ -221,8 +220,9 @@
    "zrodlo": "Dentonet",
    "kategoria": "Stomatologia",
    "url": "https://dentonet.pl/feed/",
-   "status": "ok",
-   "wpisow": 15
+   "status": "blad",
+   "wpisow": 0,
+   "komunikat": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "zrodlo": "Positive News",
@@ -252,11 +252,31 @@
    "zrodlo": "BBC News",
    "kategoria": "NEWS",
    "region": "world",
+   "tytul": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+   "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-11-29T14:09:46Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:09:46 GMT",
+   "streszczenie": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
    "tytul": "Israeli leadership rivals seek to 'bridge substantial differences' in talks",
    "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
    "opublikowano": "2026-11-29T12:51:56Z",
    "opublikowano_surowe": "Sun, 29 Nov 2026 12:51:56 GMT",
    "streszczenie": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot have met after the former proposed a unity government."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "The Beach Boys co-founder Mike Love dies aged 85",
+   "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-11-29T10:50:34Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 10:50:34 GMT",
+   "streszczenie": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around."
   },
   {
    "zrodlo": "BBC News",
@@ -282,6 +302,16 @@
    "zrodlo": "BBC News",
    "kategoria": "NEWS",
    "region": "world",
+   "tytul": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+   "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-11-29T05:44:25Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 05:44:25 GMT",
+   "streszczenie": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
    "tytul": "Google halts 'illegal construction' of Belgian AI data centre",
    "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
    "opublikowano": "2026-11-29T02:28:05Z",
@@ -297,6 +327,16 @@
    "opublikowano": "2026-11-29T02:17:31Z",
    "opublikowano_surowe": "Sun, 29 Nov 2026 02:17:31 GMT",
    "streszczenie": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+   "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-11-29T02:00:28Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 02:00:28 GMT",
+   "streszczenie": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage."
   },
   {
    "zrodlo": "BBC News",
@@ -359,44 +399,14 @@
    "streszczenie": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers."
   },
   {
-   "zrodlo": "BBC News",
+   "zrodlo": "BBC Europe",
    "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Argentina's bid to stop Falklands oil drilling rejected",
-   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-11-28T18:01:05Z",
-   "opublikowano_surowe": "Sat, 28 Nov 2026 18:01:05 GMT",
-   "streszczenie": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Dozens killed in Myanmar military strikes on wedding venue and school",
-   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-11-28T16:53:20Z",
-   "opublikowano_surowe": "Sat, 28 Nov 2026 16:53:20 GMT",
-   "streszczenie": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-   "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-11-28T16:18:58Z",
-   "opublikowano_surowe": "Sat, 28 Nov 2026 16:18:58 GMT",
-   "streszczenie": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-   "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-11-28T14:10:01Z",
-   "opublikowano_surowe": "Sat, 28 Nov 2026 14:10:01 GMT",
-   "streszczenie": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
+   "region": "europe",
+   "tytul": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+   "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-11-29T14:09:46Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:09:46 GMT",
+   "streszczenie": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality."
   },
   {
    "zrodlo": "BBC Europe",
@@ -407,6 +417,16 @@
    "opublikowano": "2026-11-29T08:41:47Z",
    "opublikowano_surowe": "Sun, 29 Nov 2026 08:41:47 GMT",
    "streszczenie": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power."
+  },
+  {
+   "zrodlo": "BBC Europe",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Polls open in Spanish general election",
+   "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-11-29T08:04:28Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 08:04:28 GMT",
+   "streszczenie": "Millions of Spaniards are set to vote in the snap election, which was called eight months early by the country's prime minister."
   },
   {
    "zrodlo": "BBC Europe",
@@ -437,16 +457,6 @@
    "opublikowano": "2026-11-28T04:13:45Z",
    "opublikowano_surowe": "Sat, 28 Nov 2026 04:13:45 GMT",
    "streszczenie": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
-  },
-  {
-   "zrodlo": "BBC Europe",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Spanish PM and rivals rally supporters in final pitch for votes",
-   "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-11-27T21:55:53Z",
-   "opublikowano_surowe": "Fri, 27 Nov 2026 21:55:53 GMT",
-   "streszczenie": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\"."
   },
   {
    "zrodlo": "BBC Europe",
@@ -537,16 +547,6 @@
    "opublikowano": "2026-11-27T06:11:55Z",
    "opublikowano_surowe": "Fri, 27 Nov 2026 06:11:55 GMT",
    "streszczenie": "Aid for Ukraine was among the disputes as EU members hope to conclude talks by the end of the year."
-  },
-  {
-   "zrodlo": "BBC Europe",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-   "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-11-27T06:09:31Z",
-   "opublikowano_surowe": "Fri, 27 Nov 2026 06:09:31 GMT",
-   "streszczenie": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia."
   },
   {
    "zrodlo": "Guardian Europe",
@@ -702,6 +702,66 @@
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
+   "tytul": "Almost 25% of Tory voters will back Labour to block Reform, survey finds",
+   "url": "https://www.theguardian.com/politics/2026/nov/29/tory-voters-will-back-labour-to-block-reform-survey-finds",
+   "opublikowano": "2026-11-29T14:03:55Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:03:55 GMT",
+   "streszczenie": "Compass report argues Burnham can unite a highly volatile electorate with ‘shared progressive vision’ Nearly a quarter of Conservative voters are willing to switch to Labour to block Reform UK, according to a study that shows how important tactical voting is expected to be at the next election. The survey by the leftwing group Compass shows 22% of Tory voters say they would vote Labour in a two-way marginal seat against Nigel Farage’s party, potentially providing a decisive advantage to the present government at the next election. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
+   "opublikowano": "2026-11-29T14:00:14Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:00:14 GMT",
+   "streszczenie": "Although Labor may overtake them as counting progresses, Greens currently have secured more seats in the state’s lower house Live votes tracker, map and seat counts Get our daily political email , free app or daily news podcast For a moment, it seemed the political landscape of Victoria had flipped on its head. As an outgoing Labor MP suggested chaining themselves to public infrastructure as an activist, the Greens started thinking seriously about the opposition leader’s office. After suffering one of the worst election defeats in more than a century, Victorian Labor is now facing the “humilia"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
+   "opublikowano": "2026-11-29T14:00:14Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:00:14 GMT",
+   "streszczenie": "Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese government Beleaguered federal Liberals say Jess Wilson’s victory in Victoria provides a playbook for Angus Taylor at the next election, insisting a relentless focus on voters’ economic concerns and party competence is required to challenge a Labor party severely wounded. Just as the Albanese government sought to come to terms with a historic drubbing by voters in Victoria at the weekend, Coalition frontbenchers said they could harness voters’ anger at high inflati"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+   "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+   "opublikowano": "2026-11-29T14:00:13Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:00:13 GMT",
+   "streszczenie": "Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of Katherine Get our daily political email , free app or daily news podcast New alliances are being formed between cattle farmers, traditional owners and other residents in the Northern Territory, an environment group has said, amid fears the territory will become a dumping ground for datacentres. In July the NT’s business minister, Robyn Cahill, went viral in a clip where she claimed the territory’s groundwater needed to be used by datacentres to prevent the Ear"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Christmas comes earlier as more Britons order trees and party food in November",
+   "url": "https://www.theguardian.com/business/2026/nov/29/christmas-earlier-order-trees-party-food-november",
+   "opublikowano": "2026-11-29T14:00:12Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:00:12 GMT",
+   "streszczenie": "RHS Christmas tree purchases up 70% compared with 2024 in first week of sales, while mince pies also popular It may feel like Christmas comes earlier every year but in 2026 it actually has – with mince pies flying off the shelves, record sales of Christmas trees in November, and people streaming festive tunes earlier than ever before. During the first week of sales at Royal Horticultural Society (RHS) plant centres, purchases of Christmas trees were up 70.5% compared with 2024. Sales rose by 31.6% compared with the same period last year, after a 29.5% increase in 2025. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "‘Big bang’ reform of UK electricity prices needed to revive industry, firms say",
+   "url": "https://www.theguardian.com/business/2026/nov/29/big-bang-reform-electricity-pricing-reindustrialisation-drive-uk-manufacturers",
+   "opublikowano": "2026-11-29T14:00:12Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:00:12 GMT",
+   "streszczenie": "Lobby group Made UK says bringing down cost will be one of first tests of Burnham’s reindustrialisation drive in 10-year plan Britain’s manufacturers are calling for a “big bang” reform of electricity prices, claiming it would reduce inflation and increase economic growth, as well as cutting bills for industry. Modelling commissioned by the lobby group Make UK suggests that moving policy costs, including the cost of the electricity grid, off bills and on to general taxation would knock £350 off the average household bill and save £500,000 a year for a medium-sized manufacturer. Continue readin"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
    "tytul": "Economic boost of UK-EU reset may be half the figure forecast, Deutsche Bank says",
    "url": "https://www.theguardian.com/politics/2026/nov/29/uk-eu-reset-half-economic-benefit-claimed-deutsche-bank",
    "opublikowano": "2026-11-29T13:16:20Z",
@@ -762,26 +822,6 @@
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Are Britain’s railways becoming less safe?",
-   "url": "https://www.theguardian.com/business/2026/nov/29/are-britains-railways-becoming-less-safe-rail-derailments",
-   "opublikowano": "2026-11-29T12:00:08Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 12:00:08 GMT",
-   "streszczenie": "After derailments, a rise in assaults and worrying summer heat, a regulator admits there are ‘lots of things that keep me awake’ One remarkable feat of transport systems is making passengers all but forget, whether crossing the air bridge for a flight or stepping through the sliding doors for a tube journey, that they are trusting their lives to thousands of tonnes of speeding metal. It might have felt barely imaginable to rail passengers that, for example, the 14.24 London to Eastbourne service could come off the tracks – until in August, the carriages overturned near Lewes . And then another"
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-   "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-   "opublikowano": "2026-11-29T11:15:05Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 11:15:05 GMT",
-   "streszczenie": "Lucy Powell refuses to speculate on whether Russia may be behind attack as millions remain unable to access services Department for Work and Pensions confirms cyber-attack on its systems UK politics live – latest updates Cyber-attacks on UK government departments could become more frequent, a cabinet minister has said, as millions of people remain unable to access online pensions and benefits services. Lucy Powell, the education secretary, refused to speculate on whether Russia could be behind the attack and was unable to say when the Department for Work and Pensions online system would be res"
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
    "tytul": "Who will reap the riches of the AI Gilded Age?",
    "url": "https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality",
    "opublikowano": "2026-11-29T11:00:07Z",
@@ -802,51 +842,11 @@
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Channel 4’s decision to platform Huw Edwards ‘disappointing’, Lucy Powell says",
-   "url": "https://www.theguardian.com/media/2026/nov/29/channel-4-huw-edwards-documentary-lucy-powell",
-   "opublikowano": "2026-11-29T10:59:44Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 10:59:44 GMT",
-   "streszczenie": "Education secretary speaks as child sexual abuse survivors call for channel to pull documentary UK politics live – latest updates Channel 4’s decision to give Huw Edwards a platform is “deeply disappointing”, the education secretary has said, as survivors of sexual abuse called on the broadcaster to cancel plans to air the documentary. Lucy Powell said she would not be watching the documentary and that the public had “heard enough” from Edwards, especially given victims of sexual abuse were not given the same powerful platforms. Continue reading..."
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
    "tytul": "Spain voting in election that could put far right in power for first time since Franco",
    "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
    "opublikowano": "2026-11-29T10:34:59Z",
    "opublikowano_surowe": "Sun, 29 Nov 2026 10:34:59 GMT",
    "streszczenie": "Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox Spaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco Franco in 1975. Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had proposed to address the countr"
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
-   "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
-   "opublikowano": "2026-11-29T10:00:06Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 10:00:06 GMT",
-   "streszczenie": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to “legitimise” its aggression. Speaking to the Guardian, Estonia’s prime minister, Kristen Michal, said he was optimistic the EU would stop Russians from taking part in sports competitions under their national flag and symbols. Continue reading..."
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "‘Historic moment’ as Europe to decide on continent’s first human space programme",
-   "url": "https://www.theguardian.com/science/2026/nov/29/europe-continents-first-human-space-programme-esa-nasa",
-   "opublikowano": "2026-11-29T07:00:03Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 07:00:03 GMT",
-   "streszczenie": "Ministers will vote on €10bn space project in hopes of ending reliance on US to get astronauts into space European leaders are to make a historic decision on whether to launch the continent’s first human space-flight programme. Ministers will meet in Rome on 15 December to decide whether to give the green light to a programme that will ultimately cost €10bn (£8.4bn) and aim to cut Europe’s dependence on the US for getting astronauts into space. Continue reading..."
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
-   "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
-   "opublikowano": "2026-11-29T06:39:26Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 06:39:26 GMT",
-   "streszczenie": "Full report: Victorian Coalition wins majority government as Labor suffers historic defeat Victoria election live results: votes tracker, map and seat counts ‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making Election winners and losers – in pictures See all of our Victorian state election coverage Get our daily political email , free app or daily news podcast Ellen Sandell, the leader of the Victorian Greens, said the result was “quite extraordinary”, "
   },
   {
    "zrodlo": "Al Jazeera",
@@ -1252,6 +1252,36 @@
    "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
+   "tytul": "Spanish election dominated by housing issues and potential far-right gains",
+   "url": "https://www.france24.com/en/spanish-election-dominated-by-housing-issues-and-potential-far-right-gains",
+   "opublikowano": "2026-11-29T14:10:19Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:10:19 GMT",
+   "streszczenie": "Javier Martínez Cantó, political scientist working on comparative political institutions at the Institute of Public Goods and Policies in Madrid, is our guest."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Mike Love, a founding member of the Beach Boys, has died at 85",
+   "url": "https://www.france24.com/en/mike-love-a-founding-member-of-the-beach-boys-has-died-at-85",
+   "opublikowano": "2026-11-29T14:07:08Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:07:08 GMT",
+   "streszczenie": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died. He was 85."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Spain's PM Pedro Sanchez urges voter surge as right eyes power",
+   "url": "https://www.france24.com/en/spain-s-sanchez-urges-voter-surge-as-right-eyes-power",
+   "opublikowano": "2026-11-29T14:02:34Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:02:34 GMT",
+   "streszczenie": "Sarah Morris, our correspondent in Madrid, has more."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
    "tytul": "🔴 Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
    "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
    "opublikowano": "2026-11-29T12:47:31Z",
@@ -1369,34 +1399,14 @@
    "streszczenie": "From world-wide marches protesting violence against women to fresh Houthi strikes on Saudi oil refineries, a Jensen Huang lookalike contest in Canada and New York’s Thanksgiving Day Parade, FRANCE 24 looks back at some of the week’s most striking images."
   },
   {
-   "zrodlo": "France 24",
+   "zrodlo": "Politico Europe",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "The unlikely hobby bringing young people back into nature",
-   "url": "https://www.france24.com/en/europe/20261129-the-unlikely-hobby-bringing-young-people-back-into-nature",
-   "opublikowano": "2026-11-29T08:50:13Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 08:50:13 GMT",
-   "streszczenie": "Foraging is cool again. More and more young people are seeking out edible wild plants across Europe, and many are sharing their journey on social media. ENTR went to Italy to meet a young biologist who has made foraging the centre of her life."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "🔴 Polls open in election that could see Spain's far right enter government",
-   "url": "https://www.france24.com/en/europe/20261129-spain-votes-in-election-that-could-see-far-right-vox-act-as-kingmakers",
-   "opublikowano": "2026-11-29T08:16:20Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 08:16:20 GMT",
-   "streszczenie": ""
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Israel's Eisenkot ends Netanyahu talks without deal, leaves door open for Likud to join govt",
-   "url": "https://www.france24.com/en/middle-east/20261129-israel-leadership-rivals-netanyahu-and-eisenkot-meet-for-coalition-talks",
-   "opublikowano": "2026-11-29T07:41:15Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 07:41:15 GMT",
-   "streszczenie": "Israeli opposition leader Gadi Eisenkot on Sunday ended coalition talks with caretaker Prime Minister Benjamin Netanyahu, instead focusing on trying to form a government with parties of his own bloc. Neither man's political bloc won a clear majority in the October parliamentary elections."
+   "tytul": "Google halts Belgian data center construction amid permit dispute",
+   "url": "https://www.politico.eu/article/google-halts-belgian-data-center-construction-amid-permit-dispute/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "opublikowano": "2026-11-29T14:08:17Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:08:17 +0000",
+   "streszczenie": "Regional authorities have accused the U.S. tech giant of illegal construction on its Walloon data center."
   },
   {
    "zrodlo": "Politico Europe",
@@ -1487,16 +1497,6 @@
    "opublikowano": "2026-11-27T20:10:58Z",
    "opublikowano_surowe": "Fri, 27 Nov 2026 20:10:58 +0000",
    "streszczenie": "A lawmaker in Kyiv called for the U.S. president's son-in-law to be replaced as peace envoy, while a German MEP said he is repeating \"pure Kremlin propaganda.\""
-  },
-  {
-   "zrodlo": "Politico Europe",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "We’d be ‘stupid’ not to: Poland defends $300M military AI deal with Palantir",
-   "url": "https://www.politico.eu/article/wed-be-stupid-not-to-poland-defends-300m-military-ai-deal-with-palantir/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "opublikowano": "2026-11-27T14:41:55Z",
-   "opublikowano_surowe": "Fri, 27 Nov 2026 14:41:55 +0000",
-   "streszczenie": "Poland's defense minister said it would be “wrong” not to use the software, despite concerns over reliance on American technology."
   },
   {
    "zrodlo": "Euronews",
@@ -1802,6 +1802,16 @@
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
+   "tytul": "Rosyjskie okręty zniknęły z radarów na Morzu Śródziemnym",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-rosyjskie-okrety-zniknely-z-radarow-na-morzu-srodziemnym,nIdn,1028166",
+   "opublikowano": "2026-11-29T14:14:00Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 15:14:00 +0100",
+   "streszczenie": "Rosyjskie okręty zniknęły z radarów na Morzu Śródziemnym"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
    "tytul": "Weto prezydenta do zmian podatkowych. Naszym gościem będzie Wojciech Balczun",
    "url": "https://www.rmf24.pl/rozmowy/poranna-rozmowa/news-weto-prezydenta-do-zmian-podatkowych-naszym-gosciem-bedzie-w,nIdn,1028169",
    "opublikowano": "2026-11-29T13:41:00Z",
@@ -1939,14 +1949,164 @@
    "streszczenie": "Potężny pożar hali w Radomiu. Strażacy walczyli z ogniem kilka godzin"
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Marzysz o karierze w motorsporcie? Przyjdź na „Mikołajki z Miko Marczykiem”!",
-   "url": "https://www.rmf24.pl/regiony/lodz/news-marzysz-o-karierze-w-motorsporcie-przyjdz-na-mikolajki-z-mik,nIdn,1028114",
-   "opublikowano": "2026-11-29T08:00:00Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 09:00:00 +0100",
-   "streszczenie": "Marzysz o karierze w motorsporcie? Przyjdź na „Mikołajki z Miko Marczykiem”!"
+   "tytul": "W mieszkaniu znalezionego nieprzytomnego mężczyznę z ranami kłutymi",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/plock-nieprzytomny-mezczyzna-z-ranami-klutymi-st9363695?source=rss",
+   "opublikowano": "2026-11-29T14:07:16Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:07:16 GMT",
+   "streszczenie": "W mieszkaniu w Płocku policjanci znaleźli nieprzytomnego mężczyznę z ranami kłutymi. Zatrzymali 25-latka i 31-latka, podejrzanych o usiłowanie zabójstwa i pobicie."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Huti grożą odwetem. Na celowniku strategiczne miasto",
+   "url": "https://tvn24.pl/biznes/ze-swiata/jemenscy-huti-groza-atakami-na-porty-arabii-saudyjskiej-to-odwet-za-ataki-saudyjskie-na-terminal-paliwowy-st9363696?source=rss",
+   "opublikowano": "2026-11-29T13:36:54Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 13:36:54 GMT",
+   "streszczenie": "Sprzymierzeni z Iranem jemeńscy rebelianci Huti zagrozili w niedzielę, że zaatakują porty Arabii Saudyjskiej nad Morzem Czerwonym, w tym Dżuddę - drugie największe miasto w królestwie. Bojownicy chcą odwetu za saudyjski atak na duży terminal paliwowy na kontrolowanym przez nich terytorium w zachodniej części Jemenu."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Załamanie pogody w Grecji. Woda zalała domy, wiatr wstrzymał promy",
+   "url": "https://tvn24.pl/tvnmeteo/swiat/zalamanie-pogody-w-grecji-burza-argos-woda-zalala-domy-wiatr-wstrzymal-promy-st9363449?source=rss",
+   "opublikowano": "2026-11-29T13:36:08Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 13:36:08 GMT",
+   "streszczenie": "W Grecję uderzyła burza Argos. Przyniosła ze sobą ulewy, które doprowadziły do podtopień i osuwisk, a także silny wiatr, który zakłócił ruch promów. Na północy kraju spadł śnieg, a miejscami zrobiło się naprawdę biało."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "17-latek rozpylił w sklepie śmierdzącą substancję. Zapłaci matka",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/garwolin-nastolatek-rozpylil-w-sklepie-substancje-tlumaczyl-ze-byl-to-challenge-st9363527?source=rss",
+   "opublikowano": "2026-11-29T13:08:55Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 13:08:55 GMT",
+   "streszczenie": "W sklepie w Garwolinie (Mazowieckie) 17-latek rozpylił substancję o bardzo intensywnym zapachu. Teraz odpowie za swoje zachowanie. Policja przestrzega przed internetowymi challenge'ami."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Dziewczynka wyszła z domu bez butów i w piżamie. Matka spała",
+   "url": "https://tvn24.pl/szczecin/swinoujscie-mala-dziewczynka-wyszla-z-domu-bez-butow-i-w-pizamie-matka-spala-w-mieszkaniu-st9363498?source=rss",
+   "opublikowano": "2026-11-29T13:01:22Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 13:01:22 GMT",
+   "streszczenie": "W Świnoujściu półtoraroczna dziewczynka bez butów i w piżamie znalazła się na ulicy. Zauważyli ją przypadkowi przechodnie i zaopiekowali się przyjazdu policji. Funkcjonariusze odnaleźli matkę dziecka i jego 10-miesięczną siostrę. Obie spały w mieszkaniu."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Koło odpadło z ciężarówki. Auto osobowe dachowało",
+   "url": "https://tvn24.pl/lodz/pyrzowice-kolo-odpadlo-z-ciezarowki-i-doprowadzilo-do-dachowania-na-a1-policja-szuka-kierowcy-st9363495?source=rss",
+   "opublikowano": "2026-11-29T12:41:49Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 12:41:49 GMT",
+   "streszczenie": "Koło zapasowe, które prawdopodobnie odpadło od samochodu ciężarowego, doprowadziło do groźnego zdarzenia na autostradzie A1 w rejonie Pyrzowic (woj. łódzkie). Dachował samochód osobowy, którym podróżowała 32-latka. Policja szuka kierowcy ciężarówki i apeluje do świadków o pomoc."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Chiny nie muszą nic robić. Ameryka rozpadnie się sama",
+   "url": "https://tvn24.pl/swiat/usa-jak-starozytny-rzym-rozmowa-z-historykiem-edwardem-j-wattsem-st9349912?source=rss",
+   "opublikowano": "2026-11-29T12:38:24Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 12:38:24 GMT",
+   "streszczenie": "Amerykanie są wściekli, nie czują, że politycy ich słuchają. Chcą zmian. Tak jak we Francji czy we Włoszech, a nawet wcześniej na Węgrzech. Dlatego tak wiele osób, które w 2024 roku głosowały na Trumpa, w 2026 roku zagłosowało na demokratów - komentuje w rozmowie z Jackiem Tacikiem Edward J. Watts, historyk z Uniwersytetu Kalifornijskiego."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Zmiany dla samochodów hybrydowych. KE proponuje nowy termin",
+   "url": "https://tvn24.pl/biznes/ze-swiata/nowe-zasady-obliczania-emisji-co2-dla-producentow-samochodow-hybrydowych-komisja-europejska-proponuje-odroczenie-st9363401?source=rss",
+   "opublikowano": "2026-11-29T12:38:02Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 12:38:02 GMT",
+   "streszczenie": "Komisja Europejska zamierza odroczyć nowe zasady obliczania emisji CO2 przez niektóre samochody hybrydowe ładowane z gniazdka do 1 stycznia 2030 roku. Chodzi o pojazdy, które mogą przejechać co najmniej 80 kilometrów wyłącznie na napędzie elektrycznym."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Hiszpańska partia Vox \"jest bardzo zachowawcza w krytyce Rosji\"",
+   "url": "https://tvn24.pl/swiat/przedterminowe-wybory-w-hiszpanii-pawel-szadkowski-o-ewentualnej-koalicji-i-stosunku-partii-vox-wobec-rosji-st9363317?source=rss",
+   "opublikowano": "2026-11-29T12:36:15Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 12:36:15 GMT",
+   "streszczenie": "Kiedy wybuchła wojna w Ukrainie, rząd Pedra Sancheza jednoznacznie potępił atak Rosji. Skrajnie prawicowa partia Vox jest bardzo zachowawcza w krytyce tego kraju - mówił w \"Podcaście o zagranicy\" w TVN24+ dr Paweł Szadkowski z Wydziału Stosunków Międzynarodowych Uniwersytetu w Białymstoku."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Potężne fale podmywały wybrzeże. Ewakuowano kilkanaście budynków",
+   "url": "https://tvn24.pl/tvnmeteo/swiat/usa-fale-niszcza-kalifornijskie-wybrzeze-ewakuowano-kilkanascie-budynkow-st9363309?source=rss",
+   "opublikowano": "2026-11-29T12:35:10Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 12:35:10 GMT",
+   "streszczenie": "Wysokie fale uderzają w kalifornijskie wybrzeże. Mieszkańcy kilkunastu budynków zostali ewakuowani i prawdopodobnie nie będą mogli wrócić do swoich domów. Co gorsza, nad stan nadciągają burze niosące kolejne zagrożenie."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Dramat mieszkańców. Inspektor domaga się wyprowadzki \"w trybie natychmiastowym\"",
+   "url": "https://tvn24.pl/kujawsko-pomorskie/ciechocinek-dramat-wielu-rodzin-moga-zostac-bez-dachu-nad-glowa-gdzie-mamy-sie-wyniesc-st9321431?source=rss",
+   "opublikowano": "2026-11-29T12:26:45Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 12:26:45 GMT",
+   "streszczenie": "Mieszkańcy trzech kamienic w Ciechocinku (woj. kujawsko-pomorskie) mogą zostać bez dachu nad głową. Do 30 października mieli opuścić mieszkania, zapowiedziano odcięcie dostępu do mediów. Na razie udało się kupić trochę czasu."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "\"Obiecał, że będzie prezydentem milionów Polaków, a jest prezydentem milionerów\". Komentują weto do zmian w podatkach",
+   "url": "https://tvn24.pl/polska/prezydent-karol-nawrocki-zawetowal-ustawe-dotyczaca-zmian-w-podatkach-komentarze-politykow-st9363284?source=rss",
+   "opublikowano": "2026-11-29T12:07:11Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 12:07:11 GMT",
+   "streszczenie": "Karol Nawrocki jest prezydentem, który ma sprawiać, że bogaci będą jeszcze bogatsi, a najbiedniejsi będą biedowali - ocenił w \"Kawie na ławę\" europoseł Lewicy Robert Biedroń, komentując weto prezydenta do zmian w podatkach. Piotr Zgorzelski (PSL) zauważył, że decyzja Nawrockiego dotknie \"bardzo istotną grupę społeczną\", czemu oponowała europosłanka PiS Anna Zalewska."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "\"Ksiądz z osiedla\" ukarany i wydalony z domu zakonnego",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-ksiadz-z-osiedla-zostal-ukarany-suspensa-i-wydalony-z-domu-zakonnego-zamierza-sie-odwolac-st9363365?source=rss",
+   "opublikowano": "2026-11-29T11:39:58Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 11:39:58 GMT",
+   "streszczenie": "Ksiądz Rafał Główczyński, znany jako \"Ksiądz z osiedla\", został ukarany suspensą i wydalony z domu zakonnego. Oznacza to, że duchowny nie może sprawować sakramentów, w tym spowiadać ani odprawiać mszy. \"Jestem księdzem, który chciał coś dla ludzi zrobić, parę rzeczy mi się udało i chyba to zaczęło przeszkadzać\" - ocenił."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Pogoda na 16 dni: grudzień pod dyktando zimna i mrozu",
+   "url": "https://tvn24.pl/tvnmeteo/prognoza/pogoda-na-16-dni-grudzien-pod-dyktando-zimna-i-mrozu-prognoza-dlugoterminowa-tomasza-wasilewskiego-st9363340?source=rss",
+   "opublikowano": "2026-11-29T11:30:33Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 11:30:33 GMT",
+   "streszczenie": "Czekają nas tygodnie mroźnej pogody z krótkimi przerwami na ocieplenie. Ile stopni zobaczymy na termometrach? Sprawdź w autorskiej długoterminowej prognozie pogody Tomasza Wasilewskiego na 16 dni."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Kreml szuka pieniędzy. Na celowniku rosyjscy oligarchowie",
+   "url": "https://tvn24.pl/biznes/ze-swiata/koszty-wojny-w-ukrainie-rosna-kreml-szuka-pieniedzy-na-celowniku-rosyjscy-oligarchowie-st9363315?source=rss",
+   "opublikowano": "2026-11-29T11:20:36Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 11:20:36 GMT",
+   "streszczenie": "Rosnące koszty wojny przeciwko Ukrainie sprawiają, że rosyjskie władze coraz częściej nacjonalizują aktywa nie tylko zagranicznych firm, ale również rodzimych oligarchów. Na celowniku znaleźli się nawet sojusznicy reżimu Władimira Putina - donosi \"Wall Street Journal\"."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Zostały godziny do ataku zimy. Temperatura nawet do -20 stopni",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/zostaly-godziny-do-ataku-zimy-temperatura-nawet-do-20-stopni/",
+   "opublikowano": "2026-11-29T14:04:00Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 15:04:00 +0100",
+   "streszczenie": "Silne podmuchy wiatru sięgające 80 km/h i zamiecie śnieżne, do tego temperatura wynosząca nawet 20 stopni poniżej zera - to prognoza pogody dla południowej Polski na noc z niedzieli na poniedziałek. Instytut Meteorologii i Gospodarki Wodnej wydał ostrzeżenia pierwszego stopnia dla kilku województw."
   },
   {
    "zrodlo": "Polsat News",
@@ -2087,16 +2247,6 @@
    "opublikowano": "2026-11-29T07:01:00Z",
    "opublikowano_surowe": "Sun, 29 Nov 2026 08:01:00 +0100",
    "streszczenie": "W miejscowości Niskie Wielkie niedaleko Przasnysza doszło do tragicznego wypadku. Służby walczyły o życie 24-latka, który poruszał się quadem po jednej z gminnych dróg. Mimo udzielonej na miejscu pomocy mężczyzna zmarł."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Krzysztof Gawkowski w \"Politycznym WF-ie z gościem\". Oglądaj od 11:00",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-11-29/krzysztof-gawkowski-w-politycznym-wf-ie-z-gosciem-ogladaj-od-1100/",
-   "opublikowano": "2026-11-29T06:56:00Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 07:56:00 +0100",
-   "streszczenie": "Czy uda się w Polsce uregulować działalność wielkich platform internetowych? Można napisać książkę o AI... bez użycia AI? Dlaczego jesteśmy na cyfrowej wojnie z Rosją? Odpowiedź na te pytania w nowym Politycznym WF-ie z gościem. Marcin Fijołek i Marek Tejchman porozmawiają z wicepremierem, ministrem cyfryzacji Krzysztofem Gawkowskim."
   },
   {
    "zrodlo": "Onet Wiadomości",
@@ -2252,6 +2402,16 @@
    "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
+   "tytul": "Nerwowo na granicy, Rosjanom kończy się czas. \"To po prostu koszmar\"",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-nerwowo-na-granicy-rosjanom-konczy-sie-czas-to-po-prostu-kos,nId,23580722",
+   "opublikowano": "2026-11-29T14:03:55Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:03:55 GMT",
+   "streszczenie": "Długie kolejki, oczekiwanie pod gołym niebem i szczegółowe kontrole graniczne. Rosjanie próbują przedostać się do Estonii przed zapowiedzianym zamknięciem przejść. - To po prostu koszmar. To nie jest normalne - skarżą się podróżni na nagraniach rozpowszechnianych przez media. Tymczasem estońskie służby potwierdzają wzrost ruchu na granicy."
+  },
+  {
+   "zrodlo": "Interia Fakty",
+   "kategoria": "NEWS",
+   "region": "poland",
    "tytul": "Sąd zdecydował w sprawie protestu przed TK. Korwin-Piotrowska zapowiada",
    "url": "https://wydarzenia.interia.pl/kraj/news-sad-zdecydowal-w-sprawie-protestu-przed-tk-korwin-piotrowska,nId,23580710",
    "opublikowano": "2026-11-29T13:22:16Z",
@@ -2389,14 +2549,14 @@
    "streszczenie": "Mieszkańcy fińskiej wyspy Pellinge coraz bardziej obawiają się wojny - donosi agencja AFP. Niedawno ukraiński dron uderzyły w jej pobliżu w rosyjski statek towarowy, wywołując pożar. - W powietrzu czuć napięcie - mówi jeden z rozmówców agencji. Powodów do obaw Finowie mają więcej. - To tylko kwestia czasu - usłyszeli dziennikarze."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Meloni wściekła po ataku Ukrainy, wypływają kulisy rozmowy. \"Mam tego dość\"",
-   "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-meloni-wsciekla-po-ataku-ukraincow-wyplywaja-kulisy-rozmowy,nId,23580623",
-   "opublikowano": "2026-11-29T07:14:31Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 07:14:31 GMT",
-   "streszczenie": "Giorgia Meloni miała być wściekła po ukraińskim ataku na rosyjskie okręty w Libii. Włoskie media ujawniają nowe zakulisowe informacje. Emocji nie brakowało jeszcze przed połączeniem z Zełenskim, gdy włoska premier miała rzec, że \"ma już tego naprawdę dość\". Prezydent Ukrainy musiał Meloni przepraszać - opisują gazety. Po rozmowie Rzym wydał stanowczy komunikat."
+   "tytul": "Wejście do Trybunału Konstytucyjnego. Korwin-Piotrowska chce otworzyć TK dla obywateli",
+   "url": "https://www.rp.pl/sady-i-trybunaly/art45559021-wejscie-do-trybunalu-konstytucyjnego-korwin-piotrowska-chce-otworzyc-tk-dla-obywateli",
+   "opublikowano": "2026-11-29T14:20:00Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 15:20:00 +0100",
+   "streszczenie": "Kierująca pracami TK sędzia Anna Korwin-Piotrowska przekazała, że podejmowane będą działania mające na celu umożliwienie obywatelom wchodzenie do budynku Trybunału Konstytucyjnego. Chodzi przede wszystkim o możliwość swobodnego składania skarg konstytucyjnych."
   },
   {
    "zrodlo": "Rzeczpospolita",
@@ -2539,14 +2699,154 @@
    "streszczenie": "Mike Love, współzałożyciel i jeden z wokalistów The Beach Boys, zmarł w wieku 85 lat. Był jedynym muzykiem, który występował w legendarnej kalifornijskiej grupie nieprzerwanie od jej powstania w 1961 r. Z pierwotnego składu zespołu, który śpiewał o surfingu, samochodach i dziewczynach, przy życiu pozostał już tylko Al Jardine."
   },
   {
-   "zrodlo": "Rzeczpospolita",
+   "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Jan Maciejewski: Pochwała wstydu",
-   "url": "https://www.rp.pl/krotkie-formy/art45554311-jan-maciejewski-pochwala-wstydu",
-   "opublikowano": "2026-11-29T08:02:00Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 09:02:00 +0100",
-   "streszczenie": "Nie ma większego nieszczęścia na tym świecie niż nie ponieść kary za swoje winy."
+   "region": "warsaw",
+   "tytul": "W mieszkaniu znalezionego nieprzytomnego mężczyznę z ranami kłutymi",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/plock-nieprzytomny-mezczyzna-z-ranami-klutymi-st9363695?source=rss",
+   "opublikowano": "2026-11-29T14:07:16Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 14:07:16 GMT",
+   "streszczenie": "W mieszkaniu w Płocku policjanci znaleźli nieprzytomnego mężczyznę z ranami kłutymi. Zatrzymali 25-latka i 31-latka, podejrzanych o usiłowanie zabójstwa i pobicie."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "17-latek rozpylił w sklepie śmierdzącą substancję. Zapłaci matka",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/garwolin-nastolatek-rozpylil-w-sklepie-substancje-tlumaczyl-ze-byl-to-challenge-st9363527?source=rss",
+   "opublikowano": "2026-11-29T13:08:55Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 13:08:55 GMT",
+   "streszczenie": "W sklepie w Garwolinie (Mazowieckie) 17-latek rozpylił substancję o bardzo intensywnym zapachu. Teraz odpowie za swoje zachowanie. Policja przestrzega przed internetowymi challenge'ami."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "\"Ksiądz z osiedla\" ukarany i wydalony z domu zakonnego",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-ksiadz-z-osiedla-zostal-ukarany-suspensa-i-wydalony-z-domu-zakonnego-zamierza-sie-odwolac-st9363365?source=rss",
+   "opublikowano": "2026-11-29T11:39:58Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 11:39:58 GMT",
+   "streszczenie": "Ksiądz Rafał Główczyński, znany jako \"Ksiądz z osiedla\", został ukarany suspensą i wydalony z domu zakonnego. Oznacza to, że duchowny nie może sprawować sakramentów, w tym spowiadać ani odprawiać mszy. \"Jestem księdzem, który chciał coś dla ludzi zrobić, parę rzeczy mi się udało i chyba to zaczęło przeszkadzać\" - ocenił."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Odpowiedzą za kradzież przenośnych toalet",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/lipsko-ukradli-przenosne-toalety-zostali-zatrzymani-i-uslyszeli-zarzuty-st9363267?source=rss",
+   "opublikowano": "2026-11-29T11:09:11Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 11:09:11 GMT",
+   "streszczenie": "Ona czekała w busie, on ładował na auto przenośne toalety. 52-letni mężczyzna oraz jego 28-letnia partnerka zostali zatrzymani i usłyszeli zarzuty."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Zwężą jezdnię, zlikwidują przejście dla pieszych. Prace na Żelaznej",
+   "url": "https://tvn24.pl/tvnwarszawa/wola/warszawa-zweza-zelazna-zlikwiduja-przejscie-dla-pieszych-mapa-st9362768?source=rss",
+   "opublikowano": "2026-11-29T09:02:38Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 09:02:38 GMT",
+   "streszczenie": "Przebudowa skrzyżowania Żelaznej z Twardą i Złotą wkracza w kolejny etap. Żelazna zostanie zwężona. Wcześniej został zamknięty fragment Twardej."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Dym i ogień wychodził przez okna. Kilka osób trafiło do szpitala",
+   "url": "https://tvn24.pl/tvnwarszawa/bielany/warszawa-pozar-w-bloku-na-bielanach-kilka-osob-trafilo-do-szpitala-st9363177?source=rss",
+   "opublikowano": "2026-11-29T08:51:48Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 08:51:48 GMT",
+   "streszczenie": "Pożar w mieszkaniu na warszawskich Bielanach. Strażacy ewakuowali z budynku 27 osób, jedną po drabinie. Sześć osób z objawami podtrucia dymem trafiło do szpitala."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Wóz strażacki w rowie po zderzeniu z autem osobowym",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/stare-faszczyce-zderzenie-wozu-strazackiego-i-auta-osobowego-st9363188?source=rss",
+   "opublikowano": "2026-11-29T08:37:08Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 08:37:08 GMT",
+   "streszczenie": "Auto osobowe i wóz strażacki zderzyły pod Błoniem (Mazowieckie). Oba pojazdy zjechały do rowu. Policja ustaliła, jak doszło do kolizji."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Zatrzymano mężczyznę z przedmiotem przypominającym broń. Chodził po galerii handlowej",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/siedlce-zatrzymano-mezczyzne-z-przedmiotem-przypominajacym-bron-chodzil-po-galerii-handlowej-st9362941?source=rss",
+   "opublikowano": "2026-11-28T19:46:54Z",
+   "opublikowano_surowe": "Sat, 28 Nov 2026 19:46:54 GMT",
+   "streszczenie": "W Siedlcach na Mazowszu policja zatrzymała mężczyznę, który chodził po galerii handlowej z przedmiotem przypominającym broń. Badanie wykazało, że miał ponad 2 promile alkoholu w organizmie."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Trzaskowski: Tysiąc złotych. Na tyle wyceniono próbę skłócenia Polaków z Ukraińcami",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-prezydent-warszawy-rafal-trzaskowski-odniosl-sie-do-zbezczeszczenia-pomnikow-bohaterow-getta-zolnierzy-wojska-polskiego-i-ofiar-wolynia-st9362711?source=rss",
+   "opublikowano": "2026-11-28T13:55:35Z",
+   "opublikowano_surowe": "Sat, 28 Nov 2026 13:55:35 GMT",
+   "streszczenie": "Prezydent Warszawy Rafał Trzaskowski odniósł się do zniszczenia trzech pomników w stolicy. \"Tysiąc złotych (...). Na tyle wyceniono próbę skłócenia Polaków z Ukraińcami\" - napisał."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Chcieli ominąć korek pod prąd na S7. Zareagował jeden z kierowców",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/kroczewo-s7-zawracali-pod-prad-na-s7-bo-nie-chcieli-stac-w-korku-nagranie-st9362502?source=rss",
+   "opublikowano": "2026-11-28T12:51:44Z",
+   "opublikowano_surowe": "Sat, 28 Nov 2026 12:51:44 GMT",
+   "streszczenie": "Niebezpieczne zachowanie kierowców na S7 w pobliżu Nowego Dworu Mazowieckiego. Zawracali pod prąd, by nie stać w korku. Jeden z kierujących próbował ich powstrzymać przed wykonywaniem manewru. - Uznałem, że ich zachowanie jest niebezpieczne - powiedział."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Fotografował stanowiska kontroli granicznej. Do Polski nie wjechał",
+   "url": "https://tvn24.pl/tvnwarszawa/wlochy/warszawa-fotografowal-stanowiska-kontroli-granicznej-na-lotnisku-chopina-do-polski-nie-wjechal-st9362438?source=rss",
+   "opublikowano": "2026-11-28T12:07:48Z",
+   "opublikowano_surowe": "Sat, 28 Nov 2026 12:07:48 GMT",
+   "streszczenie": "Obywatel Gruzji dostał mandat na Lotnisku Chopina. Wcześniej mężczyzna fotografował stanowiska kontroli granicznej. Do Polski nie wjechał, jego pobyt na terytorium kraju był niepożądany."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Ominął zamknięte szlabany. Chwilę później przejechał pociąg",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/blonie-ominal-zamkniete-szlabany-przejazdu-kolejowego-chwile-pozniej-przejechal-pociag-nagranie-st9362326?source=rss",
+   "opublikowano": "2026-11-28T11:15:38Z",
+   "opublikowano_surowe": "Sat, 28 Nov 2026 11:15:38 GMT",
+   "streszczenie": "Niebezpieczna sytuacja na przejeździe kolejowym w Błoniu. Kierowca przejechał między zamkniętymi szlabanami. Chwilę potem na przejazd wjechał pociąg."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Przyjechali do pracy. Przed magazynem czekała na nich policja",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/nowy-dwor-mazowiecki-w-magazynie-byly-papierosy-elektroniczne-bez-akcyzy-dwoch-zatrzymanych-st9362240?source=rss",
+   "opublikowano": "2026-11-28T10:48:35Z",
+   "opublikowano_surowe": "Sat, 28 Nov 2026 10:48:35 GMT",
+   "streszczenie": "Dwaj młodzi mężczyźni wpadli, gdy przyjechali do pracy. Policjanci ustalili, że zarabiali na przepakowywaniu papierosów bez akcyzy. Skarb Państwa stracił na ich działalności pół miliona złotych. 26- i 28-latek usłyszeli zarzuty."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Kokaina w złomie i płytkach ceramicznych. Uderzenie w narkobiznes",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/mazowieckie-wielkopolskie-przemycali-narkotyki-na-miedzynarodowa-skale-siedmiu-zatrzymanych-st9362142?source=rss",
+   "opublikowano": "2026-11-28T09:23:50Z",
+   "opublikowano_surowe": "Sat, 28 Nov 2026 09:23:50 GMT",
+   "streszczenie": "Policjanci zatrzymali siedem osób, podejrzanych o udział w międzynarodowym przemycie narkotyków. Grupa miała przerzucić między innymi 1,2 tony kokainy z Hiszpanii do Wielkiej Brytanii. Narkotyki ukryto w samochodach ciężarowych przewożących złom. Zatrzymani usłyszeli zarzuty i trafili do aresztu."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Wydobyli go podczas remontu kina. Pamięta Powstanie Warszawskie",
+   "url": "https://tvn24.pl/tvnwarszawa/zoliborz/warszawa-silnik-przy-kinie-tecza-st9361696?source=rss",
+   "opublikowano": "2026-11-27T18:56:58Z",
+   "opublikowano_surowe": "Fri, 27 Nov 2026 18:56:58 GMT",
+   "streszczenie": "Na Żoliborz powrócił silnik z kotłowni, która widziała pierwsze strzały Powstania Warszawskiego - poinformował Mazowiecki Wojewódzki Konserwator Zabytków. Cenne znalezisko udało się wydobyć podczas renowacji Kina Tęcza. Ważny ślad historii można już obejrzeć z bliska."
   },
   {
    "zrodlo": "RMF24 Warszawa",
@@ -3082,11 +3382,11 @@
    "zrodlo": "The Verge",
    "kategoria": "Tech",
    "region": "world",
-   "tytul": "You can get a Pixel 11 Pro for what flagship phones used to cost",
-   "url": "https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale",
-   "opublikowano": "2026-11-28T15:16:00Z",
-   "opublikowano_surowe": "2026-11-28T10:16:00-05:00",
-   "streszczenie": "Before the RAM crisis, you could get a new, high-end phone for well under $1,000. Those days are gone, and flagship phones now start at a grand or more. Not to mention that you can easily spend double that on a phone that folds in half. But let’s turn back the clock for a moment […]"
+   "tytul": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+   "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+   "opublikowano": "2026-11-27T17:14:33Z",
+   "opublikowano_surowe": "2026-11-27T12:14:33-05:00",
+   "streszczenie": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]"
   },
   {
    "zrodlo": "The Verge",
@@ -3504,8 +3804,8 @@
    "region": "poland",
    "tytul": "Black Week 2026 - live blog. Na bieżąco sprawdzamy najlepsze promocje",
    "url": "https://spidersweb.pl/black-week-black-friday-cyber-monday-2026-live-blog/",
-   "opublikowano": "2026-11-29T13:49:00Z",
-   "opublikowano_surowe": "Sun, 29 Nov 2026 14:49:00 +0100",
+   "opublikowano": "2026-11-29T14:15:00Z",
+   "opublikowano_surowe": "Sun, 29 Nov 2026 15:15:00 +0100",
    "streszczenie": "Black Week 2026 - live blog. Na bieżąco sprawdzamy najlepsze promocje"
   },
   {
@@ -3949,16 +4249,6 @@
    "streszczenie": "Wprowadzenie technologii do użytku, zapewnienie bezpieczeństwa systemów i dostaw oraz doskonałość badawcza – na tych filarach opiera się unijny Akt kwantowy. Komisja Europejska przedstawiła propozycję dokumentu w środę. Według założeń, ma on połączyć unijne i krajowe programy wokół wspólnych priorytetów, co ma umożliwić dostęp do lepszego finansowania czy specjalistycznego wsparcia. Odniesiono się również do problemu kryptografii postkwantowej."
   },
   {
-   "zrodlo": "Dental Tribune",
-   "kategoria": "Stomatologia",
-   "region": "world",
-   "tytul": "test",
-   "url": "https://www.dental-tribune.com/test/",
-   "opublikowano": "2021-01-13T10:25:23Z",
-   "opublikowano_surowe": "Wed, 13 Jan 2021 10:25:23 +0000",
-   "streszczenie": ""
-  },
-  {
    "zrodlo": "Dentistry.co.uk",
    "kategoria": "Stomatologia",
    "region": "europe",
@@ -4047,156 +4337,6 @@
    "opublikowano": "2026-11-25T08:52:24Z",
    "opublikowano_surowe": "Wed, 25 Nov 2026 08:52:24 +0000",
    "streszczenie": "From identifying early bone loss to supporting more meaningful conversations about oral health, AI visualisation of dental radiographs is helping Gensmile’s dental professionals bridge the gap between clinical findings and patient understanding. For dental professionals, interpreting radiographs is an essential part of everyday clinical practice, but for patients, the subtle variations in grey which reveal…"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Konferencja Przyszłych Mistrzów Stomatologii 2026 na zdjęciach",
-   "url": "https://dentonet.pl/lekarz/konferencja-przyszlych-mistrzow-stomatologii-2026-na-zdjeciach/",
-   "opublikowano": "2026-11-28T09:17:25Z",
-   "opublikowano_surowe": "Sat, 28 Nov 2026 09:17:25 +0000",
-   "streszczenie": "28 listopada 2026 r. w Łodzi odbyła się II Konferencja Przyszłych Mistrzów Stomatologii – wydarzenie stworzone z myślą o studentach, stażystach i młodych lekarzach dentystach, którzy dopiero rozpoczynają samodzielną pracę oraz budują swoją zawodową ścieżkę. Zapraszamy do obejrzenia galerii zdjęć! *** *** *** *** ***"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Wspólny kierunek rozwoju stomatologii: lekarze, pacjenci i dystrybutorzy",
-   "url": "https://dentonet.pl/wideo/wspolny-kierunek-rozwoju-stomatologii-lekarze-pacjenci-i-dystrybutorzy/",
-   "opublikowano": "2026-11-28T08:25:00Z",
-   "opublikowano_surowe": "Sat, 28 Nov 2026 08:25:00 +0000",
-   "streszczenie": "Rozwój technologii i osiągnięcia naukowe w dziedzinie stomatologii mają bezpośredni wpływ nie tylko na pracę lekarzy, ale przede wszystkim na świadomość oraz dobrostan pacjentów. Podczas spotkania zorganizowanego przez markę NSK w Warszawie eksperci i przedstawiciele nauki oraz biznesu dyskutowali o wyzwaniach stojących przed współczesną stomatologią. Zwrócono uwagę m.in. na konieczność szerokiego dzielenia się wiedzą, która […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Mistrzostwo powstaje w procesie. KPMS 2026 – wiedza, inspiracje i doświadczenie",
-   "url": "https://dentonet.pl/lekarz/mistrzostwo-powstaje-w-procesie-kpms-2026-wiedza-inspiracje-i-doswiadczenie/",
-   "opublikowano": "2026-11-28T08:01:30Z",
-   "opublikowano_surowe": "Sat, 28 Nov 2026 08:01:30 +0000",
-   "streszczenie": "Jak zdobywać wiedzę, rozwijać umiejętności i świadomie budować własną drogę zawodową w stomatologii? Odpowiedzi na te pytania szukali uczestnicy Konferencji Przyszłych Mistrzów Stomatologii 2026, która odbyła się 28 listopada w Centrum Kliniczno-Dydaktycznym Uniwersytetu Medycznego w Łodzi. Był to dzień pełen inspirujących wykładów, praktycznych warsztatów i spotkań z ekspertami, a także okazja do wymiany doświadczeń i […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Stomatologiczny przegląd tygodnia – część 316",
-   "url": "https://dentonet.pl/lekarz/stomatologiczny-przeglad-tygodnia-czesc-316/",
-   "opublikowano": "2026-11-27T06:25:50Z",
-   "opublikowano_surowe": "Fri, 27 Nov 2026 06:25:50 +0000",
-   "streszczenie": "Narodowy Program Zdrowia 2027-2036 bez stomatologii, nowa metoda leczenia zapalenia przyzębia eliminuje P. gingivalis i chroni dobre bakterie, choroba Behçeta u dzieci – afty w jamie ustnej mogą być pierwszym objawem, Sejm przyjął nowelizację ustawy refundacyjnej – tańsze leki i szybszy dostęp do terapii, rozległy ubytek żuchwy – odbudowa kości zamiast hemimandibulektomii u 33-latka, leczenie […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Koszty prowadzenia gabinetu stomatologicznego. Na czym nie warto oszczędzać?",
-   "url": "https://dentonet.pl/lekarz/koszty-prowadzenia-gabinetu-stomatologicznego-na-czym-nie-warto-oszczedzac/",
-   "opublikowano": "2026-11-27T06:07:06Z",
-   "opublikowano_surowe": "Fri, 27 Nov 2026 06:07:06 +0000",
-   "streszczenie": "Prowadzenie gabinetu stomatologicznego wiąże się z wieloma wydatkami, które wykraczają daleko poza zakup materiałów czy wynajem lokalu. Wynagrodzenia personelu, usługi pracowni protetycznych, serwis urządzeń, energia, sterylizacja i oprogramowanie składają się na istotne miesięczne koszty działalności. W warunkach rosnących cen właściciele praktyk szukają sposobów na ograniczenie wydatków. Nie każda oszczędność jest jednak korzystna – szczególnie wtedy, […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Edukacja i partnerstwo kluczem do sukcesu. Strategia NSK w regionie CEE",
-   "url": "https://dentonet.pl/lekarz/edukacja-i-partnerstwo-kluczem-do-sukcesu-strategia-nsk-w-regionie-cee/",
-   "opublikowano": "2026-11-27T05:59:00Z",
-   "opublikowano_surowe": "Fri, 27 Nov 2026 05:59:00 +0000",
-   "streszczenie": "Rozwój nowoczesnej stomatologii opiera się nie tylko na innowacyjnych technologiach, ale przede wszystkim na kompleksowym wsparciu informacyjnym i edukacyjnym dla partnerów handlowych oraz dystrybutorów. Podczas tegorocznej konwencji NSK Dealers Convention w Warszawie mocno zaakcentowano znaczenie współpracy opartej na wiedzy i kompetencjach. Spotkanie było przestrzenią do omówienia planów szkoleniowych, obejmujących zarówno zaawansowaną wiedzę produktową, jak i […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "„Niewinne” podjadanie a próchnica. Luka w profilaktyce stomatologicznej",
-   "url": "https://dentonet.pl/asysta/niewinne-podjadanie-a-prochnica-luka-w-profilaktyce-stomatologicznej/",
-   "opublikowano": "2026-11-27T05:54:33Z",
-   "opublikowano_surowe": "Fri, 27 Nov 2026 05:54:33 +0000",
-   "streszczenie": "Regularne sięganie po przekąski między posiłkami może wiązać się z większym ryzykiem rozwoju próchnicy, nasilonym odkładaniem płytki nazębnej i częstszym występowaniem zmian w twardych tkankach zębów. Badanie przeprowadzone w dziewięciu amerykańskich ośrodkach akademickich wykazało też inny problem: pacjentom często podjadającym rzadziej wykonywano profesjonalne oczyszczanie zębów, a poradnictwo żywieniowe odnotowano zaledwie w 7,8% analizowanych wizyt. Bakterie […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Nagrody Ministra Zdrowia 2026. Stomatolodzy wśród wyróżnionych",
-   "url": "https://dentonet.pl/lekarz/nagrody-ministra-zdrowia-2026-stomatolodzy-wsrod-wyroznionych/",
-   "opublikowano": "2026-11-27T05:46:18Z",
-   "opublikowano_surowe": "Fri, 27 Nov 2026 05:46:18 +0000",
-   "streszczenie": "Wśród laureatów tegorocznych Nagród Ministra Zdrowia znalazły się przedstawicielki środowiska stomatologicznego. Doceniono ich wkład w rozwój badań naukowych, kształcenie przyszłych dentystów oraz edukację podyplomową. Wyróżnienia otrzymały prof. dr hab. n. med. Dorota Olczak-Kowalczyk oraz dr hab. Agnieszka Droździk. 26 listopada w ministerstwie zdrowia odbyła się uroczystość wręczenia nagród nauczycielom akademickim uczelni medycznych. W tym roku […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Wspólna opieka medyczna i stomatologiczna poprawia zdrowie jamy ustnej dzieci",
-   "url": "https://dentonet.pl/lekarz/wspolna-opieka-medyczna-i-stomatologiczna-poprawia-zdrowie-jamy-ustnej-dzieci/",
-   "opublikowano": "2026-11-27T05:40:52Z",
-   "opublikowano_surowe": "Fri, 27 Nov 2026 05:40:52 +0000",
-   "streszczenie": "Połączenie opieki stomatologicznej i ogólnomedycznej w jednym systemie może znacząco zwiększyć regularność wizyt kontrolnych u dentysty i poprawić stan zdrowia jamy ustnej najmłodszych pacjentów. Badanie przeprowadzone przez naukowców z University of Utah wykazało, że dzieci korzystające ze zintegrowanej opieki medyczno-stomatologicznej miały od 30 do 60% większe szanse na kontynuowanie leczenia stomatologicznego niż pacjenci objęci tradycyjnym […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Ile kosztuje RTG zębów? Ceny zdjęcia RTG zębów w gabinetach w Polsce",
-   "url": "https://dentonet.pl/pacjent/ile-kosztuje-rtg-zebow/",
-   "opublikowano": "2026-11-26T08:34:32Z",
-   "opublikowano_surowe": "Thu, 26 Nov 2026 08:34:32 +0000",
-   "streszczenie": "Zdjęcie RTG zęba to jedno z podstawowych badań wykorzystywanych w diagnostyce stomatologicznej. Pozwala ocenić struktury niewidoczne podczas standardowego badania jamy ustnej, wykryć zmiany chorobowe i zaplanować odpowiednie leczenie. Ile kosztuje prześwietlenie zęba w 2026 roku? Ceny zależą m.in. od lokalizacji gabinetu, rodzaju aparatury i zakresu usługi. Sprawdzamy, ile trzeba zapłacić za RTG punktowe zęba w […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Opieka stomatologiczna nad seniorami. Więcej świadczeń profilaktycznych w RFN",
-   "url": "https://dentonet.pl/lekarz/opieka-stomatologiczna-nad-seniorami-wiecej-swiadczen-profilaktycznych-w-rfn/",
-   "opublikowano": "2026-11-26T06:33:07Z",
-   "opublikowano_surowe": "Thu, 26 Nov 2026 06:33:07 +0000",
-   "streszczenie": "Coraz więcej osób starszych wymagających pomocy w codziennym funkcjonowaniu oraz osób z niepełnosprawnościami korzysta w Niemczech ze specjalnych świadczeń profilaktycznych w zakresie zdrowia jamy ustnej. W 2025 r. objęto około 613 tys. pacjentów – o 14,5% więcej niż rok wcześniej. Mimo wyraźnego wzrostu dostęp do profilaktyki stomatologicznej nadal zależy w dużej mierze od miejsca pobytu […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Pacjent kardiologiczny w gabinecie stomatologicznym. Rola higienistki",
-   "url": "https://dentonet.pl/asysta/pacjent-kardiologiczny-w-gabinecie-stomatologicznym-rola-higienistki/",
-   "opublikowano": "2026-11-26T06:15:57Z",
-   "opublikowano_surowe": "Thu, 26 Nov 2026 06:15:57 +0000",
-   "streszczenie": "Osoby z chorobami układu sercowo-naczyniowego wymagają szczególnej uwagi podczas leczenia stomatologicznego. Znaczenie mają nie tylko przyjmowane przez nie leki i ryzyko krwawienia, ale także stan przyzębia oraz potrzeba utrzymywania dobrej higieny jamy ustnej. Coraz więcej badań wskazuje na związek chorób przyzębia z miażdżycową chorobą sercowo-naczyniową (ASCVD). Dlatego edukacja dotycząca zdrowia jamy ustnej powinna być uwzględniana […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Nowoczesne centrum logistyczne Meditrans",
-   "url": "https://dentonet.pl/lekarz/nowoczesne-centrum-logistyczne-meditrans/",
-   "opublikowano": "2026-11-26T06:02:49Z",
-   "opublikowano_surowe": "Thu, 26 Nov 2026 06:02:49 +0000",
-   "streszczenie": "Dostępność produktów i sprawna realizacja zamówień mają ogromne znaczenie w codziennej pracy gabinetów i pracowni stomatologicznych. Odpowiadając na te potrzeby, Meditrans inwestuje w najnowocześniejsze centrum logistyczne w branży stomatologicznej w Polsce. Obiekt zlokalizowany w parku logistycznym 7R w Chęcinach łączy zaawansowaną automatyzację, nowoczesne technologie oraz rozwiązania umożliwiające dalszy rozwój działalności firmy. Nowe centrum logistyczne Meditrans […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Czy fluoryzacja wody jest bezpieczna? Australijscy eksperci zabierają głos",
-   "url": "https://dentonet.pl/lekarz/czy-fluoryzacja-wody-jest-bezpieczna-australijscy-eksperci-zabieraja-glos/",
-   "opublikowano": "2026-11-26T05:57:40Z",
-   "opublikowano_surowe": "Thu, 26 Nov 2026 05:57:40 +0000",
-   "streszczenie": "Zapowiedź ponownej analizy dowodów naukowych dotyczących bezpieczeństwa fluoryzacji wody wywołała w Australii szeroką dyskusję medialną. Wiceprezes Australijskiego Towarzystwa Stomatologicznego (ADA) dr Angie Nilsson przypomniała, że fluor dodawany do wody pitnej jest skutecznym narzędziem profilaktyki próchnicy, szczególnie wśród najbardziej narażonych grup społecznych. Fluoryzacja wody ponownie znalazła się w centrum zainteresowania opinii publicznej w Australii. Impulsem do […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Recesje dziąsłowe – kiedy wymagają leczenia? Eksperci EFP opracowują nowe zalecenia",
-   "url": "https://dentonet.pl/lekarz/recesje-dziaslowe-kiedy-wymagaja-leczenia-eksperci-efp-opracowuja-nowe-zalecenia/",
-   "opublikowano": "2026-11-26T05:42:08Z",
-   "opublikowano_surowe": "Thu, 26 Nov 2026 05:42:08 +0000",
-   "streszczenie": "Kiedy recesja dziąsłowa wymaga leczenia i jakie metody terapeutyczne zapewniają najlepsze efekty? Na te pytania próbowali odpowiedzieć eksperci uczestniczący w 22. Europejskich Warsztatach Periodontologicznych (European Workshop on Periodontology), zorganizowanych przez Europejską Federację Periodontologiczną (EFP). Efektem ich pracy mają być nowe, oparte na dowodach naukowych zalecenia kliniczne dotyczące postępowania w przypadku recesji dziąsłowych. Recesje dziąsłowe należą […]"
   },
   {
    "zrodlo": "Reasons to be Cheerful",

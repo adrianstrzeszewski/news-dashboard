@@ -1,5 +1,5 @@
 {
- "zebrano": "2026-12-06T11:11:13Z",
+ "zebrano": "2026-12-06T14:21:32Z",
  "kanalow_ok": 32,
  "kanalow_bledy": 2,
  "niepelny": false,
@@ -100,9 +100,8 @@
    "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "url": "https://www.polsatnews.pl/rss/wszystkie.xml",
-   "status": "blad",
-   "wpisow": 0,
-   "komunikat": "URLError: <urlopen error timed out>"
+   "status": "ok",
+   "wpisow": 15
   },
   {
    "zrodlo": "Onet Wiadomości",
@@ -122,8 +121,9 @@
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "url": "https://www.rp.pl/rss/1019",
-   "status": "ok",
-   "wpisow": 15
+   "status": "blad",
+   "wpisow": 0,
+   "komunikat": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   {
    "zrodlo": "TVN Warszawa",
@@ -251,21 +251,61 @@
    "zrodlo": "BBC News",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-06T10:51:18Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:51:18 GMT",
-   "streszczenie": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+   "tytul": "Surfer dies in shark attack in eastern Australia",
+   "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-12-06T13:24:41Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:24:41 GMT",
+   "streszczenie": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports."
   },
   {
    "zrodlo": "BBC News",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "tytul": "One year on from Bondi Beach shooting, Australia remembers",
+   "url": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-12-06T13:04:25Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:04:25 GMT",
+   "streszczenie": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Hamas military chief killed in overnight Gaza strike",
    "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-06T09:08:08Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:08:08 GMT",
-   "streszczenie": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+   "opublikowano": "2026-12-06T12:17:02Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:17:02 GMT",
+   "streszczenie": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\"."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Chicago Med star Marlyne Barrett dies aged 48",
+   "url": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-12-06T12:09:52Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:09:52 GMT",
+   "streszczenie": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-12-06T10:51:18Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:51:18 GMT",
+   "streszczenie": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "'Cutting contact with my family was devastating, but I found peace'",
+   "url": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-12-06T08:58:29Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 08:58:29 GMT",
+   "streszczenie": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic."
   },
   {
    "zrodlo": "BBC News",
@@ -276,16 +316,6 @@
    "opublikowano": "2026-12-06T03:21:21Z",
    "opublikowano_surowe": "Sun, 06 Dec 2026 03:21:21 GMT",
    "streszczenie": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Surfer dies in shark attack in eastern Australia",
-   "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-06T03:04:45Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 03:04:45 GMT",
-   "streszczenie": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales."
   },
   {
    "zrodlo": "BBC News",
@@ -366,36 +396,6 @@
    "opublikowano": "2026-12-05T19:04:15Z",
    "opublikowano_surowe": "Sat, 05 Dec 2026 19:04:15 GMT",
    "streszczenie": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Hezbollah says it is launching political campaign to defend its existence",
-   "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-05T18:55:01Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 18:55:01 GMT",
-   "streszczenie": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Trump renames California forest after film star John Wayne",
-   "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-05T16:59:38Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 16:59:38 GMT",
-   "streszczenie": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-   "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-05T15:55:50Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 15:55:50 GMT",
-   "streszczenie": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\"."
   },
   {
    "zrodlo": "BBC Europe",
@@ -701,151 +701,281 @@
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline",
+   "tytul": "Australia lags behind Asian trading partners in electrification, report finds",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+   "opublikowano": "2026-12-06T14:01:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:01:00 GMT",
+   "streszczenie": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam Morton’s free Clear Air newsletter here Major Asian economies that rely on fossil fuel imports are electrifying at a faster rate than Australia, leaving Australian households and the national economy vulnerable as markets for coal and gas exports threaten to dry up, according to a new analysis. Nine of Australia’s main fossil fuel customers – China, Japan, South Korea, India, Vietnam, Taiwan, Singapore, Thailand and"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "RFK Jr loyalist as acting FDA chief is ‘bad sign’ for political meddling, experts say",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/fda-sara-brenner-rfk-jr-maha",
+   "opublikowano": "2026-12-06T14:01:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:01:00 GMT",
+   "streszczenie": "‘Maha mom’ Brenner’s appointment is worrisome development for scientific independence, experts say A loyalist of health secretary Robert F Kennedy Jr is expected to return to the role of acting Food and Drug Administration (FDA) commissioner Monday, an appointment public health and legal experts said was a worrisome development for the agency’s scientific independence. Dr Sara Brenner has spent the last two years as a close adviser to Kennedy and shown a willingness to work on one of his personal priorities: vaccine policy. It is Brenner’s second time in the role, as she served as acting direc"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Sydney auction clearance rate remains on six-year low ahead of Reserve Bank meeting",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting",
+   "opublikowano": "2026-12-06T14:00:59Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:00:59 GMT",
+   "streszczenie": "More than half of properties auctioned in week ending Sunday fail to sell, taking national clearance rate to 44.4%, according to Cotality data Get our daily political email , free app or daily news podcast For a second week running, Sydney’s auctions have recorded their worst results since the pandemic lockdowns, with the Reserve Bank expected to keep interest rates at 18-year highs on Tuesday. Australia’s housing downturn continued into December with more than half of properties auctioned in the week ending Sunday failing to sell, taking the national clearance rate to 44.4%, according to prop"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
+   "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose",
+   "opublikowano": "2026-12-06T14:00:58Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:00:58 GMT",
+   "streszczenie": "Exclusive : Benzene is a known carcinogen associated with leukaemia and other blood cancers, for which the World Health Organization states ‘no safe level of exposure can be recommended’ Get our breaking news email , free app or daily news podcast Environmental regulators have raised “serious concerns” about the “systemic underreporting” of a carcinogenic air pollutant from gas facilities across Australia, warning that the country’s system for tracking industrial pollution is “no longer fit for purpose”, documents released under freedom of information laws reveal. The head of the Northern Terr"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Velankanni faces a $10,000 bill to stay in Australia while studying. Are Labor’s visa changes an overcorrection?",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/07/velankanni-faces-a-10000-bill-to-stay-in-australia-while-studying-are-labors-visa-changes-an-overcorrection-ntwnfb",
+   "opublikowano": "2026-12-06T14:00:58Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:00:58 GMT",
+   "streszczenie": "Migration Institute chief says ‘increasingly harsh’ policies could go too far and deter too many migrants Get our breaking news email , free app or daily news podcast International students are warning the government will lose “genuine talent and research capabilities” in its campaign to curb migration, as experts say the suite of new rules could lead to an overcorrection. Velankanni Jesika Nadar, a biotechnology master’s student, is facing a bill of more than $10,000 to stay in Australia to complete her studies and work in her field. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Father of man who died from apricot kernel poisoning calls for ban in UK",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
+   "opublikowano": "2026-12-06T13:30:06Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:30:06 GMT",
+   "streszczenie": "Joe Robinson, 26, died from cyanide poisoning after accidentally overdosing on health supplement containing kernel extract The father of a 26-year-old man who died after consuming too many apricot kernels in a health supplement has called for them to be banned from sale in the UK. Joe Robinson accidentally overdosed on capsules containing apricot kernel extract, leading to his death by cyanide poisoning. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Extending BBC licence fee to streamers not comparable to poll tax, minister says",
+   "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister",
+   "opublikowano": "2026-12-06T13:26:02Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:26:02 GMT",
+   "streszczenie": "Jonathan Reynolds dismisses Tory and Reform claims, as he says more people need to pay to secure broadcaster’s future A senior minister has rejected accusations that extending the TV licence fee to streaming services would be akin to the poll tax, as he argued that more people needed to pay to secure the BBC’s long-term future. Jonathan Reynolds, the business secretary, dismissed claims from the Conservatives and Reform UK that forcing viewers of streaming services to pay for the BBC was comparable to Margaret Thatcher’s community charge, which triggered riots and was scrapped. Continue readin"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
    "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
-   "opublikowano": "2026-12-06T10:53:08Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:53:08 GMT",
-   "streszczenie": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders have met to consider a proposed coalition with the prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to shore up political alliances before a Sunday deadline to form a coalition government. Eisenkot, whose Yashar party was endorsed by a majority of 67 lawmakers, is trying to woo both Arab and Orthodox Jewish parties into an unlikely coalition united by their desire to unseat Netanyahu, who since the election in October h"
+   "opublikowano": "2026-12-06T13:22:16Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:22:16 GMT",
+   "streszczenie": "Chief rival to Netanyahu has vowed to form emergency minority government if negotiations prove unsuccessful Israeli ultra-Orthodox leaders are considering backing a government led by prime ministerial hopeful Gadi Eisenkot as the chief rival to Benjamin Netanyahu races to meet a self-imposed Sunday deadline to form a coalition. Eisenkot, a former head of Israel’s military, is trying to broker a deal with ultra-Orthodox lawmakers because several members of his own Jewish opposition bloc refuse to join a government that relies on votes from Palestinian-led parties. Continue reading..."
   },
   {
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Banning Meghan from UK is not Reform policy, says Robert Jenrick",
-   "url": "https://www.theguardian.com/politics/2026/dec/06/banning-meghan-from-uk-is-not-reform-policy-says-robert-jenrick",
-   "opublikowano": "2026-12-06T10:50:32Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:50:32 GMT",
-   "streszczenie": "Senior party figure distances himself from colleague Zia Yusuf’s remark that he would deny duchess entry to Britain Robert Jenrick has distanced himself from comments by his Reform UK colleague Zia Yusuf, who said over the weekend that he would ban the Duchess of Sussex, Meghan, from the UK. Reform’s economic spokesperson insisted on Sunday that expelling Meghan from the country was not official party policy, describing Yusuf’s comments as “just a tweet”. Continue reading..."
+   "tytul": "Mariella Frostrup denies racism claims after I’m A Celebrity row",
+   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/mariella-frostrup-denies-racism-claims-im-a-celebrity-row",
+   "opublikowano": "2026-12-06T13:19:47Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:19:47 GMT",
+   "streszczenie": "Broadcaster prompted nearly 900 complaints to Ofcom after she called AJ Odudu aggressive Mariella Frostrup has said anyone who thinks she is racist is very misguided after hundreds of complaints over her calling the presenter AJ Odudu aggressive on an episode of ITV’s I’m a Celebrity … Get Me Out of Here! She said she would absolutely use the word – which many see as a racist trope – again and “everyone should feel free to use it”, but added that people should be mindful of the “baggage for certain communities” it entailed. Continue reading..."
   },
   {
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Unions urge MPs to back plan of up to £40bn for parliament – or put lives at risk",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/06/unions-palace-of-westminster-modernise",
-   "opublikowano": "2026-12-06T10:00:53Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:00:53 GMT",
-   "streszczenie": "Members will get free vote on proposal to modernise Palace of Westminster, with final decision expected by 2030 Four major trade union leaders are calling on all MPs to back plans that could reach £40bn to restore the Palace of Westminster this week, warning lives are at risk without action. In a joint letter, the general secretaries of the GMB, the Public and Commercial Services union, the FDA and Prospect wrote to party leaders urging them to encourage MPs to support the proposal for the first £3bn phase of preliminary work. Continue reading..."
+   "tytul": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
+   "url": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
+   "opublikowano": "2026-12-06T13:00:57Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:00:57 GMT",
+   "streszczenie": "People who remarry after divorcing abroad could face prosecution in India if their divorce is not recognised under Indian law Arjun* has been married to his second wife for longer than he even knew his first wife. But he is now worried that could be prosecuted for bigamy – and could face a long prison term if he returns to India. The cause of Arjun’s concern is a recent ruling by India’s supreme court that could leave Indians who divorce and remarry abroad facing prosecution for bigamy and criminal conspiracy, and possible prison sentences of up to seven years. Continue reading..."
   },
   {
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-   "opublikowano": "2026-12-06T09:43:22Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:43:22 GMT",
-   "streszczenie": "Pakistan foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project Get our breaking news email , free app or daily news podcast Former Australian Army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan. A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed. Continue reading..."
+   "tytul": "‘It’s completely unnecessary’: residents dismayed as Ohio towns accept ICE money",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-ohio-towns-immigration-contracts",
+   "opublikowano": "2026-12-06T13:00:56Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:00:56 GMT",
+   "streszczenie": "ICE contracts now a major cash cow for state’s small towns – even those with ‘very, very low’ immigration populations Utica, a village of about 2,000 people in central Ohio, has just four police officers. So when the opportunity to secure funding from a federal source appeared last summer, local administrators jumped at the chance. But that federal source was the department of Immigration and Customs Enforcement, or Ice. Continue reading..."
   },
   {
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "‘You do not stand alone’: Albanese addresses crowd gathered at Sydney’s Bondi beach to honour terror attack victims",
+   "tytul": "Chuck Schumer to step aside in 2028 after bid to oust him as Senate Democratic leader",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+   "opublikowano": "2026-12-06T12:37:51Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:37:51 GMT",
+   "streszczenie": "New York senator confirms he will not seek re-election amid calls for change in the party after midterms success The New York senator Chuck Schumer, after fending off a bid to oust him as the Senate Democratic leader, plans to announce that he will not seek re-election in 2028. Schumer’s office confirmed the news originally reported in the New York Times. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Immigration authorities retaliate against hunger-striking detainees, families say",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
+   "opublikowano": "2026-12-06T12:00:55Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:00:55 GMT",
+   "streszczenie": "Striking detainees at Louisiana ICE facility face threats, violence and transfers, five women told the Guardian Family members of immigrants who recently participated in a mass hunger strike inside a Louisiana detention center say that immigration officials and correctional guards retaliated against their loved ones for protesting against conditions of their confinement. Five women who spoke with the Guardian described the response by immigration authorities and private contractors to a hunger strike launched inside the River correctional center, a privately run Immigration and Customs Enforce"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Last year it was the site of Australia’s worst terror attack. This year Bondi beach saw tears, laughter – and defiance",
    "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb",
-   "opublikowano": "2026-12-06T09:33:29Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:33:29 GMT",
-   "streszczenie": "Thousands attend event, including prime minister, New South Wales premier and loved ones of people who died on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue reading..."
+   "opublikowano": "2026-12-06T11:01:20Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:01:20 GMT",
+   "streszczenie": "Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come to remember lives lost at Hanukah celebration on 14 December Get our breaking news email , free app or daily news podcast Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history. About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park. Continue read"
   },
   {
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Madrid’s Palacio del Capricho opens to public for first time after rescue from ruin",
-   "url": "https://www.theguardian.com/world/2026/dec/06/palacio-del-capricho-madrid-opens-restoration-duchess-of-osuna",
-   "opublikowano": "2026-12-06T09:00:50Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:00:50 GMT",
-   "streszczenie": "Long-forgotten 18th-century palace was built for Duchess of Osuna, patron of Goya and ‘the biggest feminist of them all’ A long-forgotten 18th-century palace in Madrid whose walls once heaved with works by Francisco de Goya , and whose elegant salons fizzed with the ideas, debates and passions of the Spanish Enlightenment , has opened to the public for the first time after being painstakingly reclaimed from ruin. The neoclassical Palacio del Capricho, which was completed in 1798 and now sits in a quiet north-eastern suburb not far from Barajas airport, was the summer residence of the Duke and "
+   "tytul": "Former Alabama priest accused of preying on teen now evidently working for youth-mentoring non-profit",
+   "url": "https://www.theguardian.com/us-news/2026/dec/06/alabama-catholic-priest-sexual-abuse-allegations",
+   "opublikowano": "2026-12-06T11:00:53Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:00:53 GMT",
+   "streszczenie": "Heather Jones says Robert Sullivan paid her to keep silent about sexual relationship that started when she was 17 A former Alabama priest who was forced to resign from the Roman Catholic clergy – after a woman accused him of predatory behavior when she was a teenager – has evidently joined a non-profit whose goals include mentoring youth, prompting the accuser to say she hopes the group has “given thoughtful consideration” to working with him. Heather Jones’s remarks to Renew Birmingham came recently in a statement after a man whose name and picture matches those of ex-cleric Robert “Bob” Sull"
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "British businessman released after 18 years’ imprisonment in Dubai",
-   "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
-   "opublikowano": "2026-12-06T08:26:16Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:26:16 GMT",
-   "streszczenie": "Ryan Cornelius, 72, freed after pressure from UK government and UN group over his ‘arbitrary’ detention A British businessman has been released from “arbitrary” imprisonment in Dubai after 18 years. Ryan Cornelius, 72, was detained in the United Arab Emirates in 2008 on suspicion of fraud. He was convicted in 2011 along with three others, including his business partner Charles Ridley, of defrauding Dubai Islamic Bank (DIB). Continue reading..."
+   "tytul": "Former envoy to Yemen says US should be more involved",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
+   "opublikowano": "2026-12-06T14:03:59Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:03:59 +0000",
+   "streszczenie": "Former US envoy to Yemen says the US should ‘play a more vigorous role’ in resolving the crisis."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
-   "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
-   "opublikowano": "2026-12-06T08:00:50Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:00:50 GMT",
-   "streszczenie": "Move just before Christmas means losing festive sales but small businesses are angry their content could be used to train AI models Artists and makers are closing their shops on Etsy even though it means missing out on vital Christmas sales after the online marketplace said their content could be used to train AI models. The small businesses are taking the dramatic step over fears their work could become more vulnerable to copycats because of changes to the site’s terms and conditions that include a new AI policy. Continue reading..."
+   "tytul": "Le Pen to meet Meloni: Can Europe’s far right unite?",
+   "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
+   "opublikowano": "2026-12-06T13:56:54Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:56:54 +0000",
+   "streszczenie": "The French politician’s visit to Rome comes ahead of crucial elections in France and Italy next year."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "‘It’s a money-making scheme’: campaigners welcome investigation into Birmingham supported housing",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/06/campaigners-welcome-investigation-birmingham-supported-exempt-accommodation",
-   "opublikowano": "2026-12-06T08:00:50Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:00:50 GMT",
-   "streszczenie": "Housing secretary announced independent investigation into sector she said was exploiting city’s vulnerable people “This is actually a horror story,” Max* said as he recalled an incident in his supported accommodation in Birmingham last year. Max, 29, was already familiar with the supported exempt accommodation (SEA) sector in the city – a form of housing designed to support vulnerable people with additional needs. He had lived in three others already and was accustomed to the poor conditions, inadequate support and having to live alongside people suffering with addictions. Continue reading..."
+   "tytul": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
+   "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
+   "opublikowano": "2026-12-06T13:40:49Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:40:49 +0000",
+   "streszczenie": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Marlyne Barrett, Chicago Med actor, dies at 48",
-   "url": "https://www.theguardian.com/tv-and-radio/2026/dec/06/marlyne-barrett-chicago-med-actor-dies-aged-48",
-   "opublikowano": "2026-12-06T07:28:54Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:28:54 GMT",
-   "streszczenie": "Barrett announced in 2022 she had been diagnosed with uterine and ovarian cancer and later went into remission after treatment Chicago Med actress Marlyne Barrett, who appeared in almost 200 episodes of the long-running medical drama, has died aged 48. NBC, Universal Television and Wolf Entertainment confirmed her death and paid tribute in a statement on X. Continue reading..."
+   "tytul": "Tottenham Hotspur vs Arsenal – Premier League",
+   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss",
+   "opublikowano": "2026-12-06T13:30:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:30:00 +0000",
+   "streszczenie": "Follow updates from the north London derby, including the build-up, analysis and live text commentary of the game."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Surfer in his 20s killed in suspected shark attack on NSW south coast",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-   "opublikowano": "2026-12-06T07:27:39Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:27:39 GMT",
-   "streszczenie": "Police say search called off after man reported to have been attacked by shark at Handkerchief beach, south of Narooma, on Sunday Get our breaking news email , free app or daily news podcast A local surfer has been identified as the young man killed in a shark attack in front of onlookers at an isolated New South Wales beach. Partial human remains and a broken board were earlier found in the search for Phillip Davies, a 22-year-old surfer who went missing from Handkerchief beach on Sunday morning. Continue reading..."
+   "tytul": "Lebanon on edge as Hezbollah continues ‘existential’ protests",
+   "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+   "opublikowano": "2026-12-06T13:08:52Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:08:52 +0000",
+   "streszczenie": "Analysts say Hezbollah views the protests as existential but the security situation is not out of control."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
-   "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
-   "opublikowano": "2026-12-06T07:00:49Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:00:49 GMT",
-   "streszczenie": "Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a recent judgment by the world’s highest court that found the south-east Asia country guilty of genocide, a human rights campaigner has warned. The former ambassador is on trial over trespassing charges for refusing to leave a London diplomatic residence in 2021. He was locked out of the embassy for declaring his loyalty to the deposed civilian leader Aung San Suu Kyi "
+   "tytul": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+   "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+   "opublikowano": "2026-12-06T13:05:38Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:05:38 +0000",
+   "streszczenie": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east",
-   "opublikowano": "2026-12-06T06:33:20Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 06:33:20 GMT",
-   "streszczenie": "South Australia endured temperatures as high as 46C on Sunday ahead of an expected cool change Get our breaking news email , free app or daily news podcast Australia’s south-east is facing heightened bushfire risk as high winds combine with scorching temperatures ahead of a cool change expected to bring relief to heatwave-affected areas. On Sunday, the Bureau of Meteorology forecast heatwaves to intensify in Australia’s north and west, with extreme heat expected across the Pilbara and in Queensland’s north on Tuesday and Wednesday. Continue reading..."
+   "tytul": "Greek PM: ‘Trump was right’ to tell Europe to pay for own security",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/greek-pm-trump-was-right-to-tell-europe-to-pay-for-own-security?traffic_source=rss",
+   "opublikowano": "2026-12-06T13:05:09Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:05:09 +0000",
+   "streszczenie": "Greek Prime Minister Mitsotakis said ‘Trump was right’ to push Europeans to take responsibility for their own security."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
-   "opublikowano": "2026-12-06T06:00:48Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 06:00:48 GMT",
-   "streszczenie": "Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’ More than 1.5m Facebook and Instagram accounts used by under-16s have been removed over the past year, Meta says, as investigations into the social media sites by the online safety watchdog continue for potential non-compliance. The fresh data comes as the social media ban for young people nears its first anniversary with the global tech company revealing it had doubled the number of account removals in the five months since its last update. Co"
+   "tytul": "Australia remembers Bondi shooting victims, almost one year on",
+   "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+   "opublikowano": "2026-12-06T13:02:54Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:02:54 +0000",
+   "streszczenie": "Nearly a year after attackers killed 15 people, Australia's spy agency warns of risk of 'copycat' attacks."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Fortnum & Mason boss vows to double down on ‘absolutely critical’ diversity initiatives",
-   "url": "https://www.theguardian.com/business/2026/dec/06/fortnum-mason-boss-diversity-initiatives-equality-act-taskforce",
-   "opublikowano": "2026-12-06T06:00:48Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 06:00:48 GMT",
-   "streszczenie": "Tom Athron says Fortnum’s is committed to efforts to protect Equality Act as taskforce launches to support inclusive policies The chief executive of Fortnum & Mason has said he was shocked when businesses responded to Donald Trump’s election by scrapping their diversity initiatives, as he vowed to double down on inclusive policies. Tom Athron has had the top job at the royals’ grocer since 2020, and has held senior roles at retailers including Matches Fashion and John Lewis. He lent one of the grand private event rooms at Fortnum’s store in Piccadilly for the launch of the new Equality Act tas"
+   "tytul": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+   "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+   "opublikowano": "2026-12-06T12:49:19Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:49:19 +0000",
+   "streszczenie": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
+   "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+   "opublikowano": "2026-12-06T12:19:57Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:19:57 +0000",
+   "streszczenie": "Attacks near Oman's Khasab have surged since October, with Iranian craft reportedly hiding among smugglers' speedboats."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "New Yorkers demand justice after Chinese chef dies from subway attack",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+   "opublikowano": "2026-12-06T11:50:04Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:50:04 +0000",
+   "streszczenie": "New Yorkers demand justice after Chinese chef dies from subway attack"
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Who is Ebba Busch, Sweden’s new pro-Israel foreign minister?",
+   "url": "https://www.aljazeera.com/news/2026/12/6/who-is-ebba-busch-swedens-new-pro-israel-foreign-minister?traffic_source=rss",
+   "opublikowano": "2026-12-06T11:33:05Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:33:05 +0000",
+   "streszczenie": "Busch is a vocal supporter of Israel and previously advocated for recognising Jerusalem as Israel's capital."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "France’s Le Pen to meet Italy’s Meloni with eyes on European alliance",
+   "url": "https://www.aljazeera.com/news/2026/12/6/frances-le-pen-to-meet-italys-meloni-with-eyes-on-european-alliance?traffic_source=rss",
+   "opublikowano": "2026-12-06T10:52:20Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:52:20 +0000",
+   "streszczenie": "Sunday's meeting marks a significant thaw in relations between the two leaders."
   },
   {
    "zrodlo": "Al Jazeera",
@@ -868,134 +998,34 @@
    "streszczenie": "President urges protesters to show restraint after Hezbollah calls for 'open-ended' demonstrations."
   },
   {
-   "zrodlo": "Al Jazeera",
+   "zrodlo": "NPR",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Iran says it seized US sea drone that rescued downed F-16 pilot",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/iran-says-it-seized-us-sea-drone-that-rescued-downed-f-16-pilot?traffic_source=rss",
-   "opublikowano": "2026-12-06T10:23:58Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:23:58 +0000",
-   "streszczenie": "Iran released video it says shows the US-made drone boat used to rescue a pilot from a downed F-16 jet over the Strait."
+   "tytul": "California could be the first state to require standards for powerful AI models",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+   "opublikowano": "2026-12-06T12:38:44Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 07:38:44 -0500",
+   "streszczenie": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people."
   },
   {
-   "zrodlo": "Al Jazeera",
+   "zrodlo": "NPR",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-   "url": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
-   "opublikowano": "2026-12-06T09:54:37Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:54:37 +0000",
-   "streszczenie": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh."
+   "tytul": "Senate Democratic leader Chuck Schumer says he will not seek reelection in 2028",
+   "url": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
+   "opublikowano": "2026-12-06T12:25:35Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 07:25:35 -0500",
+   "streszczenie": "Schumer told The New York Times it was \"time to pass the torch\" to the next generation."
   },
   {
-   "zrodlo": "Al Jazeera",
+   "zrodlo": "NPR",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
-   "url": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
-   "opublikowano": "2026-12-06T09:23:33Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:23:33 +0000",
-   "streszczenie": "Hosts USA deafeated Mexico 3-1 in their third-place match."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-   "url": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
-   "opublikowano": "2026-12-06T09:16:37Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:16:37 +0000",
-   "streszczenie": "The announcement comes after the companies said they had discovered weaknesses in existing systems."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
-   "opublikowano": "2026-12-06T09:03:59Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:03:59 +0000",
-   "streszczenie": "Two journalists attended the execution of Fort Hood shooter Nidal Hasan, describing it as a 'surreal' near-silent event."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
-   "url": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
-   "opublikowano": "2026-12-06T08:28:15Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:28:15 +0000",
-   "streszczenie": "The racist depiction of St Nicholas's aide has long been a Dutch staple. That is now changing."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
-   "url": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
-   "opublikowano": "2026-12-06T08:14:56Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:14:56 +0000",
-   "streszczenie": "The win, Benavidez's 27th by knockout, improves his professional career record to 33-0."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
-   "opublikowano": "2026-12-06T08:08:14Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:08:14 +0000",
-   "streszczenie": "Mike Waltz says he will be a ‘fighter’ for President Donald Trump as he prepares to become new White House"
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-   "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-   "opublikowano": "2026-12-06T07:15:07Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:15:07 +0000",
-   "streszczenie": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Israeli settlers are targeting West Bank workers to cripple civilian life",
-   "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
-   "opublikowano": "2026-12-06T07:14:50Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:14:50 +0000",
-   "streszczenie": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Netanyahu’s embrace of the far right may bring his demise",
-   "url": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
-   "opublikowano": "2026-12-06T07:00:36Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:00:36 +0000",
-   "streszczenie": "The alliance with far-right parties helped him stay in power. It may now end his political career."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Children in war zones cannot wait for another anniversary",
-   "url": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
-   "opublikowano": "2026-12-06T06:51:17Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 06:51:17 +0000",
-   "streszczenie": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-   "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-   "opublikowano": "2026-12-06T06:17:58Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 06:17:58 +0000",
-   "streszczenie": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held."
+   "tytul": "Could a new treatment for West Nile and dengue come from… iguanas?",
+   "url": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+   "opublikowano": "2026-12-06T12:00:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 07:00:00 -0500",
+   "streszczenie": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals in nature."
   },
   {
    "zrodlo": "NPR",
@@ -1068,34 +1098,24 @@
    "streszczenie": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal."
   },
   {
-   "zrodlo": "NPR",
+   "zrodlo": "Deutsche Welle",
    "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-   "opublikowano": "2026-12-05T19:27:13Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 14:27:13 -0500",
-   "streszczenie": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years."
+   "region": "europe",
+   "tytul": "Huge car bomb exploded near Pakistani copper mine, officials say",
+   "url": "https://www.dw.com/en/huge-car-bomb-exploded-near-pakistani-copper-mine-officials-say/a-80152476?maca=en-rss-en-all-1573-rdf",
+   "opublikowano": "2026-12-06T13:51:00Z",
+   "opublikowano_surowe": "2026-12-06T13:51:00Z",
+   "streszczenie": "Officials have given details of Saturday's militant attack on a mine in Balochistan that killed at least nine people, including an Australian and two South Africans."
   },
   {
-   "zrodlo": "NPR",
+   "zrodlo": "Deutsche Welle",
    "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "opublikowano": "2026-12-05T18:25:34Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 13:25:34 -0500",
-   "streszczenie": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction."
-  },
-  {
-   "zrodlo": "NPR",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-   "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-   "opublikowano": "2026-12-05T14:22:41Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 09:22:41 -0500",
-   "streszczenie": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby."
+   "region": "europe",
+   "tytul": "German car industry lags in international comparison",
+   "url": "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf",
+   "opublikowano": "2026-12-06T11:56:00Z",
+   "opublikowano_surowe": "2026-12-06T11:56:00Z",
+   "streszczenie": "Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China."
   },
   {
    "zrodlo": "Deutsche Welle",
@@ -1228,30 +1248,90 @@
    "streszczenie": "As millions of youths struggle to find a foothold in work and education prospects, advocates say targeted training, better entry-level opportunities and stronger support for entrepreneurs can help bridge the gap."
   },
   {
-   "zrodlo": "Deutsche Welle",
+   "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "The far-right AfD has a pathway to power in Saxony-Anhalt",
-   "url": "https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-all-1573-rdf",
-   "opublikowano": "2026-12-05T10:23:00Z",
-   "opublikowano_surowe": "2026-12-05T10:23:00Z",
-   "streszczenie": "Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be elected head of government in the small state of Saxony-Anhalt on Tuesday. But Siegmund doesn't have all the necessary votes — yet."
-  },
-  {
-   "zrodlo": "Deutsche Welle",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Germany news: Steinmeier calls for Middle East dialogue on final trip",
-   "url": "https://www.dw.com/en/germany-news-steinmeier-calls-for-middle-east-dialogue-on-final-trip/live-80147897?maca=en-rss-en-all-1573-rdf",
-   "opublikowano": "2026-12-05T08:31:00Z",
-   "opublikowano_surowe": "2026-12-05T08:31:00Z",
-   "streszczenie": "German President Frank-Walter Steinmeier has called for regional dialogue in a speech at the Doha Forum. German car manufacturers are seeing a decline as international competitors flourish, an analysis shows. Follow DW."
+   "tytul": "Scores killed in north-central Nigeria during spate of violent attacks",
+   "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks",
+   "opublikowano": "2026-12-06T14:16:23Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:16:23 GMT",
+   "streszczenie": "The number of people killed in attacks on communities located across Nigeria's plateau has risen to at least 80, according to several NGOs present in the region, citing figures on Sunday. Villages in the country's central region are experiencing recurring clashes fuelled by conflict over land, ethnicity and religion."
   },
   {
    "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "The week in pictures: Sanchez defeated, Jensen Huang in Congress, Léon Marchand on another level",
+   "tytul": "Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says",
+   "url": "https://www.france24.com/en/europe/20261206-europe-has-no-intention-of-blockading-russia-kaliningrad-says-french-fm",
+   "opublikowano": "2026-12-06T12:45:25Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:45:25 GMT",
+   "streszczenie": "Europe has no intention of imposing a blockade on the Russian exclave of Kaliningrad, French Minister Jean-Noël Barrot said Sunday during a visit to neighbouring Lithuania. He dismissed allegations that the French and British leaders had voiced hopes of Russia losing the Baltic Sea exclave in a phone call as Kremlin \"propaganda\"."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Premier League: Chelsea impress in victory over 10-man Liverpool",
+   "url": "https://www.france24.com/en/tv-shows/sports/20261206-premier-league-chelsea-impress-in-victory-over-10-man-liverpool",
+   "opublikowano": "2026-12-06T10:51:55Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:51:55 GMT",
+   "streszczenie": "Chelsea registered successive Premier League wins for the first time since mid-October by beating 10-man Liverpool at Stamford Bridge (3-0)."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "France to halve number of tourist visas to Russians says officials",
+   "url": "https://www.france24.com/en/france-to-halve-number-of-tourist-visas-to-russians-says-officials",
+   "opublikowano": "2026-12-06T10:37:46Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:37:46 GMT",
+   "streszczenie": "France will halve the number of tourist visas it issues to Russians next year compared to 2025 in the latest measure over Russia's war in Ukraine, its foreign minister said Saturday."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Meloni meets Le Pen : the rise of far-right parties in Europe",
+   "url": "https://www.france24.com/en/meloni-meets-le-pen-the-rise-of-far-right-parties-in-europe",
+   "opublikowano": "2026-12-06T10:35:23Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:35:23 GMT",
+   "streszczenie": "Richard Werly, France & Europe correspondent for swiss media Blick, is our guest."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Anniversary of Bondi Beach attack 'very difficult' for Jewish Australians",
+   "url": "https://www.france24.com/en/anniversary-of-bondi-beach-attack-very-difficult-for-jewish-australians",
+   "opublikowano": "2026-12-06T10:29:52Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:29:52 GMT",
+   "streszczenie": "Australia's Prime ⁠Minister Anthony Albanese said ​this weekend would be hard for the country's Jewish community ​ahead of a commemoration at Bondi Beach nearly one year on from the shooting there that killed 15 at a Hanukkah celebration."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "France's Le Pen meets Meloni with eye on new European alliances",
+   "url": "https://www.france24.com/en/france-s-le-pen-meets-meloni-with-eye-on-new-european-alliances",
+   "opublikowano": "2026-12-06T10:16:44Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:16:44 GMT",
+   "streszczenie": "French presidential election frontrunner Marine Le Pen meets Italian Prime Minister Giorgia Meloni on Sunday as she looks to build key alliances in Europe in case of victory."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Crowds gather at Sydney's Bondi Beach to mark anniversary of deadly anti-Semitic attack",
+   "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary",
+   "opublikowano": "2026-12-06T10:12:51Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:12:51 GMT",
+   "streszczenie": "Crowds gathered at Bondi Beach in Sydney on Sunday during the Jewish festival of Hanukkah to mark the first anniversary of the deadly shooting there that left 16 people dead and dozens injured. Police said a 32-year-old man was arrested hours before the event, without providing further details."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "The week in pictures: Sanchez defeated, Nvidia boss in Congress, Léon Marchand on another level",
    "url": "https://www.france24.com/en/europe/20261206-the-week-in-pictures-sanchez-defeated-jensen-huang-in-congress-leon-marchand-on-another-level",
    "opublikowano": "2026-12-06T10:00:18Z",
    "opublikowano_surowe": "Sun, 06 Dec 2026 10:00:18 GMT",
@@ -1301,6 +1381,16 @@
    "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
+   "tytul": "Israel's Eisenkot faces deadline in bid to end Netanyahu era",
+   "url": "https://www.france24.com/en/video/20261206-israel-s-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era",
+   "opublikowano": "2026-12-06T07:16:55Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 07:16:55 GMT",
+   "streszczenie": "Israel's ex-military chief Gadi Eisenkot, who is vying to unseat Prime Minister Benjamin Netanyahu, faces a Sunday night deadline to announce he has managed to form a new government or request another two weeks to try to ​do so. FRANCE 24's Jerusalem correspondent Noga Tarnopolsky has the details."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
    "tytul": "France's Le Pen to meet Meloni in Rome with eye on new European alliances",
    "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances",
    "opublikowano": "2026-12-06T06:23:21Z",
@@ -1308,94 +1398,14 @@
    "streszczenie": "French far-right presidential candidate Marine Le Pen is due to address an annual gathering of Italian Prime Minister Giorgia Meloni's ruling Brothers of Italy party in Rome on Sunday, looking to build future alliances with likeminded leaders in Europe despite key differences with Meloni over the EU, NATO and the war in Ukraine."
   },
   {
-   "zrodlo": "France 24",
+   "zrodlo": "Politico Europe",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Middle East live: Israel says it killed Hamas military chief in Gaza strike",
-   "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
-   "opublikowano": "2026-12-06T06:15:29Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 06:15:29 GMT",
-   "streszczenie": "The Israeli army killed Nafez Sabih, the commander of Hamas's military wing, in an overnight strike in Gaza, Israel's Prime Minister Benjamin Netanyahu said Sunday. It comes as the US military is investigating whether ​friendly fire led to the downing of an F-16 fighter jet near the ​Strait ‌of Hormuz. Follow our live coverage for the latest updates from the Middle East."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "🔴 US military puts Fort Hood shooter to death by firing squad, first time since 1961",
-   "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-   "opublikowano": "2026-12-05T19:40:17Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 19:40:17 GMT",
-   "streszczenie": ""
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Hezbollah chief vows to protest Lebanese government 'indefinitely' as violence flares",
-   "url": "https://www.france24.com/en/middle-east/20261205-hezbollah-chief-vows-to-protest-lebanese-government-indefinitely-as-violence-flares",
-   "opublikowano": "2026-12-05T19:27:20Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 19:27:20 GMT",
-   "streszczenie": "Hezbollah leader Naim Qassem said Saturday that the Iran-backed group would continue its campaign of protests and other forms of civil action against Lebanon's government, which he accused of threatening the militant group's \"existence\". Prime Minister Nawaf Salam said more than 80 soldiers and security forces have been hurt in clashes this week."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Food fighters & the French feast police",
-   "url": "https://www.france24.com/en/tv-shows/spotlight/20261205-food-fighters-the-french-feast-police",
-   "opublikowano": "2026-12-05T19:27:20Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 19:27:20 GMT",
-   "streszczenie": "The “Giant Banquet that makes France Dance” is the strap line of the Canon Francais, a french touring banquet company that goes up and down the country organising feasts for thousands of people. They sit at long tables sharing regional food, wear berets and sing old chansons. It is constantly sold out. For two consecutive weekends, it has become the target of left wing protesters, claiming it is a Trojan horse, a banquet that blankets attempts to spread far right ideology. Hundreds of riot officers have been deployed to the city of Vannes today, to police the feast. The company says it’s a vic"
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Emmanuel Macron defends his legacy",
-   "url": "https://www.france24.com/en/tv-shows/a-week-in-france/20261205-emmanuel-macron-defends-his-legacy",
-   "opublikowano": "2026-12-05T16:39:25Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 16:39:25 GMT",
-   "streszczenie": "French President Emmanuel Macron is constitutionally barred from a third consecutive term in office, but he said in a recent interview with Time Magazine that he might consider running again in five years’ time. I discussed his legacy and impact with our guest Vivienne Walt. She’s interviewed the president three times for the magazine."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-   "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz",
-   "opublikowano": "2026-12-05T16:25:48Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 16:25:48 GMT",
-   "streszczenie": "An F-16 fighter jet that crashed Friday near the Strait of Hormuz appears to have been the victim of friendly fire. Initially, the Iranian military had claimed to have shot down the aircraft, but it now says it was shot down by mistake by another US F-16. US Central Command has not yet confirmed this account and officials say an investigation into the causes of the crash is underway. Details and analysis by FRANCE 24 international affairs editor Kethevane Gorjestani."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "At least five killed in Pakistan mine attack, dozens still held hostage",
-   "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
-   "opublikowano": "2026-12-05T16:24:29Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 16:24:29 GMT",
-   "streszczenie": "A hostage situation is underway after an attack on a mining facility in Pakistan's southwestern Balochistan province by regional separatists. Several people were killed and around two dozen more Pakistani and foreign nationals have been taken hostage. Balochistan's top official said that around 950 people had been rescued and that an operation was underway to free the remaining hostages. Story by Caroline Baum."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "US Army firing squad executes convicted Fort Hood shooter Nidal Hasan",
-   "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan",
-   "opublikowano": "2026-12-05T16:04:23Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 16:04:23 GMT",
-   "streszczenie": "A US Army firing squad on Saturday executed Nidal Hasan, a former Army psychiatrist who killed 13 people in a 2009 terrorist attack at the Fort Hood military base. The execution took place in Texas and was the first carried out by the US military since 1961."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
-   "url": "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions",
-   "opublikowano": "2026-12-05T15:57:18Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 15:57:18 GMT",
-   "streszczenie": "UNESCO has added Algeria’s zellige mosaic art to its intangible heritage list. A form of glazed ceramic mosaic art known for its intricate geometric patterns, Zellige has adorned monuments, palaces, and traditional homes across North Africa for centuries. While Algeria's ambassador to the UN hailed the announcement, it has also reignited a long-standing cultural row between Algiers and Rabat over the art form's origins. A UNESCO spokesperson said both countries should \"celebrate this shared heritage,\" stressing the listing is not a recognition of ownership. Story by Carolyn Lamboley."
+   "tytul": "Ukraine peace talks plan includes path to ease sanctions on Russia",
+   "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+   "opublikowano": "2026-12-06T13:15:05Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:15:05 +0000",
+   "streszczenie": "European officials have outlined a framework for negotiations but say the process is stuck because Putin shows no interest in peace."
   },
   {
    "zrodlo": "Politico Europe",
@@ -1488,14 +1498,34 @@
    "streszczenie": "Christine Lagarde said on the ECB’s intranet that she intends to accept the job of WEF Chair."
   },
   {
-   "zrodlo": "Politico Europe",
+   "zrodlo": "Euronews",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "EU considers forcing Big Oil to store carbon as a condition to keep selling fossil fuels",
-   "url": "https://www.politico.eu/article/eu-considers-forcing-big-oil-to-store-carbon-as-a-condition-to-keep-selling-fossil-fuels/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-   "opublikowano": "2026-12-04T18:06:57Z",
-   "opublikowano_surowe": "Fri, 04 Dec 2026 18:06:57 +0000",
-   "streszczenie": "Rules could help channel money to a technology seen as vital for tackling climate change."
+   "tytul": "Moldova: Santa Claus parade marks opening of Chișinău Christmas market",
+   "url": "https://www.euronews.com/video/2026/12/06/moldova-santa-claus-parade-marks-opening-of-chisinau-christmas-market",
+   "opublikowano": "2026-12-06T13:31:53Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:31:53 +0100",
+   "streszczenie": "Around 500 people dressed as Santa Claus paraded through the streets of Chișinău on Saturday 5 December 2026, marking the start of the festive season. The festivities culminated in the lighting of the city's Christmas tree as heavy snow began to fall."
+  },
+  {
+   "zrodlo": "Euronews",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Qatar urges Europe to work together with the Gulf as one bloc during Doha Forum meetings",
+   "url": "https://www.euronews.com/2026/12/06/qatar-urges-europe-to-work-together-with-the-gulf-as-one-bloc-during-doha-forum-meetings",
+   "opublikowano": "2026-12-06T13:08:08Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:08:08 +0100",
+   "streszczenie": "Qatar and the Gulf are seeking cooperation with Europe as one bloc, in a joint effort to address global wars and geopolitical rivalries. During high-level meetings at the Doha Forum in Qatar, European and Gulf leaders discussed the urgency for diplomacy and cooperation in defence, energy and trade."
+  },
+  {
+   "zrodlo": "Euronews",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Turkish Cypriots head to the polls in pivotal parliamentary and local elections",
+   "url": "https://www.euronews.com/2026/12/06/turkish-cypriots-head-to-the-polls-in-pivotal-parliamentary-and-local-elections",
+   "opublikowano": "2026-12-06T12:35:36Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:35:36 +0100",
+   "streszczenie": "The vote comes a year after Turkish Cypriots overwhelmingly elected Tufan Erhürman as president of the self-declared territory in the island's north. Erhürman is a pro-reunification figure who is in favour of resuming talks with Greek Cypriots."
   },
   {
    "zrodlo": "Euronews",
@@ -1618,34 +1648,14 @@
    "streszczenie": "Uzbekistan’s Liberal Democratic Party has rebranded as “New Uzbekistan”, elected Saida Mirziyoyeva as its chair and adopted a political programme aimed at broadening its electoral base."
   },
   {
-   "zrodlo": "Euronews",
+   "zrodlo": "Euractiv",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Qatar and partners are doing 'everything we can' to push peace process, as Doha Forum opens",
-   "url": "https://www.euronews.com/2026/12/05/qatar-and-partners-are-doing-everything-we-can-to-push-peace-process-as-doha-forum-opens",
-   "opublikowano": "2026-12-05T11:59:30Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 12:59:30 +0100",
-   "streszczenie": "Qatar has pledged to continue mediating between Washington and Tehran despite difficulties in reaching a deal, while the UN chief has called for freedom of navigation through Hormuz and stressed that Middle East peace depends on Palestinian statehood."
-  },
-  {
-   "zrodlo": "Euronews",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "China tunnel fire kills 26 in world's deadliest such blaze in years",
-   "url": "https://www.euronews.com/2026/12/05/china-tunnel-fire-kills-26-in-worlds-deadliest-such-blaze-in-years",
-   "opublikowano": "2026-12-05T11:33:51Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 12:33:51 +0100",
-   "streszczenie": "The blaze was the world's deadliest road tunnel fire in years. Previous major tunnel fires have occurred in South Korea, northern China and in the Mont Blanc tunnel between France and Italy."
-  },
-  {
-   "zrodlo": "Euronews",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Latest news bulletin | December 5th, 2026 – Midday",
-   "url": "https://www.euronews.com/video/2026/12/05/latest-news-bulletin-december-5th-2026-midday",
-   "opublikowano": "2026-12-05T11:00:15Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 12:00:15 +0100",
-   "streszczenie": "Catch up with the most important stories from around Europe and beyond this December 5th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
+   "tytul": "French minister weighs in on ‘Putin’s propaganda’ over Kaliningrad",
+   "url": "https://www.rapporteur.com/news/french-minister-weighs-in-on-putins-propaganda-over-kaliningrad/",
+   "opublikowano": "2026-12-06T13:22:11Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:22:11 +0000",
+   "streszczenie": "Europeans have 'no intention' of blockading the Russian exclave on the Baltic Sea, Jean-Noël Barrot says"
   },
   {
    "zrodlo": "Euractiv",
@@ -1788,14 +1798,94 @@
    "streszczenie": "Carroll MacNeill is accused of pressuring a hospital chief over staffing shortages"
   },
   {
-   "zrodlo": "Euractiv",
+   "zrodlo": "RMF24",
    "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Flip by China averts UN climate science shutdown",
-   "url": "https://www.rapporteur.com/news/flip-by-china-averts-un-climate-science-shutdown/",
-   "opublikowano": "2026-12-04T13:45:16Z",
-   "opublikowano_surowe": "Fri, 04 Dec 2026 13:45:16 +0000",
-   "streszczenie": "Timeline for publication of key IPCC reports remains undecided, however"
+   "region": "poland",
+   "tytul": "IMGW ostrzega. Na północy mgły, w całej Polsce marznące opady",
+   "url": "https://www.rmf24.pl/fakty/pogoda/news-imgw-ostrzega-na-polnocy-mgly-w-calej-polsce-marznace-opady,nIdn,1029182",
+   "opublikowano": "2026-12-06T14:09:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 15:09:00 +0100",
+   "streszczenie": "IMGW ostrzega. Na północy mgły, w całej Polsce marznące opady"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Pościg ulicami Warszawy. 20-latek taranował radiowozy",
+   "url": "https://www.rmf24.pl/regiony/warszawa/news-poscig-ulicami-warszawy-20-latek-taranowal-radiowozy,nIdn,1029181",
+   "opublikowano": "2026-12-06T13:54:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:54:00 +0100",
+   "streszczenie": "Pościg ulicami Warszawy. 20-latek taranował radiowozy"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Zabił szefa firmy ubezpieczeniowej. Nie chce być traktowany jak bohater",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-zabil-szefa-firmy-ubezpieczeniowej-nie-chce-byc-traktowany-j,nIdn,1029180",
+   "opublikowano": "2026-12-06T13:30:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:30:00 +0100",
+   "streszczenie": "Zabił szefa firmy ubezpieczeniowej. Nie chce być traktowany jak bohater"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Oto najważniejszy kolor 2027 roku według Pantone. Koi zmysły i pasuje do wnętrz",
+   "url": "https://www.rmf24.pl/ciekawostki-rmf24/news-oto-najwazniejszy-kolor-2027-roku-wedlug-pantone-koi-zmysly-,nIdn,1029017",
+   "opublikowano": "2026-12-06T13:19:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:19:00 +0100",
+   "streszczenie": "Oto najważniejszy kolor 2027 roku według Pantone. Koi zmysły i pasuje do wnętrz"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Co prezydent powinien zrobić z ustawą budżetową? Krzysztof Szczucki gościem Porannej rozmowy w RMF FM",
+   "url": "https://www.rmf24.pl/fakty/polska/news-co-prezydent-powinien-zrobic-z-ustawa-budzetowa-krzysztof-sz,nIdn,1029170",
+   "opublikowano": "2026-12-06T13:00:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:00:00 +0100",
+   "streszczenie": "Co prezydent powinien zrobić z ustawą budżetową? Krzysztof Szczucki gościem Porannej rozmowy w RMF FM"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Już dziś wielki powrót „Rancza”. Piotr Pręgowski: Będzie trzęsienie ziemi",
+   "url": "https://www.rmf24.pl/fakty/kultura/news-juz-dzis-wielki-powrot-rancza-piotr-pregowski-bedzie-trzesie,nIdn,1029176",
+   "opublikowano": "2026-12-06T12:56:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:56:00 +0100",
+   "streszczenie": "Już dziś wielki powrót „Rancza”. Piotr Pręgowski: Będzie trzęsienie ziemi"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "„Może oznaczać koniec ludzkości”. Tak Stephen Hawking ostrzegał przed AI",
+   "url": "https://www.rmf24.pl/fakty/nauka/news-moze-oznaczac-koniec-ludzkosci-tak-stephen-hawking-ostrzegal,nIdn,1029013",
+   "opublikowano": "2026-12-06T12:28:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:28:00 +0100",
+   "streszczenie": "„Może oznaczać koniec ludzkości”. Tak Stephen Hawking ostrzegał przed AI"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Polskie myśliwce przechwyciły rosyjski samolot nad Bałtykiem",
+   "url": "https://www.rmf24.pl/fakty/polska/news-polskie-mysliwce-przechwycily-rosyjski-samolot-nad-baltykiem,nIdn,1029175",
+   "opublikowano": "2026-12-06T12:26:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:26:00 +0100",
+   "streszczenie": "Polskie myśliwce przechwyciły rosyjski samolot nad Bałtykiem"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Wołodymyr Zełenski odznaczył Polaków. „Dziękuję za waszą troskę”",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-wolodymyr-zelenski-odznaczyl-polakow-dziekuje-za-wasza-trosk,nIdn,1029174",
+   "opublikowano": "2026-12-06T11:59:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:59:00 +0100",
+   "streszczenie": "Wołodymyr Zełenski odznaczył Polaków. „Dziękuję za waszą troskę”"
   },
   {
    "zrodlo": "RMF24",
@@ -1858,94 +1948,144 @@
    "streszczenie": "Jedziesz zimą w góry? Sprawdź, gdzie brak łańcuchów śniegowych skończy się kłopotami"
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Zamknięte drzwi autokaru i porzucona naczepa w tunelu. Szokujące ustalenia po pożarze w Chinach",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-zamkniete-drzwi-autokaru-i-porzucona-naczepa-w-tunelu-szokuj,nIdn,1029158",
-   "opublikowano": "2026-12-06T08:03:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:03:00 +0100",
-   "streszczenie": "Zamknięte drzwi autokaru i porzucona naczepa w tunelu. Szokujące ustalenia po pożarze w Chinach"
+   "tytul": "Dywan, pager i pas. Świat obsypuje Trumpa prezentami",
+   "url": "https://tvn24.pl/biznes/pieniadze/dywan-pager-i-pas-swiat-obsypuje-trumpa-prezentami-st9375034?source=rss",
+   "opublikowano": "2026-12-06T14:11:33Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:11:33 GMT",
+   "streszczenie": "Dywan z podobizną Donalda Trumpa, sztabka złota, replika złotej korony i luksusowy Boeing 747 - to tylko niektóre z prezentów, jakie prezydent USA otrzymał od zagranicznych przywódców i przedstawicieli biznesu. Zdaniem mediów wystawne podarunki mogą służyć zabieganiu o jego uwagę i polityczną przychylność."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Bp Stefan Regmunt nie żyje. Kilka lat temu otrzymał karę z Watykanu",
-   "url": "https://www.rmf24.pl/fakty/polska/news-bp-stefan-regmunt-nie-zyje-kilka-lat-temu-otrzymal-kare-z-wa,nIdn,1029159",
-   "opublikowano": "2026-12-06T07:51:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:51:00 +0100",
-   "streszczenie": "Bp Stefan Regmunt nie żyje. Kilka lat temu otrzymał karę z Watykanu"
+   "tytul": "\"Słabości w matematyce\". Niepokojące odkrycie OpenAI i Anthropica",
+   "url": "https://tvn24.pl/biznes/tech/openai-i-anthropic-wykryly-podatnosci-w-kryptografii-firmy-uspokajaja-ale-apeluja-o-szybka-zmiane-standardow-st9374781?source=rss",
+   "opublikowano": "2026-12-06T14:00:58Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:00:58 GMT",
+   "streszczenie": "Podatności w systemach kryptograficznych odpowiadających za ochronę internetu nie stanowią obecnie bezpośredniego zagrożenia dla społeczeństwa - poinformowały OpenAI i Anthropic we wspólnym oświadczeniu. Firmy zaapelowały jednak o przyspieszenie wdrażania odporniejszych metod szyfrowania danych."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Bawili się na nim Kennedy, Churchill i Callas. Najsłynniejszy jacht świata sprzedany",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-bawili-sie-na-nim-kennedy-churchill-i-callas-najslynniejszy-,nIdn,1028989",
-   "opublikowano": "2026-12-06T07:46:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:46:00 +0100",
-   "streszczenie": "Bawili się na nim Kennedy, Churchill i Callas. Najsłynniejszy jacht świata sprzedany"
+   "tytul": "Metropolita krakowski odznaczony przez prezydenta Ukrainy",
+   "url": "https://tvn24.pl/krakow/krakow-kardynal-grzegorz-rys-odznaczony-przez-prezydenta-ukrainy-st9374768?source=rss",
+   "opublikowano": "2026-12-06T13:46:19Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:46:19 GMT",
+   "streszczenie": "Kardynał Grzegorz Ryś znalazł się wśród osób odznaczonych przez prezydenta Ukrainy Wołodymyra Zełenskiego. Metropolita krakowski otrzymał Order \"Za Zasługi\" III stopnia. Wyróżniono również troje polskich działaczy."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Szef CIA psuje narrację Trumpa. Ujawnia prawdziwy cel Putina",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-szef-cia-psuje-narracje-trumpa-ujawnia-prawdziwy-cel-putina,nIdn,1029156",
-   "opublikowano": "2026-12-06T07:25:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:25:00 +0100",
-   "streszczenie": "Szef CIA psuje narrację Trumpa. Ujawnia prawdziwy cel Putina"
+   "tytul": "\"Skończy się era płatnej A4\". Minister zapowiada duże zmiany",
+   "url": "https://tvn24.pl/biznes/moto/skonczy-sie-era-platnej-a4-minister-zapowiada-duze-zmiany-st9374993?source=rss",
+   "opublikowano": "2026-12-06T13:37:50Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:37:50 GMT",
+   "streszczenie": "Za sto dni przejazd odcinkiem autostrady A4 między Krakowem a Katowicami stanie się bezpłatny - przekazał minister infrastruktury Dariusz Klimczak. Zarządzanie trasą przejmie wówczas Generalna Dyrekcja Dróg Krajowych i Autostrad od spółki Stalexport Autostrada Małopolska. Oznacza to darmowe przejazdy dla samochodów osobowych i motocykli oraz objęcie pojazdów ciężarowych systemem e-TOLL."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Papież śpiewa hit Arethy Franklin. Niezwykły koncert w Watykanie",
-   "url": "https://www.rmf24.pl/strona-glowna/news-papiez-spiewa-hit-arethy-franklin-niezwykly-koncert-w-watyka,nIdn,1029157",
-   "opublikowano": "2026-12-06T07:16:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:16:00 +0100",
-   "streszczenie": "Papież śpiewa hit Arethy Franklin. Niezwykły koncert w Watykanie"
+   "tytul": "Policyjny pościg za pijanym kierowcą. Jechał bez uprawnień, był poszukiwany",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/marki-policyjny-poscig-za-pijanym-kierowca-jechal-bez-uprawnien-uszkodzil-dwa-radiowozy-st9374778?source=rss",
+   "opublikowano": "2026-12-06T13:22:32Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:22:32 GMT",
+   "streszczenie": "W niedzielę wczesnym popołudniem doszło do policyjnego pościgu za kierującym Toyotą. Mężczyzna jechał rozbitym autem i zignorował sygnały mundurowych do zatrzymania się. Podczas próby ucieczki uszkodził dwa radiowozy. 20-latek nie posiadał uprawnień do kierowania i był poszukiwany. Miał prawie promil alkoholu w organizmie."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Ludzka hibernacja? Kobieta z Holandii przez 30 lat przesypiała każdą zimę",
-   "url": "https://www.rmf24.pl/fakty/nauka/news-ludzka-hibernacja-kobieta-z-holandii-przez-30-lat-przesypial,nIdn,1028426",
-   "opublikowano": "2026-12-06T07:14:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:14:00 +0100",
-   "streszczenie": "Ludzka hibernacja? Kobieta z Holandii przez 30 lat przesypiała każdą zimę"
+   "tytul": "\"Kto kosztuje więcej podatników?\" Król Karol, prezydent Niemiec czy Karol Nawrocki. Radosław Sikorski porównuje",
+   "url": "https://konkret24.tvn24.pl/polska/kto-kosztuje-wiecej-podatnikow-krol-karol-prezydent-niemiec-czy-karol-nawrocki-radoslaw-sikorski-porownuje-st9366864?source=rss",
+   "opublikowano": "2026-12-06T13:05:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:05:00 GMT",
+   "streszczenie": "Radosław Sikorski zestawił wydatki \"na Karola Nawrockiego\" z wydatkami na króla Wielkiej Brytanii i prezydenta Niemiec. Wynika z nich, że Polacy na prezydenta \"wydają\" więcej niż Brytyjczycy i Niemcy na głowy swoich państw. Sprawdzamy, czy liczby podane na grafikach są zgodne z prawdą i czy takie porównanie ma sens."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Zniszczone auta, podtopione domy. Malownicze wyspy mierzą się z powodzią",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-zniszczone-auta-podtopione-domy-malownicze-wyspy-mierza-sie-,nIdn,1029155",
-   "opublikowano": "2026-12-06T07:01:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:01:00 +0100",
-   "streszczenie": "Zniszczone auta, podtopione domy. Malownicze wyspy mierzą się z powodzią"
+   "tytul": "Akcja ratunkowa na promie Bursztyn Unity. Podejrzewano udar u członka załogi",
+   "url": "https://tvn24.pl/szczecin/swinoujscie-akcja-ratunkowa-na-promie-bursztyn-unity-podejrzewano-udar-u-czlonka-zalogi-st9374716?source=rss",
+   "opublikowano": "2026-12-06T12:52:39Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:52:39 GMT",
+   "streszczenie": "Służby ratunkowe ewakuowały członka załogi promu Bursztyn Unity, u którego podejrzewano udar. Akcja odbyła się w sobotę wieczorem, gdy jednostka znajdowała się w Świnoujściu."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "17 kilometrów nieprzerwanego zjazdu. Nowy ranking najdłuższych tras narciarskich świata",
-   "url": "https://www.rmf24.pl/ciekawostki-rmf24/news-17-kilometrow-nieprzerwanego-zjazdu-nowy-ranking-najdluzszyc,nIdn,1028762",
-   "opublikowano": "2026-12-06T06:46:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:46:00 +0100",
-   "streszczenie": "17 kilometrów nieprzerwanego zjazdu. Nowy ranking najdłuższych tras narciarskich świata"
+   "tytul": "Sprawdzili 570 adresów, zatrzymali 99 poszukiwanych. Akcja trwała jeden dzień",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-w-ciagu-jednego-dnia-policja-zatrzymala-99-poszukiwanych-st9374739?source=rss",
+   "opublikowano": "2026-12-06T12:40:40Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:40:40 GMT",
+   "streszczenie": "Tylko jednego dnia stołeczni policjanci zatrzymali 99 poszukiwanych. Osoby te były ścigane listami gończymi i nakazami doprowadzenia wydanymi przez sądy i prokuratury. W akcji brało udział 650 funkcjonariuszy."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Australia: Surfer zginął po ataku rekina u wybrzeży Nowej Południowej Walii",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-australia-surfer-zginal-po-ataku-rekina-u-wybrzezy-nowej-pol,nIdn,1029153",
-   "opublikowano": "2026-12-06T06:40:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:40:00 +0100",
-   "streszczenie": "Australia: Surfer zginął po ataku rekina u wybrzeży Nowej Południowej Walii"
+   "tytul": "Masowa blokada kont na Facebooku i Instagramie. Meta podała dane",
+   "url": "https://tvn24.pl/biznes/ze-swiata/australia-meta-zablokowala-1-5-miliona-kont-osob-ponizej-16-roku-zycia-st9374648?source=rss",
+   "opublikowano": "2026-12-06T12:36:03Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:36:03 GMT",
+   "streszczenie": "Ponad 1,5 miliona kont na Facebooku i Instagramie zostało zablokowanych w Australii - poinformował w niedzielę koncern Meta. To efekt przepisów zakazujących korzystania z mediów społecznościowych osobom poniżej 16. roku życia."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Poseł Konfederacji Michał Wawer o ciążach z podejrzeniem choroby i z gwałtu. \"Mam nadzieję, że wszyscy państwo słyszą\"",
+   "url": "https://tvn24.pl/polska/posel-konfederacji-michal-wawer-o-ciazach-z-podejrzeniem-choroby-i-z-gwaltu-poslanka-lewicy-mam-nadzieje-ze-panstwo-to-slysza-st9374496?source=rss",
+   "opublikowano": "2026-12-06T12:29:43Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:29:43 GMT",
+   "streszczenie": "Poseł Konfederacji Michał Wawer w \"Kawie na ławę\" w TVN24 mówił, co zrobiłby, gdyby przyszła do niego żona bądź córka i powiedziała o ciąży z podejrzeniem choroby czy ciąży z gwałtu. - Mam nadzieję, że wszyscy państwo słyszą - komentowała posłanka Lewicy Katarzyna Kotula. Dorota Łoboda (KO) mówiła z kolei o referendum w sprawie aborcji i tłumaczyła, dlaczego to \"nie ma sensu\"."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Kolejny rosyjski samolot przechwycony nad Bałtykiem",
+   "url": "https://tvn24.pl/polska/kolejny-rosyjski-samolot-przechwycony-nad-baltykiem-st9374759?source=rss",
+   "opublikowano": "2026-12-06T12:14:14Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:14:14 GMT",
+   "streszczenie": "Polskie myśliwce przechwyciły rosyjski samolot rozpoznawczy Ił-20 około 20 kilometrów na północny zachód od Ustki - przekazał wicepremier, szef MON Władysław Kosiniak-Kamysz. Poinformował, że Rosjanie nie naruszyli polskiej przestrzeni powietrznej."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Zniknęła flaga z jednego z najbardziej rozpoznawalnych miejsc. Miasto wyjaśnia",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-bez-flagi-na-rondzie-radoslawa-wiadomo-co-sie-z-nia-stalo-i-kiedy-wroci-st9374563?source=rss",
+   "opublikowano": "2026-12-06T12:04:11Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:04:11 GMT",
+   "streszczenie": "Mieszkańcy Warszawy przejeżdżający czy spacerujący w ostatnich dniach w okolicy ronda Zgrupowania AK \"Radosław\" mogli zauważyć, że coś się zmieniło. Na górującym nad ulicami maszcie nie powiewa już flaga Polski. Jej zniknięcie nie jest jednak przypadkowe. Miasto wyjaśnia, co się stało i kiedy flaga ponownie pojawi się w tym miejscu."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Pogoda na 16 dni: przetasowanie tuż przed świętami Bożego Narodzenia",
+   "url": "https://tvn24.pl/tvnmeteo/prognoza/pogoda-na-16-dni-przetasowanie-tuz-przed-swietami-bozego-narodzenia-prognoza-dlugoterminowa-st9374645?source=rss",
+   "opublikowano": "2026-12-06T11:33:49Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:33:49 GMT",
+   "streszczenie": "Po weekendzie zima złagodnieje, ale nie na długo, ponieważ na horyzoncie widać już ochłodzenie. Jak bardzo spadnie temperatura? I jak będzie wyglądało kolejne przetasowanie w pogodzie? Sprawdź w autorskiej długoterminowej prognozie Tomasza Wasilewskiego."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Nagranie z okolic Dorohuska. \"Huknęło tak mocno, że trzęsły się rolety\"",
+   "url": "https://tvn24.pl/lublin/ostrow-kolo-dorohuska-huknelo-tak-mocno-ze-trzesly-sie-rolety-nagranie-st9374575?source=rss",
+   "opublikowano": "2026-12-06T11:27:44Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:27:44 GMT",
+   "streszczenie": "W sobotę wieczorem Rosja przeprowadziła kolejny atak powietrzny na Ukrainę. Według wojska jedno z uderzeń nastąpiło około dwóch kilometrów od polskiej granicy, na wysokości Dorohuska. \"Huknęło tak mocno, że trzęsły się rolety\" - relacjonowała mieszkanka pobliskiego Ostrowa (Lubelskie), która przesłała redakcji Kontaktu24 nagranie z monitoringu, na którym najprawdopodobniej widać moment eksplozji za polską granicą."
   },
   {
    "zrodlo": "TVN24",
@@ -1958,144 +2098,254 @@
    "streszczenie": "Kurs Bitcoina spadł w sobotę do najniższego poziomu od stycznia 2024 roku, tracąc w miesiąc połowę wartości. Wyprzedaż przyspieszyła po ostrzeżeniu amerykańskiej Agencji Bezpieczeństwa Narodowego, że rozwój sztucznej inteligencji i technologii kwantowych może doprowadzić do złamania zabezpieczeń kryptograficznych."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Azory. Prawie 100 osób bez dachu nad głową. \"Ostrzeżenia były niewystarczające\"",
-   "url": "https://tvn24.pl/tvnmeteo/swiat/azory-prawie-100-osob-bez-dachu-nad-glowa-ostrzezenia-byly-niewystarczajace-st9374455?source=rss",
-   "opublikowano": "2026-12-06T10:23:09Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:23:09 GMT",
-   "streszczenie": "Portugalska wyspa Sao Miguel podnosi się po sobotnich ulewach, które doprowadziły do powodzi i osuwisk. Niemal 100 osób straciło dach nad głową, a straty są szacowane na kilka milionów euro. Krajowa agencja meteorologiczna przyznała, że wydane ostrzeżenia były niewystarczające."
+   "tytul": "Pościg ulicami Warszawy. Kierowca staranował radiowóz",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/poscig-ulicami-warszawy-kierowca-staranowal-radiowoz/",
+   "opublikowano": "2026-12-06T13:26:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:26:00 +0100",
+   "streszczenie": "Pijany 20-latek bez uprawnień do kierowania samochodami nie zatrzymał się do policyjnej kontroli. Rozpoczął się pościg ulicami Warszawy, którego finał rozegrał się przy centrum handlowym w Markach. Mężczyzna, nie chcąc zostać złapanym, staranował jeden z radiowozów."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Jego mundur płonął, a on nadal walczył z ogniem",
-   "url": "https://tvn24.pl/swiat/kazachstan-plonal-mu-mundur-on-dalej-gasil-pozar-jest-nagranie-st9374510?source=rss",
-   "opublikowano": "2026-12-06T10:23:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:23:00 GMT",
-   "streszczenie": "Kazachski strażak Dauren Tungatow kontynuował akcję gaśniczą, mimo że jego mundur zajął się ogniem. Ratownik odniósł lekkie obrażenia, ale jego życiu nie zagraża niebezpieczeństwo. Za odwagę i poświęcenie został odznaczony przez prezydenta Kazachstanu."
+   "tytul": "Zełenski odznaczył kardynała Rysia. \"Za znaczący, osobisty wkład\"",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/kardynal-rys-odznaczony-przez-zelenskiego-za-znaczacy-osobisty-wklad/",
+   "opublikowano": "2026-12-06T13:04:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:04:00 +0100",
+   "streszczenie": "Kardynał Grzegorz Ryś został uhonorowany przez prezydenta Ukrainy Orderem Za Zasługi III stopnia za znaczący osobisty wkład w realizację inicjatyw humanitarnych i charytatywnych, międzynarodowe wsparcie dla walczącego z Rosją kraju oraz popularyzację wolontariatu na świecie. Wśród wyróżnionych przez Wołodymyra Zełenskiego znalazł się też m.in. Stefan Melnyk, działacz i radny z gminy Dywity."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Robią zakupy, ale niczego nie dostają. Nowy trend wśród młodych",
-   "url": "https://tvn24.pl/biznes/pieniadze/dopaminowe-zakupy-podbijaja-koree-poludniowa-nowy-trend-wsrod-mlodych-osob-st9374551?source=rss",
-   "opublikowano": "2026-12-06T10:21:06Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:21:06 GMT",
-   "streszczenie": "W Korei Południowej rośnie popularność fikcyjnych sklepów internetowych. \"Dopaminowe zakupy\" mają poprawiać nastrój bez uszczuplania portfela oraz stanowić odpowiedź na problemy finansowe młodego pokolenia - informuje Euronews. Eksperci ostrzegają, że zamiast ograniczać konsumpcję, mogą wzmacniać potrzebę kupowania."
+   "tytul": "Podpalenie stacji Starlink. Wiadomo, co z zarzutami dla podejrzanych",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/podpalenie-stacji-starlink-wiadomo-co-z-zarzutami-dla-podejrzanych/",
+   "opublikowano": "2026-12-06T12:54:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:54:00 +0100",
+   "streszczenie": "Obywatele Turcji podejrzewani o podpalenie stacji bazowej Starlink w Woli Krobowskiej prawdopodobnie w poniedziałek będą doprowadzeni do prokuratury, gdzie śledczy chcą postawić im zarzuty - dowiedział się Polsat News. Mężczyźni przebywają obecnie w Krakowie, bo ich samolot musiał tam lądować ze względu na warunki pogodowe."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Mieszkańcy przecierają oczy. Nad Serockiem lata Święty Mikołaj",
-   "url": "https://tvn24.pl/tvnwarszawa/okolice/swiety-mikolaj-lata-nad-serockiem-mieszkancy-przecieraja-oczy-st9374000?source=rss",
-   "opublikowano": "2026-12-06T09:44:08Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:44:08 GMT",
-   "streszczenie": "Jeden z mieszkańców Serocka wcielił się w Świętego Mikołaja, przerabiając swoją motoparalotnię na świetliste sanie z reniferami. Jego nietypowy przelot nad miastem wywołał duże poruszenie wśród mieszkańców."
+   "tytul": "Incydent z rosyjskim samolotem nad Bałtykiem. W akcji polskie wojsko",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/incydent-z-rosyjskim-samolotem-nad-baltykiem-w-akcji-polskie-wojsko/",
+   "opublikowano": "2026-12-06T12:14:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:14:00 +0100",
+   "streszczenie": "Szef MON poinformował o kolejnym incydencie z rosyjskim samolotem rozpoznawczym Ił-20 nad Bałtykiem. Nasza para dyżurna z Malborka przechwyciła rosyjską maszynę ok. 20 km na północny zachód od Ustki - przekazał w niedzielę Władysław Kosiniak-Kamysz. Jak uściślił, Rosjanie nie naruszyli naszej strefy powietrznej, ale stanowili zagrożenie dla innych samolotów."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "\"To robią zarówno Chińczycy, jak i Rosjanie\". Wojciech Skrzypek o slopagandzie",
-   "url": "https://tvn24.pl/polska/slopaganda-slowem-2026-roku-co-to-jest-st9374393?source=rss",
-   "opublikowano": "2026-12-06T09:38:43Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:38:43 GMT",
-   "streszczenie": "Jesteśmy w stanie spreparować filmik, nagranie, artykuł, który nie będzie się niczym różnił od normalnej treści - mówił w TVN24 Wojciech Skrzypek, autor podcastu \"Czas przyszły\" w TVN24+. Tłumaczył, czym jest slopaganda i w jaki sposób się ją wykorzystuje."
+   "tytul": "Pełczyńska-Nałęcz ujawnia kulisy pracy w rządzie. \"Premier zagroził mi utratą stołka\"",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/pelczynska-nalecz-ujawnia-kulisy-pracy-w-rzadzie-premier-zagrozil-mi-utrata-stolka/",
+   "opublikowano": "2026-12-06T11:25:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:25:00 +0100",
+   "streszczenie": "- Doszło do rozmowy na nieformalnej Radzie Ministrów, gdzie premier zagroził mi utratą stołka - ujawniła w Politycznym WF-ie z gościem Katarzyna Pełczyńska-Nałęcz. Była minister funduszy i polityki regionalnej mówiła o próbie politycznego uduszenia, a także oceniła kandydaturę Macieja Berka do Trybunału Konstytucyjnego."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Spłonął fiński domek, w środku strażacy znaleźli ciało",
-   "url": "https://tvn24.pl/katowice/ruda-slaska-tragiczny-pozar-domu-w-srodku-strazacy-znalezli-cialo-st9374463?source=rss",
-   "opublikowano": "2026-12-06T09:34:15Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:34:15 GMT",
-   "streszczenie": "Tragiczny pożar w Rudzie Śląskiej. Po ugaszeniu pożaru fińskiego domku strażacy znaleźli ciało mężczyzny."
+   "tytul": "Rodzice trafili do aresztu. Ich czteromiesięczny syn walczy o życie w szpitalu",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/rodzice-trafili-do-aresztu-ich-czteromiesieczny-syn-walczy-o-zycie-w-szpitalu/",
+   "opublikowano": "2026-12-06T11:09:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:09:00 +0100",
+   "streszczenie": "Na trzy miesiące trafią do aresztu Ukrainka oraz Azer, których syn trafił do szpitala z poważnymi, zagrażającymi życiu obrażeniami głowy. Czteromiesięczny chłopiec był najpewniej ofiarą przemocy od urodzenia. - Jeżeli okazałoby się, że najgorsze rokowania się sprawdzą, wtedy możemy mówić nawet o zarzucie zabójstwa - przekazał rzecznik prokuratury."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Ceny paliw w niedzielę",
-   "url": "https://tvn24.pl/biznes/pieniadze/ceny-paliw-w-niedziele-6-grudnia-2026-nowe-stawki-st9374360?source=rss",
-   "opublikowano": "2026-12-06T09:11:12Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:11:12 GMT",
-   "streszczenie": "W niedzielę, 6 grudnia, na stacjach paliw obowiązują ceny maksymalne. Zgodnie z ostatnim obwieszczeniem ministra energii Miłosza Motyki benzyna oraz olej napędowy są tańsze w porównaniu z piątkiem."
+   "tytul": "Emocje w programie Rymanowskiego. \"Nie spodziewałem się tego po tobie\"",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/emocje-w-programie-rymanowskiego-nie-spodziewalem-sie-tego-po-tobie/",
+   "opublikowano": "2026-12-06T10:22:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:22:00 +0100",
+   "streszczenie": "- Tak chcieli z nami współpracować, że ustami rzeczniczki PiS-u pani Beaty Mazurek mówili, że PSL trzeba wyeliminować z życia - powiedział w Śniadaniu Rymanowskiego Piotr Zgorzelski, odnosząc się do deklaracji PiS z 2023 roku o chęci stworzenia koalicji z ludowcami. Według wicemarszałka Sejmu to słowa, które można porównać z padającymi w latach 30. ubiegłego wieku."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Bez koszulki spacerował po zamarzniętym Morskim Oku. Nagranie",
-   "url": "https://tvn24.pl/krakow/morskie-oko-bez-koszulki-spacerowal-po-zamarznietym-jeziorze-nagranie-st9374409?source=rss",
-   "opublikowano": "2026-12-06T08:55:43Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:55:43 GMT",
-   "streszczenie": "Mężczyzna bez koszulki spacerował po zamarzniętej tafli Morskiego Oka, podczas gdy inna osoba go nagrywała. Jak przekazał pan Dawid, autor materiału przesłanego na Kontakt24, na lodzie przebywało wówczas około 50 osób. Ratownicy TOPR regularnie ostrzegają, że wchodzenie na zamarznięte tatrzańskie stawy może być niebezpieczne."
+   "tytul": "Dziś wieczorem Mikołajkowy Blok Reklamowy. Włącz Polsat o 18:45 i pomóż dzieciom",
+   "url": "https://www.polsatnews.pl/wydarzenia/2026-12-06/dzis-wieczorem-mikolajkowy-blok-reklamowy-wlacz-polsat-o-1845-i-pomoz-dzieciom/",
+   "opublikowano": "2026-12-06T09:54:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:54:00 +0100",
+   "streszczenie": "Już dziś wieczorem, w mikołajkową niedzielę 6 grudnia, po raz 23. na antenie Telewizji Polsat zostanie wyemitowany Mikołajkowy Blok Reklamowy. To jedna z najpopularniejszych akcji charytatywnych w Polsce, a przy tym najprostszych - nie wymaga wysyłania SMS-ów ani robienia przelewów. Wystarczy włączyć Polsat o 18:45 i obejrzeć reklamy. Dochód trafi do podopiecznych Fundacji Polsat."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Marznące opady nie odpuszczają. Na ulice wyjechały posypywarki",
-   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-marznace-opady-nie-odpuszczaja-na-ulice-wyjechaly-posypywarki-st9374394?source=rss",
-   "opublikowano": "2026-12-06T08:37:09Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:37:09 GMT",
-   "streszczenie": "W niedzielę o godzinie 5.30 na ulice Warszawy wyjechało 170 pługoposypywarek. Akcja przeciw możliwej gołoledzi obejmuje 1500 kilometrów dróg, którymi kursują autobusy miejskie - poinformował stołeczny Zarząd Oczyszczania Miasta."
+   "tytul": "Nie żyje biskup Stefan Regmunt. \"Zakończył swoją ziemską pielgrzymkę\"",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/nie-zyje-biskup-stefan-regmunt-zakonczyl-swoja-ziemska-pielgrzymke/",
+   "opublikowano": "2026-12-06T09:14:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:14:00 +0100",
+   "streszczenie": "Nie żyje bp Stefan Regmunt, emerytowany biskup diecezji zielonogórsko-gorzowskiej. Duchowny zmarł w niedzielę nad ranem w Szpitalu Uniwersyteckim w Zielonej Górze w wieku 75 lat. Przed kilkoma laty bp Regmunt otrzymał zakaz m.in. uczestniczenia w publicznych celebracjach na terenie diecezji."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wysłała paczkę. Nie zauważyła, że w środku był kot",
-   "url": "https://tvn24.pl/tvnmeteo/swiat/wyslala-paczke-nie-zauwazyla-ze-w-srodku-byl-kot-st9374392?source=rss",
-   "opublikowano": "2026-12-06T08:35:15Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:35:15 GMT",
-   "streszczenie": "Rebekah Veal z Dakoty Południowej na własnej skórze przekonała się o tym, że warto sprawdzać, co jest w paczce, którą zamierza się nadać. Zwłaszcza, jeśli jest się właścicielem kochającego kartony kota."
+   "tytul": "Prezydentura Nawrockiego oceniona. Polacy odpowiedzieli, czy jest ponadpartyjny",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/prezydentura-nawrockiego-oceniona-polacy-odpowiedzieli-czy-jest-ponadpartyjny/",
+   "opublikowano": "2026-12-06T09:03:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 10:03:00 +0100",
+   "streszczenie": "Zdaniem ponad 51 proc. Polaków prezydentura Karola Nawrockiego nie jest ponadpartyjna, a przeciwne zdanie w tej kwestii ma niespełna 27 proc. - wynika z sondażu SW Research dla Rzeczpospolitej. Więcej niż co piąty badany nie ma w tej sprawie zdania."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Szukali szansy na \"lepsze warunki życia\", starli się ze strażnikami. Surowe wyroki",
-   "url": "https://tvn24.pl/swiat/maroko-20-lat-wiezienia-za-probe-silowego-wdarcia-sie-do-melilli-st9374385?source=rss",
-   "opublikowano": "2026-12-06T08:11:08Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:11:08 GMT",
-   "streszczenie": "Sąd w mieście Nador, na północnym wschodzie Maroka, skazał na 20 lat więzienia dwóch obywateli tego kraju, którzy w lipcu podjęli nieudaną próbę wdarcia się do Melilli, hiszpańskiej eksklawy w Afryce Północnej. W trakcie zdarzenia doszło do starcia migrantów ze strażnikami granicznymi."
+   "tytul": "Gołoledź i gęste mgły w Polsce. IMGW wydał podwójne ostrzeżenia",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/gololedz-i-geste-mgly-w-polsce-imgw-wydal-podwojne-ostrzezenia/",
+   "opublikowano": "2026-12-06T08:21:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 09:21:00 +0100",
+   "streszczenie": "Niemal całą Polskę objęto ostrzeżeniami meteorologicznymi pierwszego stopnia. IMGW alarmuje przed marznącymi opadami powodującymi gołoledź oraz gęstymi mgłami, które miejscami mogą ograniczać widzialność do poniżej 200 metrów. Sytuację w Rzeszowie sprawdziła reporterka Polsat News Katarzyna Szczyrek."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "To szósta taka niedziela w 2026 roku",
-   "url": "https://tvn24.pl/biznes/pieniadze/niedziela-handlowa-6-grudnia-2026-czy-sklepy-sa-otwarte-st9374401?source=rss",
-   "opublikowano": "2026-12-06T08:08:59Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:08:59 GMT",
-   "streszczenie": "Dziś, 6 grudnia, przypada pierwsza w tym miesiącu niedziela handlowa. Otwarte mogą być zarówno małe sklepy, jak i supermarkety oraz centra handlowe. Zakaz handlu nie będzie obowiązywał także w dwie kolejne niedziele poprzedzające święta Bożego Narodzenia - 13 i 20 grudnia."
+   "tytul": "Śmiertelny atak rekina, nie żyje surfer. \"Nie wynurzył się na powierzchnię\"",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/smiertelny-atak-rekina-nie-zyje-surfer-nie-wynurzyl-sie-na-powierzchnie/",
+   "opublikowano": "2026-12-06T07:52:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 08:52:00 +0100",
+   "streszczenie": "Szczątki zaginionego surfera, który został zaatakowany przez rekina i fragment jego deski surfingowej odnaleziono na południowym wschodzie Australii - przekazała tamtejsza policja. Plaża Handkerchief Beach została zamknięta, a funkcjonariusze przeszukują teren."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "W tunelu wybuchł pożar, kierowca autokaru nie wypuścił pasażerów",
-   "url": "https://tvn24.pl/swiat/w-tunelu-wybuchl-pozar-kierowca-autokaru-nie-wypuscil-pasazerow-st9374341?source=rss",
-   "opublikowano": "2026-12-06T08:06:10Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:06:10 GMT",
-   "streszczenie": "W chińskiej prowincji Fujian doszło do pożaru w tunelu. Zginęło w nim 26 osób. W niedzielę media podały, że wszystkie ofiary to pasażerowie jednego autokaru. Powołując się na relacje ocalałych, opisały zachowanie kierowcy."
+   "tytul": "Zełenski apeluje do Trumpa. \"Zmieńcie taktykę wobec Putina\"",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-06/zelenski-apeluje-do-trumpa-zmiencie-taktyke-wobec-putina/",
+   "opublikowano": "2026-12-06T07:30:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 08:30:00 +0100",
+   "streszczenie": "- Zmieńcie taktykę wobec Putina i zmuszajcie go do rozmów w dowolnej formule - zaapelował do amerykańskiej administracji prezydent Ukrainy Wołodymyr Zełenski. W wywiadzie dla stacji Newsmax ocenił, że dotychczasowe podejście Waszyngtonu nie skłania rosyjskiego przywódcy do zakończenia wojny. Odniósł się również do działań amerykańskich negocjatorów."
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Kamienica przy Rondzie ONZ. Ponad sto lat historii i niepewna przyszłość",
-   "url": "https://tvn24.pl/tvnwarszawa/wola/warszawa-kamienica-przy-rondzie-onz-ponad-sto-lat-historii-i-niepewna-przyszlosc-st9369963?source=rss",
-   "opublikowano": "2026-12-06T07:56:33Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:56:33 GMT",
-   "streszczenie": "Oddala się perspektywa sprzedaży zabytkowej kamienicy Lejba Osnosa przy Rondzie ONZ i sąsiedniego budynku przy Ciepłej 3. Ratusz wstrzymał przygotowania. W ministerstwie badają legalność decyzji komunalizacyjnej sprzed ponad 30 lat, pojawił się również wątek spadkowy. Tymczasem historię rodzinnej nieruchomości postanowił odtworzyć wnuk jej przedwojennego właściciela, amerykański dziennikarz."
+   "tytul": "Zaledwie 13 km od Polski wisi gigantyczny most dla pieszych. Do niedawna był rekordzistą",
+   "url": "https://www.polsatnews.pl/ciekawostki/2026-12-06/zaledwie-13-km-od-polski-wisi-gigantyczny-most-dla-pieszych-do-niedawna-byl-rekordzista/",
+   "opublikowano": "2026-12-06T07:26:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 08:26:00 +0100",
+   "streszczenie": "W pobliżu polskiej granicy, w czeskiej gminie Dolní Morava, znajduje się Sky Bridge 721, jeden z najdłuższych wiszących mostów dla pieszych na świecie. Do 2024 roku był rekordzistą. Potem wyprzedziła go konstrukcja węgierska, dłuższa zaledwie o dwa metry."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Katolicy powinni pamiętać o 8 grudnia. Szczególna godzina przypada tylko raz w roku",
+   "url": "https://www.polsatnews.pl/ciekawostki/2026-12-06/katolicy-powinni-pamietac-o-8-grudnia-szczegolna-godzina-przypada-tylko-raz-w-roku/",
+   "opublikowano": "2026-12-06T07:12:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 08:12:00 +0100",
+   "streszczenie": "W najbliższy wtorek Kościół katolicki obchodzi uroczystość Niepokalanego Poczęcia Maryi Panny. Tego dnia wierni czekają też na jedną konkretną godzinę, z którą wiążą szczególne nadzieje."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Wstawać o 5 rano? Amerykański ekspert od snu: to jeden z najgłupszych pomysłów",
+   "url": "https://wiadomosci.onet.pl/swiat/wstawac-o-5-rano-amerykanski-ekspert-od-snu-jeden-z-najglupszych-pomyslow/1lkx125",
+   "opublikowano": "2026-12-06T14:15:18Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:15:18 GMT",
+   "streszczenie": "Budzik dzwoni o godz. 5 rano — a internauci szaleją z radości. Wczesne wstawanie uchodzi za cudowny środek na sukces i produktywność. Najwyższej klasy menedżerowie i czołowi sportowcy mają być tego dowodem. Jednak specjaliści od snu biją na alarm: dla wielu osób ten trend jest po prostu nieodpowiedni."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Pościg za 20-latkiem ulicami Warszawy. Kierowca staranował radiowóz",
+   "url": "https://wiadomosci.onet.pl/warszawa/poscig-za-20-latkiem-ulicami-warszawy-kierowca-staranowal-radiowoz/tr6qwrl",
+   "opublikowano": "2026-12-06T14:03:26Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:03:26 GMT",
+   "streszczenie": "Pijany 20-latek uciekał przed policjantami z warszawskiego Żoliborza aż do centrum handlowego w Markach. Tam staranował radiowóz, próbując uniknąć zatrzymania. Policjanci musieli wybić szybę w jego samochodzie, aby go zatrzymać — informuje Polsat News."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Katarzyna Pełczyńska-Nałęcz ujawnia kulisy rządowych rozmów. \"Premier mi zagroził\"",
+   "url": "https://wiadomosci.onet.pl/kraj/katarzyna-pelczynska-nalecz-donald-tusk-zagrozil-mi-utrata-stolka/b4mfy8v",
+   "opublikowano": "2026-12-06T14:00:26Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:00:26 GMT",
+   "streszczenie": "Była minister funduszy i polityki regionalnej Katarzyna Pełczyńska-Nałęcz skrytykowała w Polsat News funkcjonowanie rządu i opisała szczegóły negocjacji z premierem Donaldem Tuskiem."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Wołodymyr Zełenski krytykuje ruch USA. \"Putin pokazuje, kto dyktuje warunki\"",
+   "url": "https://wiadomosci.onet.pl/swiat/wolodymyr-zelenski-krytykuje-ruch-usa-putin-pokazuje-kto-dyktuje-warunki/l0x9e3g",
+   "opublikowano": "2026-12-06T13:36:39Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:36:39 GMT",
+   "streszczenie": "Wołodymyr Zełenski w wywiadzie dla amerykańskiej stacji Newsmax nie krył rozczarowania brakiem zaproszenia na szczyt G20. — Prezydent Trump reprezentuje Amerykę na szczycie G20. Zaprosił Putina, a mnie nie zaprosił. Dlaczego? — pytał. Jego zdaniem Putin pokazał, że to on dyktuje warunki."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Niewygodna przeszłość rodziny szefowej Alternatywy dla Niemiec. Polskie archiwa i nowe ustalenia",
+   "url": "https://wiadomosci.onet.pl/swiat/niewygodna-przeszlosc-rodziny-alice-weidel-polskie-archiwa-i-nowe-ustalenia/xtgjt00",
+   "opublikowano": "2026-12-06T13:02:19Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:02:19 GMT",
+   "streszczenie": "Co naprawdę wydarzyło się, gdy rodzina Alice Weidel opuściła Śląsk w 1945 r.? Przewodnicząca Alternatywy dla Niemiec (AfD) wielokrotnie opowiadała o traumatycznych przeżyciach swojego ojca. Badania przeprowadzone w niemieckich i polskich archiwach ujawniają teraz zaskakujące szczegóły."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Padła deklaracja z Europy w kierunku Putina. Dotyczy obwodu królewieckiego",
+   "url": "https://wiadomosci.onet.pl/swiat/deklaracja-europy-wobec-putina-nie-zamierzamy-izolowac-obwodu-krolewieckiego/1lw47bm",
+   "opublikowano": "2026-12-06T12:38:13Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:38:13 GMT",
+   "streszczenie": "Państwa europejskie nie zamierzają izolować obwodu królewieckiego ani nie mają żadnych roszczeń terytorialnych wobec nikogo w Europie — oświadczył podczas wizyty na Litwie minister spraw zagranicznych Francji Jean-Noel Barrot."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Polskie myśliwce przechwyciły rosyjskiego Ił-20. To kolejny taki incydent",
+   "url": "https://wiadomosci.onet.pl/kraj/incydent-nad-baltykiem-polska-przechwycila-rosyjski-samolot/3gvb380",
+   "opublikowano": "2026-12-06T12:09:08Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:09:08 GMT",
+   "streszczenie": "Para samolotów z Malborka dokonała przechwycenia rosyjskiej maszyny Ił-20 niedaleko Ustki."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Kard. Grzegorz Ryś został odznaczony przez Wołodymyra Zełenskiego",
+   "url": "https://wiadomosci.onet.pl/kraj/kard-grzegorz-rys-zostal-odznaczony-przez-wolodymyra-zelenskiego/shxryp1",
+   "opublikowano": "2026-12-06T11:50:30Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:50:30 GMT",
+   "streszczenie": "Prezydent Ukrainy odznaczył metropolitę krakowskiego orderem za wkład w realizację inicjatyw humanitarnych i charytatywnych oraz za międzynarodowe wsparcie Ukrainy."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Sasin mówił o \"korycie\", Zgorzelski odpowiedział. Mocna wymiana zdań w studiu",
+   "url": "https://wiadomosci.onet.pl/kraj/sasin-mowil-o-korycie-zgorzelski-odpowiedzial-mocna-wymiana-zdan-w-studiu/hkgp2g3",
+   "opublikowano": "2026-12-06T11:34:11Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:34:11 GMT",
+   "streszczenie": "Spotkanie polityków PSL z przedstawicielami Nowej Nadziei wywołało poruszenie. Do rozmów ludowców z ugrupowaniem Sławomira Mentzena odniósł się na antenie Polsat News Jacek Sasin. Jego zdaniem może powstać nowa odsłona Trzeciej Drogi. Wicemarszałek Sejmu Piotr Zgorzelski wykorzystał jednak okazję, by przypomnieć politykom PiS ich wcześniejsze wypowiedzi pod adresem PSL."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Niemowlę z obrażeniami w szpitalu. Nowe informacje o rodzicach",
+   "url": "https://wiadomosci.onet.pl/lodz/niemowle-ze-zgierza-z-obrazeniami-w-szpitalu-nowe-informacje-o-rodzicach/3r8cgls",
+   "opublikowano": "2026-12-06T11:11:21Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:11:21 GMT",
+   "streszczenie": "Sąd w Łodzi zastosował trzymiesięczny areszt wobec ojca i matki czteromiesięcznego chłopca, który trafił do szpitala z poważnymi, zagrażającymi życiu obrażeniami głowy. Wcześniej rodzice dziecka usłyszeli zarzuty."
   },
   {
    "zrodlo": "Onet Wiadomości",
@@ -2115,7 +2365,7 @@
    "url": "https://wiadomosci.onet.pl/kraj/druga-kadencja-karola-nawrockiego-polacy-zabrali-glos-sondaz/t0k5tkm",
    "opublikowano": "2026-12-06T10:48:41Z",
    "opublikowano_surowe": "Sun, 06 Dec 2026 10:48:41 GMT",
-   "streszczenie": "Niemal połowa Polaków uważa, że Karol Nawrocki wygra wybory prezydenckie w 2030 roku i będzie sprawował urząd przez kolejną kadencję. Przeciwnego zdania jest blisko 40 proc. respondentów. Wyniki sondażu United Surveys dla Wirtualnej Polski pokazują jednak wyraźne różnice w przewidywaniach wyborców obozu rządzącego i opozycji."
+   "streszczenie": "Niemal połowa Polaków uważa, że Karol Nawrocki wygra wybory prezydenckie w 2030 r. i będzie sprawował urząd przez kolejną kadencję. Przeciwnego zdania jest blisko 40 proc. respondentów. Wyniki sondażu United Surveys dla Wirtualnej Polski pokazują jednak wyraźne różnice w przewidywaniach wyborców obozu rządzącego i opozycji."
   },
   {
    "zrodlo": "Onet Wiadomości",
@@ -2125,7 +2375,7 @@
    "url": "https://wiadomosci.onet.pl/swiat/brytyjscy-oficerowie-propozycja-sikorskiego-ma-sens-idzmy-nawet-krok-dalej/stxly46",
    "opublikowano": "2026-12-06T10:46:19Z",
    "opublikowano_surowe": "Sun, 06 Dec 2026 10:46:19 GMT",
-   "streszczenie": "NATO nie może już dłużej pozostawać biernym obserwatorem konfliktu w Ukrainie. Przechwytywanie rosyjskich rakiet i dronów byłoby środkiem obronnym mającym na celu ochronę bezpieczeństwa Europy. Dlatego Radosław Sikorski ma rację."
+   "streszczenie": "NATO nie może już dłużej pozostawać biernym obserwatorem konfliktu w Ukrainie. Przechwytywanie rosyjskich rakiet i dronów byłoby środkiem obronnym mającym na celu ochronę bezpieczeństwa Europy. Dlatego wypowiedzi Radosława Sikorskiego na ten temat są zasadne, uważają uznani oficerowie brytyjskiej armii w stanie spoczynku — Hamish de Bretton-Gordon i gen. Richard Shirreff."
   },
   {
    "zrodlo": "Onet Wiadomości",
@@ -2148,104 +2398,64 @@
    "streszczenie": "Mija miesiąc od zamachu na Rynku Głównym w Krakowie, a śledczy wciąż próbują ustalić motyw sprawcy i wyjaśnić, czy działał sam. Przesłuchano już ponad 250 świadków, zakończono oględziny jego samochodu, a zabezpieczone dowody i urządzenia elektroniczne nadal są analizowane. Prokuratura czeka m.in. na wyniki ekspertyz kryminalistycznych i badań toksykologicznych."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "\"Właśnie skończyłem 50 lat i postanowiłem w końcu odzyskać formę\". Tak działa dieta \"2+2 i 4\"",
-   "url": "https://wiadomosci.onet.pl/nauka/niesamowita-metamorfoza-50-letni-mario-schudl-26-kg-dzieki-diecie-22-i-4/rk3r6q1",
-   "opublikowano": "2026-12-06T09:38:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:38:00 GMT",
-   "streszczenie": "50-letni Mario ważył 96 kg. Dzięki wprowadzeniu w życie specjalnej diety dziś waży 70 kg. Chodzi o koncepcję 2+2 i 4. Polega ona na całkowitym wyeliminowaniu alkoholu, białej mąki i cukru przez cztery dni w tygodniu na rzecz sześciu minut treningu siłowego w dwa dni oraz 10 minut cardio w dwa kolejne dni. — Zwykle mężczyźni tracą od 5 do 8 kg w ciągu zaledwie kilku tygodni — wskazuje dr Michael Despeghel, autor koncepcji. Przypominamy tekst opublikowany w styczniu 2024 r."
+   "tytul": "Ważą się losy Cypru. Runie ostatni mur graniczny na świecie?",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-waza-sie-losy-cypru-runie-ostatni-mur-graniczny-na-swiecie,nId,23583870",
+   "opublikowano": "2026-12-06T13:02:35Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:02:35 GMT",
+   "streszczenie": "Mieszkańcy Cypru Północnego ruszyli w niedzielę do urn, by wybrać nowych przedstawicieli w parlamencie i władzach lokalnych. Wynik głosowania ma znaczenie w perspektywie potencjalnego zjednoczenia podzielonej od ponad pół wieku wyspy."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Bez pracy, z pieniędzmi na koncie. Polacy odkryli sposób na islandzki socjal. \"To wiedza tajemna\"",
-   "url": "https://wiadomosci.onet.pl/swiat/bez-pracy-z-pieniedzmi-na-koncie-polacy-odkryli-sposob-na-islandzki-socjal/npb83nv",
-   "opublikowano": "2026-12-06T09:29:25Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:29:25 GMT",
-   "streszczenie": "W Polsce zasiłek dla bezrobotnych kojarzy się z zaciskaniem pasa. Na Islandii może wyglądać zupełnie inaczej. Ponad 10 tys. zł miesięcznie przez 24 miesiące, możliwość legalnego dorabiania i — jak opowiadają Polacy — tyle swobody, że można przez kilka miesięcy żyć bez presji znalezienia pracy. — Dopóki nie zobaczyłem pierwszego przelewu, nie wierzyłem, że to naprawdę działa — mówi Kuba, który na Islandii przepracował sześć sezonów."
+   "tytul": "Ukraińskie rakiety uderzyły w głębi Rosji. \"Trafiono w bardzo ważny cel\"",
+   "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-ukrainskie-rakiety-uderzyly-w-glebi-rosji-trafiono-w-bardzo,nId,23583864",
+   "opublikowano": "2026-12-06T12:33:17Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:33:17 GMT",
+   "streszczenie": "Ukraińskie rakiety i drony uderzyły w zakład doświadczalny w Riedkinie w Rosji. Mieszczący się w obwodzie twerskim obiekt wytwarza \"40 rodzajów produktów chemicznych\", w tym paliwo do rosyjskich pocisków rakietowych. W sieci pojawiły się nagrania z ataku uchwycone przez mieszkańców. Ukraina kontynuuje serię uderzeń na rosyjską infrastrukturę wojskową."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Scheuring-Wielgus do polityków: \"Mam dosyć tej dyskusji!\". Poszło o aborcję",
-   "url": "https://wiadomosci.onet.pl/kraj/scheuring-wielgus-do-politykow-mam-dosyc-tej-dyskusji-poszlo-o-aborcje/efdvc2y",
-   "opublikowano": "2026-12-06T09:16:29Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:16:29 GMT",
-   "streszczenie": "— Wydaje mi się, że to jest początek myślenia w Koalicji Obywatelskiej o współpracy po wyborach z Konfederacją — powiedziała w programie \"7. Dzień Tygodnia\" europosłanka Lewicy Joanna Scheuring-Wielgus, zapytana o słowa premiera Donalda Tuska dotyczące przywrócenia tzw. kompromisu aborcyjnego."
+   "tytul": "Rosyjski samolot 20 km od Ustki. Kosiniak-Kamysz wydał komunikat",
+   "url": "https://wydarzenia.interia.pl/kraj/news-rosyjski-samolot-20-km-od-ustki-kosiniak-kamysz-wydal-komuni,nId,23583877",
+   "opublikowano": "2026-12-06T12:14:50Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:14:50 GMT",
+   "streszczenie": "Rosyjski samolot rozpoznawczy Ił-20 został przechwycony nad Morzem Bałtyckim - poinformował Władysław Kosiniak-Kamysz. Interwencja miała miejsce ok. 20 km od Ustki. To czwarta interwencja polskich myśliwców w ciągu tygodnia."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "26 osób zginęło w płomieniach w tunelu drogowym. Nowe informacje po tragedii w Chinach",
-   "url": "https://wiadomosci.onet.pl/swiat/26-osob-zginelo-w-tunelu-drogowym-nowe-informacje-po-tragedii-w-chinach/vc1vwy9",
-   "opublikowano": "2026-12-06T08:40:11Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:40:11 GMT",
-   "streszczenie": "Wszystkie 26 ofiar śmiertelnych pożaru w tunelu w Chinach to pasażerowie jednego autokaru — poinformowały tamtejsze media. Według relacji ocalałych osób kierowca początkowo nie otworzył drzwi, gdy pojawił się gęsty dym."
+   "tytul": "Zełenski z deklaracją w sprawie Putina. \"Jeśli będą gotowi\"",
+   "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-zelenski-z-deklaracja-w-sprawie-putina-w-tle-szczyt-w-miami,nId,23583827",
+   "opublikowano": "2026-12-06T11:56:31Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:56:31 GMT",
+   "streszczenie": "Wołodymyr Zełenski zapewnił, że byłby gotów spotkać się z Władimirem Putinem podczas nadchodzącego szczytu G20 w Miami. Ponadto ujawnił, że straty Rosji w wojnie sięgnęły 1,7 miliona żołnierzy. Do spotkania przywódców jednak nie dojdzie. Ujawniono powód."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Propozycja pokojowa dla Rosji. Zachód liczy na przełom. \"Teraz wszystko zależy od Putina\"",
-   "url": "https://wiadomosci.onet.pl/politico/na-stole-nowa-propozycja-dla-rosji-teraz-wszystko-zalezy-od-putina/502bmsm",
-   "opublikowano": "2026-12-06T08:32:53Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 08:32:53 GMT",
-   "streszczenie": "Europejczycy, Ukraina i Stany Zjednoczone uzgodnili format negocjacji pokojowych z Kremlem. Oferta miała być skoordynowana m.in. także z Polską, ustalili dziennikarze \"Die Welt\" i \"POLITICO\"."
+   "tytul": "Trump zapomniał, że wybory połówkowe już się odbyły. Zachęcał do głosowania",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-trump-zapomnial-ze-wybory-polowkowe-juz-sie-odbyly-zachecal,nId,23583846",
+   "opublikowano": "2026-12-06T11:27:20Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:27:20 GMT",
+   "streszczenie": "- Jeśli nie wygramy wyborów 3 listopada, stracimy ten kraj - powiedział w Kalifornii Donald Trump. Wypowiedź prezydenta USA wywołała zamieszanie ze względu na fakt, że głosowanie, o którym wspominał już się odbyło. Demokratyczny kongresmen Ted Lieu zasugerował, że przywódca powinien zostać poddany kontroli lekarskiej."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Polacy nie mają wątpliwości w sprawie prezydentury Karola Nawrockiego. Jest nowy sondaż",
-   "url": "https://wiadomosci.onet.pl/kraj/czy-prezydentura-karola-nawrockiego-jest-ponadpartyjna-nowy-sondaz/jnl9nx6",
-   "opublikowano": "2026-12-06T07:59:52Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:59:52 GMT",
-   "streszczenie": "Ponad połowa Polaków uważa, że prezydentura Karola Nawrockiego nie jest prezydenturą ponadpartyjną — wynika z sondażu SW Research dla \"Rzeczpospolitej\"."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Zełenski apeluje do Trumpa w sprawie Putina. \"Zmień taktykę\"",
-   "url": "https://wiadomosci.onet.pl/swiat/zelenski-apeluje-do-trumpa-w-sprawie-putina-zmien-taktyke/vg25vtk",
-   "opublikowano": "2026-12-06T07:34:29Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:34:29 GMT",
-   "streszczenie": "Prezydent Ukrainy wezwał prezydenta USA do przejścia od dialogu z Moskwą do wywierania na nią presji. Stało się to w czasie wywiadu Wołodymyra Zełenskiego dla amerykańskiej stacji telewizyjnej Newsmax."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Niebezpieczna pogoda w Polsce. IMGW ostrzega przed mgłami i gołoledzią [PROGNOZA]",
-   "url": "https://wiadomosci.onet.pl/kraj/niebezpieczna-pogoda-w-polsce-imgw-wydal-kolejne-ostrzezenia/m45z28f",
-   "opublikowano": "2026-12-06T07:18:59Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:18:59 GMT",
-   "streszczenie": "IMGW ostrzega przed trudnymi warunkami pogodowymi w wielu regionach Polski. Na północy kraju prognozowane są gęste mgły, które miejscami ograniczą widzialność do mniej niż 200 metrów, a w 14 województwach nadal obowiązują alerty przed opadami marznącymi i gołoledzią. Najbliższe dni upłyną pod znakiem dużego zachmurzenia, lokalnych opadów śniegu i deszczu ze śniegiem, a także niebezpiecznych mgieł."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Zagrożenie rosyjskimi rakietami. Brytyjski minister obrony: Polska ma rację",
-   "url": "https://wiadomosci.onet.pl/swiat/zagrozenie-rosyjskimi-rakietami-brytyjski-minister-obrony-polska-ma-racje/meyp5l0",
-   "opublikowano": "2026-12-06T07:02:08Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 07:02:08 GMT",
-   "streszczenie": "Wes Streeting oświadczył, że Polska ma rację, naciskając, by przestrzeń powietrzna NATO w rejonie granic Ukrainy była lepiej chroniona. Zasygnalizował, że mógłby poprzeć wezwania, by zestrzeliwać rosyjskie pociski jeszcze nad Ukrainą, jeśli zagrażają one terytorium NATO."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Były prezydent i premierzy krytykują weto Nawrockiego. \"To coś absolutnie nieludzkiego\"",
-   "url": "https://wiadomosci.onet.pl/kraj/komorowski-krytykuje-weto-nawrockiego-to-cos-absolutnie-nieludzkiego/954cvnm",
-   "opublikowano": "2026-12-06T06:30:22Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 06:30:22 GMT",
-   "streszczenie": "Decyzja prezydenta Karola Nawrockiego o zawetowaniu dwóch ustaw liberalizujących prawo aborcyjne wywołała krytyczne komentarze byłych prezydentów i premierów. Bronisław Komorowski uważa, że weto może zaszkodzić głowie państwa. Jeszcze ostrzej ocenił decyzję Leszek Miller, który przyznał na antenie Polsat News: \"chciałbym, żeby weto zaszkodziło prezydentowi\"."
+   "tytul": "Cztery kraje NATO z pilnym apelem do Rosji. \"Bezwarunkowe, natychmiastowe\"",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-cztery-kraje-nato-z-pilnym-apelem-do-rosji-bezwarunkowe-naty,nId,23583852",
+   "opublikowano": "2026-12-06T11:11:07Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:11:07 GMT",
+   "streszczenie": "Ministrowie spraw zagranicznych Francji, Estonii, Litwy i Łotwy wydali wspólne oświadczenie, w którym zaapelowali o \"bezwarunkowe, natychmiastowe zawieszenie broni\" w Ukrainie. Ponadto stwierdzili, że rozważają rozejm jako \"wstępny warunek rozmów z Rosją\" o bezpieczeństwie w Europie. Apel wystosowano w momencie, gdy w amerykańskiej administracji pojawiają się rozbieżne oceny intencji Kremla."
   },
   {
    "zrodlo": "Interia Fakty",
@@ -2338,214 +2548,34 @@
    "streszczenie": "Nie dość, że pojawili się na koncercie zespołu neonazistowskiego, to jeszcze sprzedawali jego koszulki. Rzecz w tym, że wcale nie chcieli go promować. Chcieli zarzucić sieci. Bo po pierwszym praniu napis na koszulce się spierał, a w jego miejsce pojawiał się nowy: \"Ta koszulka się zmieniła, możesz i ty\". Młodzi radykalizują się dziś jak nigdy. Jak sobie radzić z falą ekstremizmu?"
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Zostały ostatnie godziny. O przyszłości Izraela zadecydują rabini",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-zostaly-ostatnie-godziny-o-przyszlosci-izraela-zadecyduja-ra,nId,23583806",
-   "opublikowano": "2026-12-06T06:08:30Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 06:08:30 GMT",
-   "streszczenie": "Zostały ostatnie godziny negocjacji koalicyjnych w Izraelu - przypomniały zagraniczne media. O kształcie przyszłego rządu może przesądzić decyzja przywódców religijnych żydów ultraortodoksyjnych. Ugrupowanie ma siedmiu posłów i trzy niezależne ośrodki decyzyjne. W razie niepowodzenia w negocjacjach lider centrowej partii Prosto Gadi Eizenkot ma przygotowany plan awaryjny."
+   "region": "warsaw",
+   "tytul": "Policyjny pościg za pijanym kierowcą. Jechał bez uprawnień, był poszukiwany",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/marki-policyjny-poscig-za-pijanym-kierowca-jechal-bez-uprawnien-uszkodzil-dwa-radiowozy-st9374778?source=rss",
+   "opublikowano": "2026-12-06T13:22:32Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:22:32 GMT",
+   "streszczenie": "W niedzielę wczesnym popołudniem doszło do policyjnego pościgu za kierującym Toyotą. Mężczyzna jechał rozbitym autem i zignorował sygnały mundurowych do zatrzymania się. Podczas próby ucieczki uszkodził dwa radiowozy. 20-latek nie posiadał uprawnień do kierowania i był poszukiwany. Miał prawie promil alkoholu w organizmie."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Dyrektor CIA kreśli czarny scenariusz dla Rosji. \"Putin będzie zmuszony\"",
-   "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-dyrektor-cia-kresli-czarny-scenariusz-dla-rosji-putin-bedzie,nId,23583804",
-   "opublikowano": "2026-12-06T05:17:15Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 05:17:15 GMT",
-   "streszczenie": "Jeśli Ukraina przetrwa zimę, Władimir Putin będzie musiał rozważyć opcje dyplomatyczne, których dotąd nie brał pod uwagę - ocenił John Ratcliffe. Dyrektor CIA przedstawił ustalenia wywiadu dotyczące sytuacji wokół wojny w Ukrainie. - Nasz wywiad wskazuje, że przyszłej wiosny będziemy w tym samym miejscu, w którym byliśmy zeszłej - podkreślił. Ratcliffe ujawnił też powód swojej sierpniowej wizyty w Moskwie."
+   "region": "warsaw",
+   "tytul": "Sprawdzili 570 adresów, zatrzymali 99 poszukiwanych. Akcja trwała jeden dzień",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-w-ciagu-jednego-dnia-policja-zatrzymala-99-poszukiwanych-st9374739?source=rss",
+   "opublikowano": "2026-12-06T12:40:40Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:40:40 GMT",
+   "streszczenie": "Tylko jednego dnia stołeczni policjanci zatrzymali 99 poszukiwanych. Osoby te były ścigane listami gończymi i nakazami doprowadzenia wydanymi przez sądy i prokuratury. W akcji brało udział 650 funkcjonariuszy."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Nowe informacje ws. rozbitego F-16. Głos zabrał Trump, Iran: Przechwycono",
-   "url": "https://wydarzenia.interia.pl/bliski-wschod/news-nowe-informacje-ws-rozbitego-f-16-glos-zabral-trump-iran-prz,nId,23583802",
-   "opublikowano": "2026-12-05T22:03:54Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 22:03:54 GMT",
-   "streszczenie": "- Na razie nic nie wiemy na pewno - stwierdził Donald Trump, dodając, że amerykański F-16 \"może został trafiony, a może to była usterka\". Maszyna w piątek rozbiła się w pobliżu cieśniny Ormuz. Tymczasem Iran przekonuje, że do zdarzenia doszło na skutek pomyłki innego samolotu USA. Poinformowano także o przejęciu drona morskiego, którego Waszyngton miał wysłać na ratunek pilotowi."
-  },
-  {
-   "zrodlo": "Interia Fakty",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Sikorski zarzucił mu sabotaż, a potem zablokował. Kumoch odpowiada",
-   "url": "https://wydarzenia.interia.pl/kraj/news-sikorski-zarzucil-mu-sabotaz-a-potem-zablokowal-kumoch-odpow,nId,23583801",
-   "opublikowano": "2026-12-05T21:54:46Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 21:54:46 GMT",
-   "streszczenie": "Wizyta premiera Donalda Tuska w Chinach stała się kolejnym punktem zapalnym w sporze między Radosławem Sikorskim a Jakubem Kumochem. Szef MSZ zarzucił byłemu ambasadorowi RP w Pekinie próbę sabotowania wizyty szefa rządu. Dyplomata odpowiedział, oskarżając rząd o zrezygnowanie z zabiegów o gospodarczy wymiar spotkania. Wytknął też ministrowi, że ten zablokował go na platformie X."
-  },
-  {
-   "zrodlo": "Interia Fakty",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ławrow grzmi i stawia czerwoną linię. \"Rosja nigdy, przenigdy nie pozwoli\"",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-lawrow-grzmi-i-stawia-czerwona-linie-rosja-nigdy-przenigdy-n,nId,23583794",
-   "opublikowano": "2026-12-05T21:00:50Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 21:00:50 GMT",
-   "streszczenie": "Rosja \"nigdy, przenigdy\" nie będzie tolerować członkostwa Ukrainy w NATO - stwierdził Siergiej Ławrow. Szef rosyjskiej dyplomacji postawił w ten sposób wyraźną granicę przed szczytem G20 w Miami, na którym zastąpi Władimira Putina. Kwestia gwarancji bezpieczeństwa dla Kijowa należy do kluczowych elementów negocjacji pokojowych."
-  },
-  {
-   "zrodlo": "Interia Fakty",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Rosja atakuje w Ukrainie, reaguje polskie wojsko. Jest alert RCB",
-   "url": "https://wydarzenia.interia.pl/kraj/news-rosja-atakuje-w-ukrainie-reaguje-polskie-wojsko-jest-alert-r,nId,23583798",
-   "opublikowano": "2026-12-05T20:14:19Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 20:14:19 GMT",
-   "streszczenie": "\"Zagrożenie atakiem z powietrza. Znajdź bezpieczne miejsce\" - przekazano w alercie RCB, który po godz. 23 trafił do odbiorców w woj. lubelskim. Po kilkunastu minutach alert odwołano. DORSZ poinformowało o uderzeniu ok. dwa kilometry od granicy z Polską. To drugie ostrzeżenie takiej treści, które mieszkańcy tej części Polski otrzymali tego wieczoru."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Koniec trzymiesięcznego oczekiwania. Zaczął się okres niedziel handlowych",
-   "url": "https://www.rp.pl/handel/art45594151-koniec-trzymiesiecznego-oczekiwania-zaczal-sie-okres-niedziel-handlowych",
-   "opublikowano": "2026-12-06T10:44:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 11:44:00 +0100",
-   "streszczenie": "Niedziela w mikołajki to pierwsza z trzech niedziel handlowych w grudniu. Zakupy będzie można zrobić także w dwie kolejne niedziele poprzedzające Boże Narodzenie, jednak w grudniu będą też cztery dni z rzędu, gdy zakupy w większości sklepów nie będą możliwe."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Gołoledź w całej Polsce. IMGW ostrzega, alert do poniedziałkowego popołudnia",
-   "url": "https://www.rp.pl/spoleczenstwo/art45594241-gololedz-w-calej-polsce-imgw-ostrzega-alert-do-poniedzialkowego-popoludnia",
-   "opublikowano": "2026-12-06T10:39:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 11:39:00 +0100",
-   "streszczenie": "Instytut Meteorologii i Gospodarki Wodnej przedłużył ostrzeżenia przed marznącymi opadami, które obejmą wszystkie województwa. Na północy Polski synoptycy spodziewają się również gęstych mgieł, ograniczających widzialność miejscami do poniżej 200 metrów."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Dlaczego rośnie liczba niepoczytalnych sprawców? Dane są zaskakujące",
-   "url": "https://www.rp.pl/rzecz-o-prawie/art45566401-dlaczego-rosnie-liczba-niepoczytalnych-sprawcow-dane-sa-zaskakujace",
-   "opublikowano": "2026-12-06T10:39:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 11:39:00 +0100",
-   "streszczenie": "W dobrym kryminale po ujawnieniu sprawcy zostaje zwykle kilka stron na wyjaśnienia. W prawdziwej sprawie chętnie przeczytałbym wreszcie ten wcześniejszy rozdział - pisze Maciej Zaborowski."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "W mieszkalnictwie dla seniorów wyzwaniem jest dziś serwis, nie budynek",
-   "url": "https://www.rp.pl/nieruchomosci/art45594281-w-mieszkalnictwie-dla-seniorow-wyzwaniem-jest-dzis-serwis-nie-budynek",
-   "opublikowano": "2026-12-06T10:28:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 11:28:00 +0100",
-   "streszczenie": "Kapitał instytucjonalny wejdzie do Polski szerzej dopiero wtedy, gdy pierwsze inwestycje potwierdzą, że rynek faktycznie działa, a obawy społeczne nie stanowią istotnej bariery rozwojowej – mówi Urszula Kowalska, dyrektorka w dziale living w JLL."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Grudniowa akcja „Poszukiwany” Polskiej Policji. Zatrzymano niemal setkę osób",
-   "url": "https://www.rp.pl/przestepczosc/art45594211-grudniowa-akcja-poszukiwany-polskiej-policji-zatrzymano-niemal-setke-osob",
-   "opublikowano": "2026-12-06T10:19:10Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 11:19:10 +0100",
-   "streszczenie": "Stołeczni policjanci wytypowali kilkaset adresów i miejsc gromadzenia się obcokrajowców. W wyniku akcji zatrzymano niemal setkę osób, a przebywającego nielegalnie w Polsce obcokrajowca przekazano Straży Granicznej."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Miała być lista samokontroli, jest poradnik. Obowiązkowa lektura dla firm",
-   "url": "https://pro.rp.pl/prawo-pracy/art45593201-miala-byc-lista-samokontroli-jest-poradnik-obowiazkowa-lektura-dla-firm",
-   "opublikowano": "2026-12-06T10:10:35Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 11:10:35 +0100",
-   "streszczenie": "Przygotowany przez głównego inspektora pracy wykaz pytań i odpowiedzi ma okazać się pomocnym narzędziem w ustaleniu, czy strony łączy stosunek pracy, czy właściwa jest umowa cywilnoprawna."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Co czwarty polski 15-latek gra w gry wideo ponad trzy godziny dziennie. Nowe dane OECD",
-   "url": "https://www.rp.pl/spoleczenstwo/art45594181-co-czwarty-polski-15-latek-gra-w-gry-wideo-ponad-trzy-godziny-dziennie-nowe-dane-oecd",
-   "opublikowano": "2026-12-06T10:01:46Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 11:01:46 +0100",
-   "streszczenie": "26,2 proc. polskich 15-latków spędza na graniu w gry wideo ponad trzy godziny dziennie. Z najnowszego raportu Organizacji Współpracy Gospodarczej i Rozwoju (OECD) wynika, że intensywne granie wiąże się z gorszymi wynikami w nauce."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Apostołowie nienawiści. Tak zwykli ludzie są uwięzieni między polityką a religią",
-   "url": "https://www.rp.pl/plus-minus/art45592221-apostolowie-nienawisci-tak-zwykli-ludzie-sa-uwiezieni-miedzy-polityka-a-religia",
-   "opublikowano": "2026-12-06T10:00:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 11:00:00 +0100",
-   "streszczenie": "Postrzeganie rosyjskiego prawosławia przez Ukraińców pokazuje uwikłanie zwykłych ludzi uwięzionych pomiędzy polityką a religią."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Była żona nie chce dzielić się pieniędzmi ze swojego konta? SN: Musi dowieść, że są jej",
-   "url": "https://www.rp.pl/prawo-w-polsce/art45575051-byla-zona-nie-chce-dzielic-sie-pieniedzmi-ze-swojego-konta-sn-musi-dowiesc-ze-sa-jej",
-   "opublikowano": "2026-12-06T09:29:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:29:00 +0100",
-   "streszczenie": "Jeśli była żona twierdzi, że pieniądze na koncie zgromadzone w trakcie trwania wspólności małżeńskiej należą do jej majątku osobistego, to musi to wykazać."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Martin M. Šimečka: Moralny autorytet i rzecznik wolnego słowa w Europie Środkowej",
-   "url": "https://www.rp.pl/spoleczenstwo/art45581101-martin-m-simecka-moralny-autorytet-i-rzecznik-wolnego-slowa-w-europie-srodkowej",
-   "opublikowano": "2026-12-06T09:00:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:00:00 +0100",
-   "streszczenie": "Wśród tegorocznych nominowanych do Nagrody „Rzeczpospolitej” im. Jerzego Giedroycia znalazł się Martin M. Šimečka, słowacki pisarz, eseista i publicysta."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Amerykański lotniskowiec w roli elektrowni zasilającej bazę US Navy",
-   "url": "https://radar.rp.pl/innowacje-w-armiach/art45586151-amerykanski-lotniskowiec-w-roli-elektrowni-zasilajacej-baze-us-navy",
-   "opublikowano": "2026-12-06T09:00:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 10:00:00 +0100",
-   "streszczenie": "Atomowy lotniskowiec USS John F. Kennedy dostarczył bazie Norfolk prąd o mocy do 36 MW. US Navy chce mieć w lotniskowcu awaryjne źródło zasilania, a Pentagon do 2028 r. zamierza uruchomić w bazach wojskowych własne reaktory."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Możliwe dalsze cięcia wydatków Kancelarii Prezydenta. Minister Domański wskazuje też na IPN",
-   "url": "https://www.rp.pl/polityka/art45594141-mozliwe-dalsze-ciecia-wydatkow-kancelarii-prezydenta-minister-domanski-wskazuje-tez-na-ipn",
-   "opublikowano": "2026-12-06T08:53:17Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:53:17 +0100",
-   "streszczenie": "Wicepremier i minister finansów Andrzej Domański uważa, że wydatki związane z funkcjonowaniem kancelarii Karola Nawrockiego mogą zostać ograniczone. Zastrzega jednak, że zmniejszenie jej budżetu o 100 mln zł, jak proponowała Lewica, doprowadziłoby do paraliżu instytucji."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Jakub Sewerynik: Komu bije dzwon?",
-   "url": "https://www.rp.pl/opinie-prawne/art45590581-jakub-sewerynik-komu-bije-dzwon",
-   "opublikowano": "2026-12-06T08:34:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:34:00 +0100",
-   "streszczenie": "Kościelny dzwon powinien wzywać i przypominać o tym, co najważniejsze. Nie może jednak zagłuszać głosu ludzi. Także tych, którzy nie należą do Kościoła i nie uczestniczą w jego liturgii."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Nie żyje biskup Stefan Regmunt",
-   "url": "https://www.rp.pl/kosciol/art45594041-nie-zyje-biskup-stefan-regmunt",
-   "opublikowano": "2026-12-06T08:14:00Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:14:00 +0100",
-   "streszczenie": "Emerytowany biskup Diecezji Zielonogórsko-Gorzowskiej miał 75 lat. W 2021 roku objęty został zakazem uczestnictwa w jakichkolwiek celebracjach i spotkaniach publicznych na terenie diecezji."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Śmiertelny atak rekina w Australii. Władze zamknęły plaże",
-   "url": "https://www.rp.pl/wypadki/art45594001-smiertelny-atak-rekina-w-australii-wladze-zamknely-plaze",
-   "opublikowano": "2026-12-06T08:07:05Z",
-   "opublikowano_surowe": "Sun, 06 Dec 2026 09:07:05 +0100",
-   "streszczenie": "U wybrzeży Nowej Południowej Walii zginął młody surfer. Podczas akcji poszukiwawczej ratownicy odnaleźli ludzkie szczątki oraz fragment deski surfingowej. Lokalne władze zdecydowały o zamknięciu okolicznych plaż."
+   "region": "warsaw",
+   "tytul": "Zniknęła flaga z jednego z najbardziej rozpoznawalnych miejsc. Miasto wyjaśnia",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-bez-flagi-na-rondzie-radoslawa-wiadomo-co-sie-z-nia-stalo-i-kiedy-wroci-st9374563?source=rss",
+   "opublikowano": "2026-12-06T12:04:11Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 12:04:11 GMT",
+   "streszczenie": "Mieszkańcy Warszawy przejeżdżający czy spacerujący w ostatnich dniach w okolicy ronda Zgrupowania AK \"Radosław\" mogli zauważyć, że coś się zmieniło. Na górującym nad ulicami maszcie nie powiewa już flaga Polski. Jej zniknięcie nie jest jednak przypadkowe. Miasto wyjaśnia, co się stało i kiedy flaga ponownie pojawi się w tym miejscu."
   },
   {
    "zrodlo": "TVN Warszawa",
@@ -2668,34 +2698,14 @@
    "streszczenie": "Wynajął mieszkanie na jedną dobę, ale osoby, które miały z niego korzystać, nie opuściły lokalu w wyznaczonym terminie. Nie odpowiadały też na próby kontaktu i nie reagowały na pukanie do drzwi. Zaniepokojony właściciel powiadomił policję."
   },
   {
-   "zrodlo": "TVN Warszawa",
+   "zrodlo": "RMF24 Warszawa",
    "kategoria": "NEWS",
    "region": "warsaw",
-   "tytul": "\"Wyzwaniem były wąsy marszałka\". Na ścianę Arsenału wróciło przedwojenne sgraffito",
-   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-przedwojenne-sgraffito-wrocilo-na-sciane-arsenalu-st9372839?source=rss",
-   "opublikowano": "2026-12-05T08:55:10Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 08:55:10 GMT",
-   "streszczenie": "Powstało tuż przed II wojną światową. Zostało naruszone podczas walk, a po wojnie całkowicie zniszczone. Po ponad 80 latach sgraffito przedstawiające króla Władysława IV i marszałka Józefa Piłsudskiego wróciło na elewację warszawskiego Arsenału. Plastycy przez kilka miesięcy odtwarzali dzieło malarza i ilustratora profesora Leonarda Pękalskiego, który zginął podczas Powstania Warszawskiego."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Próbował uciekać, bo nie chciał wrócić do więzienia",
-   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-w-mieszkaniu-i-aucie-mial-prawie-12-kilogramow-narkotykow-probowal-uciec-st9373435?source=rss",
-   "opublikowano": "2026-12-05T08:37:21Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 08:37:21 GMT",
-   "streszczenie": "Policjanci zatrzymali 31-latka podejrzanego o posiadanie znacznej ilości narkotyków. Mężczyzna próbował uciekać, by uniknąć powrotu do więzienia."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Przylecieli z Rygi, Taszkentu i Erywania. Ich bagaże wzbudziły podejrzenia",
-   "url": "https://tvn24.pl/tvnwarszawa/wlochy/lotnisko-chopina-ich-bagaze-na-lotnisku-wzbudzily-podejrzenia-st9373042?source=rss",
-   "opublikowano": "2026-12-05T07:52:27Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 07:52:27 GMT",
-   "streszczenie": "Przylecieli z Rygi, Taszkentu i Erywania, w walizkach mieli w sumie blisko 180 tysięcy papierosów. Sprawą zajmują się funkcjonariusze Służby Celno-Skarbowej."
+   "tytul": "Pościg ulicami Warszawy. 20-latek taranował radiowozy",
+   "url": "https://www.rmf24.pl/regiony/warszawa/news-poscig-ulicami-warszawy-20-latek-taranowal-radiowozy,nIdn,1029181",
+   "opublikowano": "2026-12-06T13:54:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 14:54:00 +0100",
+   "streszczenie": "Pościg ulicami Warszawy. 20-latek taranował radiowozy"
   },
   {
    "zrodlo": "RMF24 Warszawa",
@@ -2838,14 +2848,14 @@
    "streszczenie": "Jest oskarżony o zabójstwo 16-letniej Mai z Mławy. Ruszył proces Bartosza G."
   },
   {
-   "zrodlo": "RMF24 Warszawa",
+   "zrodlo": "Gazeta Stołeczna",
    "kategoria": "NEWS",
    "region": "warsaw",
-   "tytul": "Wybuch w Instytucie Przemysłu Organicznego w Warszawie. Są poszkodowani",
-   "url": "https://www.rmf24.pl/regiony/warszawa/news-wybuch-w-instytucie-przemyslu-organicznego-w-warszawie-sa-po,nIdn,1028634",
-   "opublikowano": "2026-12-02T10:52:00Z",
-   "opublikowano_surowe": "Wed, 02 Dec 2026 11:52:00 +0100",
-   "streszczenie": "Wybuch w Instytucie Przemysłu Organicznego w Warszawie. Są poszkodowani"
+   "tytul": "Dzieło za ponad 28 milionów na aukcji Warszawie. \"To już nie są ceny, które szokują rynek sztuki\"",
+   "url": "https://warszawa.wyborcza.pl/warszawa/7,54420,33165917,rekord-na-aukcji-w-desa-unicum-to-juz-nie-sa-ceny-ktore-szokuja.html",
+   "opublikowano": "2026-12-06T13:31:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:31:00 GMT",
+   "streszczenie": "\"Oktogon\" Romana Opałki sprzedany w DESA Unicum za 28,4 mln zł. To nowy rekord na polskim rynku aukcyjnym. Kto wydaje takie pieniądze na sztukę i skąd się biorą jej astronomiczne ceny?"
   },
   {
    "zrodlo": "Gazeta Stołeczna",
@@ -2986,16 +2996,6 @@
    "opublikowano": "2026-12-04T14:16:00Z",
    "opublikowano_surowe": "Fri, 04 Dec 2026 14:16:00 GMT",
    "streszczenie": "Prokuratura postawiła zarzut zabójstwa 25-letniemu Turkowi, który śmiertelnie ranił nożem swojego krajana. Do awantury doszło w jednym z mieszkań w centrum Warszawy. Funkcjonariuszy wezwali sąsiedzi."
-  },
-  {
-   "zrodlo": "Gazeta Stołeczna",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "\"Dyrektorska\" mapa Warszawy. Gdzie w stolicy mieszkają szefowie firm?",
-   "url": "https://warszawa.wyborcza.pl/warszawa/7,54420,33164684,dyrektorska-mapa-warszawy-gdzie-w-stolicy-mieszkaja-szefowie.html",
-   "opublikowano": "2026-12-04T13:13:00Z",
-   "opublikowano_surowe": "Fri, 04 Dec 2026 13:13:00 GMT",
-   "streszczenie": "W całej Polsce największy odsetek ludzi pracuje jako sprzedawcy sklepowi. W Warszawie jest inaczej: tu najwięcej jest... dyrektorów firm. Analitycy przyjrzeli się, gdzie w stolicy dyrektorów jest najwięcej."
   },
   {
    "zrodlo": "TechCrunch",
@@ -3151,6 +3151,16 @@
    "zrodlo": "The Verge",
    "kategoria": "Tech",
    "region": "world",
+   "tytul": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+   "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+   "opublikowano": "2026-12-06T08:42:23Z",
+   "opublikowano_surowe": "2026-12-06T03:42:23-05:00",
+   "streszczenie": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, […]"
+  },
+  {
+   "zrodlo": "The Verge",
+   "kategoria": "Tech",
+   "region": "world",
    "tytul": "Brooklyn art space faces backlash after hosting Palantir holiday party",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
    "opublikowano": "2026-12-05T22:49:05Z",
@@ -3211,21 +3221,11 @@
    "zrodlo": "The Verge",
    "kategoria": "Tech",
    "region": "world",
-   "tytul": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-   "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-   "opublikowano": "2026-12-05T06:21:39Z",
-   "opublikowano_surowe": "2026-12-05T01:21:39-05:00",
-   "streszczenie": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to […]"
-  },
-  {
-   "zrodlo": "The Verge",
-   "kategoria": "Tech",
-   "region": "world",
-   "tytul": "A great new app for saving almost anything",
-   "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
-   "opublikowano": "2026-12-04T18:28:17Z",
-   "opublikowano_surowe": "2026-12-04T13:28:17-05:00",
-   "streszczenie": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade […]"
+   "tytul": "There are too many yearly app recaps",
+   "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+   "opublikowano": "2026-12-04T19:13:43Z",
+   "opublikowano_surowe": "2026-12-04T14:13:43-05:00",
+   "streszczenie": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't […]"
   },
   {
    "zrodlo": "The Verge",
@@ -4451,6 +4451,26 @@
    "zrodlo": "Nauka w Polsce",
    "kategoria": "Dobre",
    "region": "poland",
+   "tytul": "Badaczka: około 30 proc. gleb w Polsce jest zagrożonych pustynnieniem",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116282%2Cbadaczka-okolo-30-proc-gleb-w-polsce-jest-zagrozonych-pustynnieniem.html",
+   "opublikowano": "2026-12-06T13:20:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 13:20:00 +0000",
+   "streszczenie": "Badaczka: około 30 proc. gleb w Polsce jest zagrożonych pustynnieniem tryton ndz., 12/06/2026 - 14:20 4 minuty"
+  },
+  {
+   "zrodlo": "Nauka w Polsce",
+   "kategoria": "Dobre",
+   "region": "poland",
+   "tytul": "USA/ Coraz więcej nowotworów płuc dotyczy osób niepalących",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116254%2Cusa-coraz-wiecej-nowotworow-pluc-dotyczy-osob-niepalacych.html",
+   "opublikowano": "2026-12-06T11:30:00Z",
+   "opublikowano_surowe": "Sun, 06 Dec 2026 11:30:00 +0000",
+   "streszczenie": "USA/ Coraz więcej nowotworów płuc dotyczy osób niepalących tryton ndz., 12/06/2026 - 12:30 2 minuty"
+  },
+  {
+   "zrodlo": "Nauka w Polsce",
+   "kategoria": "Dobre",
+   "region": "poland",
    "tytul": "Śląskie/ Doktorantka z Niemiec zwyciężczynią światowego finału FameLab w Katowicach",
    "url": "https://naukawpolsce.pl/aktualnosci/news%2C116276%2Cslaskie-doktorantka-z-niemiec-zwyciezczynia-swiatowego-finalu-famelab-w",
    "opublikowano": "2026-12-06T09:20:00Z",
@@ -4516,26 +4536,6 @@
    "opublikowano": "2026-12-05T14:19:02Z",
    "opublikowano_surowe": "Sat, 05 Dec 2026 14:19:02 +0000",
    "streszczenie": "Katowice/ Rozpoczęła się jubileuszowa, 10. edycja Śląskiego Festiwalu Nauki tryton sob., 12/05/2026 - 15:19 3 minuty"
-  },
-  {
-   "zrodlo": "Nauka w Polsce",
-   "kategoria": "Dobre",
-   "region": "poland",
-   "tytul": "MNiSW: od 2027 r. e-dyplom podstawową formą potwierdzania wykształcenia wyższego",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116268%2Cmnisw-od-2027-r-e-dyplom-podstawowa-forma-potwierdzania-wyksztalcenia",
-   "opublikowano": "2026-12-05T12:10:00Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 12:10:00 +0000",
-   "streszczenie": "MNiSW: od 2027 r. e-dyplom podstawową formą potwierdzania wykształcenia wyższego tryton sob., 12/05/2026 - 13:10 2 minuty"
-  },
-  {
-   "zrodlo": "Nauka w Polsce",
-   "kategoria": "Dobre",
-   "region": "poland",
-   "tytul": "Sztuczna inteligencja pomoże sprawdzić fakty",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116234%2Csztuczna-inteligencja-pomoze-sprawdzic-fakty.html",
-   "opublikowano": "2026-12-05T11:30:00Z",
-   "opublikowano_surowe": "Sat, 05 Dec 2026 11:30:00 +0000",
-   "streszczenie": "Sztuczna inteligencja pomoże sprawdzić fakty tryton sob., 12/05/2026 - 12:30 3 minuty"
   },
   {
    "zrodlo": "Nauka w Polsce",

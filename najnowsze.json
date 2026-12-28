@@ -1,5 +1,5 @@
 {
- "zebrano": "2026-12-28T05:14:23Z",
+ "zebrano": "2026-12-28T08:21:45Z",
  "kanalow_ok": 30,
  "kanalow_bledy": 4,
  "niepelny": false,
@@ -58,8 +58,9 @@
    "zrodlo": "France 24",
    "kategoria": "NEWS",
    "url": "https://www.france24.com/en/rss",
-   "status": "ok",
-   "wpisow": 15
+   "status": "blad",
+   "wpisow": 0,
+   "komunikat": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "zrodlo": "Politico Europe",
@@ -94,9 +95,8 @@
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "url": "https://tvn24.pl/najnowsze.xml",
-   "status": "blad",
-   "wpisow": 0,
-   "komunikat": "HTTPError: HTTP Error 403: Forbidden"
+   "status": "ok",
+   "wpisow": 15
   },
   {
    "zrodlo": "Polsat News",
@@ -130,9 +130,8 @@
    "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
    "url": "https://tvn24.pl/tvnwarszawa/najnowsze.xml",
-   "status": "blad",
-   "wpisow": 0,
-   "komunikat": "HTTPError: HTTP Error 403: Forbidden"
+   "status": "ok",
+   "wpisow": 15
   },
   {
    "zrodlo": "RMF24 Warszawa",
@@ -222,8 +221,9 @@
    "zrodlo": "Dentonet",
    "kategoria": "Stomatologia",
    "url": "https://dentonet.pl/feed/",
-   "status": "ok",
-   "wpisow": 15
+   "status": "blad",
+   "wpisow": 0,
+   "komunikat": "HTTPError: HTTP Error 415: Unsupported Media Type"
   },
   {
    "zrodlo": "Positive News",
@@ -253,10 +253,20 @@
    "zrodlo": "BBC News",
    "kategoria": "NEWS",
    "region": "world",
+   "tytul": "Japan executes man who stabbed 19 people in a care home",
+   "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-12-28T07:15:27Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:15:27 GMT",
+   "streszczenie": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
    "tytul": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-28T04:52:41Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:52:41 GMT",
+   "opublikowano": "2026-12-28T07:07:03Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:07:03 GMT",
    "streszczenie": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature."
   },
   {
@@ -373,16 +383,6 @@
    "zrodlo": "BBC News",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Beirut flights to resume after street protests stopped air travel",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-27T09:18:03Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 09:18:03 GMT",
-   "streszczenie": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
    "tytul": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
    "opublikowano": "2026-12-27T09:13:58Z",
@@ -408,6 +408,16 @@
    "opublikowano": "2026-12-28T03:10:33Z",
    "opublikowano_surowe": "Mon, 28 Dec 2026 03:10:33 GMT",
    "streszczenie": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+  },
+  {
+   "zrodlo": "BBC Europe",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2026-12-27T23:05:52Z",
+   "opublikowano_surowe": "Sun, 27 Dec 2026 23:05:52 GMT",
+   "streszczenie": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year."
   },
   {
    "zrodlo": "BBC Europe",
@@ -538,16 +548,6 @@
    "opublikowano": "2026-12-23T14:08:12Z",
    "opublikowano_surowe": "Wed, 23 Dec 2026 14:08:12 GMT",
    "streszczenie": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten."
-  },
-  {
-   "zrodlo": "BBC Europe",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-23T08:03:46Z",
-   "opublikowano_surowe": "Wed, 23 Dec 2026 08:03:46 GMT",
-   "streszczenie": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution."
   },
   {
    "zrodlo": "Guardian Europe",
@@ -703,11 +703,71 @@
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
+   "tytul": "US launches ‘precision strike’ against Cuba, Trump says",
+   "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+   "opublikowano": "2026-12-28T07:45:11Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:45:11 GMT",
+   "streszczenie": "Washington previously imposed an oil blockade and sanctions, devastating Cuba’s health systems and public services US attacks Cuba – follow live President ⁠Donald Trump said on ⁠Monday that the ⁠US ​military had launched a ⁠precision strike against Cuba. “Our strike on Cuba was completely successful, and all offensive weapons, of which ⁠there were many, have been eliminated and destroyed,” Trump said in his Truth Social ⁠post, saying a military facility and naval shipyard were ​hit. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Popularity of Japanese anime and manga surges among British teenagers",
+   "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+   "opublikowano": "2026-12-28T07:00:14Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:00:14 GMT",
+   "streszczenie": "The genres have gone from niche subculture to mainstream entertainment in recent years, experts say Whether it is the action-packed panels of a super-powered ninja comic or the heated rivalry of cartoon Tokyo baseball players, young people are driving record interest in anime and manga across the UK – with more than a third of young Britons being fans of the Japanese entertainment forms. Video platforms are reporting growing numbers of anime fans among young people. Crunchyroll, a specialist anime streaming service, says 41% of UK teenagers are anime fans, compared with 32% of millennials and "
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+   "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+   "opublikowano": "2026-12-28T06:40:12Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:40:12 GMT",
+   "streszczenie": "In today’s newsletter: Behind the headlines about Israel’s three-year military offensive are ordinary people trying to survive. Here, one resident tells their story Good morning. Israel’s three-year military campaign has made daily life in Gaza nearly impossible. More than two-thirds of its housing has been damaged or destroyed. Its environment has been so polluted by heavy metals and asbestos released during bombardment, and by rivers of sewage caused by the destruction of its wastewater system, that a joint report by Oxfam and the Conflict and Environment Observatory recently described the G"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+   "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+   "opublikowano": "2026-12-28T06:27:01Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:27:01 GMT",
+   "streszczenie": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via the Benapole Land Port despite facing a death sentence. Continue readi"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
+   "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+   "opublikowano": "2026-12-28T06:14:26Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:14:26 GMT",
+   "streszczenie": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Get our breaking news email , free app or daily news podcast Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. Concern over the extreme conditions forced the Beyond the Valley music festival in Victoria to cancel the first two days of the event just hours before it was scheduled to start. C"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Land of fire and drought: how extreme weather affected UK wildlife in 2026",
+   "url": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
+   "opublikowano": "2026-12-28T06:00:13Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:00:13 GMT",
+   "streszczenie": "Report lays bare devastation of heat and storms in England, Wales and Northern Ireland, but it is not all bad news It was a year of thrilling sightings in the parks and gardens of the UK, from hummingbird hawk-moths to black-crowned night herons . But the heat and storms of 2026 also caused huge damage to flora and fauna, as wildfires harmed the rare reptiles that inhabit heath and moorland and prolonged droughts stressed precious woods and parkland. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
    "tytul": "Cyclone threat passes as heavy rain lashes far north Queensland",
    "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
    "opublikowano": "2026-12-28T05:03:56Z",
    "opublikowano_surowe": "Mon, 28 Dec 2026 05:03:56 GMT",
-   "streszczenie": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery An intense storm has come ashore in north Queensland but, despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed onto land from the east at about midday, Queensland time, 50km north of Cape Flattery. Continue reading..."
+   "streszczenie": "Risk of flash flooding on Tuesday and Wednesday remains as 96mm falls at Cape Flattery Get our breaking news email , free app or daily news podcast An intense storm has made landfall in north Queensland, but despite earlier warnings, a cyclone did not form, the Bureau of Meteorology says. Senior meteorologist Angus Hines said the tropical low crossed on to land from the east at about midday Monday, Queensland time, 50km north of Cape Flattery. Continue reading..."
   },
   {
    "zrodlo": "The Guardian",
@@ -728,16 +788,6 @@
    "opublikowano": "2026-12-28T05:00:10Z",
    "opublikowano_surowe": "Mon, 28 Dec 2026 05:00:10 GMT",
    "streszczenie": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust. At one point, driver and passenger jumped out of a moving vehicle, hyping up the crowd as the car pivoted around them, before diving back into the open doors. Spinning is a uniquely South African form of drifting that has evolved from a gangland pursuit into a wildly popular, family-friendly official motorsport. As it starts to attract top"
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Extreme heat and catastrophic fire danger forecast in parts of Australia with Melbourne to hit 40C",
-   "url": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
-   "opublikowano": "2026-12-28T04:38:04Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:38:04 GMT",
-   "streszczenie": "Beyond the Valley festival cancels two days as Victoria and SA swelter while temperatures in Sydney to soar and then drop for New Year’s Eve Extreme to catastrophic fire conditions are expected for much of Victoria and South Australia on Tuesday amid intense heat, with Melbourne forecast to hit 40C, ahead of a stormy New Year’s Eve for Sydney and Brisbane. It comes as Beyond the Valley, a major music festival in Victoria, made the “difficult decision” not to proceed with the first two days of the festival just hours before it was scheduled to start, due to concern over the extreme conditions. "
   },
   {
    "zrodlo": "The Guardian",
@@ -783,16 +833,6 @@
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Obesity crisis fuelled by food firms’ ‘addictive’ products, UK’s top children’s doctor says",
-   "url": "https://www.theguardian.com/society/2026/dec/28/obesity-crisis-fuelled-addictive-products-childrens-doctor",
-   "opublikowano": "2026-12-28T00:01:04Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 00:01:04 GMT",
-   "streszczenie": "Prof Steve Turner likens industry to tobacco companies and criticises successive governments’ failure to regulate junk food The food industry is fuelling the obesity epidemic by making “addictive” products that harm health, as tobacco firms did with cigarettes, the UK’s top children’s doctor has said. The damage being wreaked by unhealthy food will eventually be seen in the same light as smoking’s role in causing cancer and heart disease, Prof Steve Turner said. Continue reading..."
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
    "tytul": "US family killed in crash while driving wrongfully accused son home from jail",
    "url": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
    "opublikowano": "2026-12-27T22:50:23Z",
@@ -810,44 +850,114 @@
    "streszczenie": "Chemistry professor wins almost 85% of vote with nearly all polling stations counted in race boycotted by main ⁠opposition Radomir Saičić, a chemistry professor and political newcomer, has declared victory in Serbia’s presidential election, cementing the student-led movement’s historic October triumph over the long-ruling nationalists. The state election commission ⁠said Saičić won 84.75% of the vote after nearly 98% of polling stations were counted. Continue reading..."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
-   "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-   "opublikowano": "2026-12-27T21:47:29Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 21:47:29 GMT",
-   "streszczenie": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.” Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more drones and missiles and said that he is not happy about it. Continue reading..."
+   "tytul": "Political earthquake: Serbia elects student-backed professor as president",
+   "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+   "opublikowano": "2026-12-28T07:51:47Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:51:47 +0000",
+   "streszczenie": "Anticorruption candidate Radomir Saicic elected Serbia's president, ending Aleksandar Vucic’s long grip on power."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Powerful storm poised to hit US east coast amid busy holiday travel season",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
-   "opublikowano": "2026-12-27T20:55:45Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 20:55:45 GMT",
-   "streszczenie": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year A ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’s final week, marking another milestone in a month that spilled heavy rain on to many coastal communities in the nation’s eastern and western perimeters. The nor’easter, named for its powerful winds that blow from the north-east, was projected on Sunday to blanket a region composed of about 60 million people in at least 14 states and Washington DC"
+   "tytul": "Why Netanyahu needs chaos",
+   "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+   "opublikowano": "2026-12-28T07:21:08Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:21:08 +0000",
+   "streszczenie": "The goal is to bring down the new government but not hold new elections."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Trump Jr says campaigning for the Republican party has become ‘harder’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
-   "opublikowano": "2026-12-27T20:34:30Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 20:34:30 GMT",
-   "streszczenie": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’ s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility while suggesting the power of the president’s political endorsement no longer carries the weight it once did. Speaking with perhaps unexpected candor about his father on the Charlie Kirk Show podcast, named after the Trump ally who was assassinated in September 2025, Donald Trump Jr offered a candid asse"
+   "tytul": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+   "opublikowano": "2026-12-28T07:20:59Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:20:59 +0000",
+   "streszczenie": "Hezbollah MP says a chemical reaction at a shoe factory caused three explosions in Beirut’s Dahiyeh."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
-   "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
-   "opublikowano": "2026-12-27T19:29:13Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 19:29:13 GMT",
-   "streszczenie": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man during a road rage confrontation days before Christmas – along with the suspect’s mother, who is accused of illicitly helping him avoid authorities for a time. Richard Earl Leary faces a count of second-degree murder in the killing of Oliver Veiths, which – as authorities say – is another case in the US highlighting a trend in which someone is wounded or killed in a road-rage shoo"
+   "tytul": "US strikes Cuba live: Trump announces Havana port attacks",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+   "opublikowano": "2026-12-28T07:15:58Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:15:58 +0000",
+   "streszczenie": "US President Donald Trump has said the United States launched a strike against Cuba."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Trump says US launched strike against Cuba",
+   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+   "opublikowano": "2026-12-28T07:14:26Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:14:26 +0000",
+   "streszczenie": "US president says attack destroyed a military facility and a naval shipyard in Cuba's capital, Havana."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Israeli air strike interrupts live report in eastern Lebanon",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+   "opublikowano": "2026-12-28T07:12:14Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:12:14 +0000",
+   "streszczenie": "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+   "opublikowano": "2026-12-28T07:11:29Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:11:29 +0000",
+   "streszczenie": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border"
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Glimmer of hope for Manchester United amid fan protests",
+   "url": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests?traffic_source=rss",
+   "opublikowano": "2026-12-28T07:10:07Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:10:07 +0000",
+   "streszczenie": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "2026 was the year of protest; 2027 can be the year of solutions",
+   "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+   "opublikowano": "2026-12-28T06:52:20Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:52:20 +0000",
+   "streszczenie": "Governments can and must go beyond taxing the rich and investing in social services."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Residents flee flooded homes in Paraguay as river rises to a record level",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+   "opublikowano": "2026-12-28T06:31:39Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:31:39 +0000",
+   "streszczenie": "Residents in Asuncion are fleeing their submerged homes after the Paraguay River surpasses its highest record level."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Red rebellion: Fans protest as United climb off bottom of table",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/red-rebellion-fans-protest-as-united-climb-off-bottom-of-table?traffic_source=rss",
+   "opublikowano": "2026-12-28T05:19:36Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:19:36 +0000",
+   "streszczenie": "Manchester United fans have spent more than 20 years protesting against the Glazer family that owns the club."
   },
   {
    "zrodlo": "Al Jazeera",
@@ -863,7 +973,7 @@
    "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Japan executes two death-row inmates, local media report",
+   "tytul": "Japan executes two death-row inmates",
    "url": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
    "opublikowano": "2026-12-28T03:41:31Z",
    "opublikowano_surowe": "Mon, 28 Dec 2026 03:41:31 +0000",
@@ -877,7 +987,7 @@
    "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
    "opublikowano": "2026-12-28T03:36:30Z",
    "opublikowano_surowe": "Mon, 28 Dec 2026 03:36:30 +0000",
-   "streszczenie": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip smuggling scandal."
+   "streszczenie": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal."
   },
   {
    "zrodlo": "Al Jazeera",
@@ -890,114 +1000,14 @@
    "streszczenie": "Three reported explosions have been reported in Beirut’s southern suburbs, a Hezbollah stronghold."
   },
   {
-   "zrodlo": "Al Jazeera",
+   "zrodlo": "NPR",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "China’s economy is entering 2027 burdened by consumers who won’t spend",
-   "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
-   "opublikowano": "2026-12-28T02:04:35Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 02:04:35 +0000",
-   "streszczenie": "The world's second-largest economy is increasingly reliant on exports, leaving it vulnerable to rising protectionism."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "LIVE: Bangladesh on edge before Sheikh Hasina’s potential return from India",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-   "opublikowano": "2026-12-28T02:00:39Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 02:00:39 +0000",
-   "streszczenie": "Authorities say ousted PM, who faces death sentence, will be immediately arrested if she returns."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Three blasts rock Lebanon’s Beirut suburbs",
-   "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss",
-   "opublikowano": "2026-12-28T01:52:16Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 01:52:16 +0000",
-   "streszczenie": "Lebanese lawmaker says explosions caused by accident at a shoe factory, and there are no deaths or injuries."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Third Christmas stampede in Nigeria kills 12",
-   "url": "https://www.aljazeera.com/news/2026/12/28/third-christmas-stampede-in-nigeria-kills-12?traffic_source=rss",
-   "opublikowano": "2026-12-28T01:29:16Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 01:29:16 +0000",
-   "streszczenie": "Dozens have been crushed to death in three stampedes in Nigeria during the Christmas holiday period."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Key Malaysian political coalition heeds king, agrees to stay in government",
-   "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
-   "opublikowano": "2026-12-28T00:52:59Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 00:52:59 +0000",
-   "streszczenie": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Serbia’s Saicic set to win presidential vote",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
-   "opublikowano": "2026-12-28T00:37:14Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 00:37:14 +0000",
-   "streszczenie": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "After France, who will shape the Sahel?",
-   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
-   "opublikowano": "2026-12-28T00:33:07Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 00:33:07 +0000",
-   "streszczenie": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
-   "opublikowano": "2026-12-28T00:17:14Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 00:17:14 +0000",
-   "streszczenie": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-   "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
-   "opublikowano": "2026-12-28T00:09:28Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 00:09:28 +0000",
-   "streszczenie": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Iran war live: Tehran to boost defence spending; blasts rock Beirut",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-   "opublikowano": "2026-12-28T00:00:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 00:00:00 +0000",
-   "streszczenie": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-   "opublikowano": "2026-12-27T23:30:10Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 23:30:10 +0000",
-   "streszczenie": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister."
+   "tytul": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+   "opublikowano": "2026-12-28T06:31:56Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 01:31:56 -0500",
+   "streszczenie": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips."
   },
   {
    "zrodlo": "NPR",
@@ -1090,14 +1100,24 @@
    "streszczenie": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat"
   },
   {
-   "zrodlo": "NPR",
+   "zrodlo": "Deutsche Welle",
    "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Nor'easter could disrupt travel as millions head home after Christmas",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-   "opublikowano": "2026-12-26T23:30:51Z",
-   "opublikowano_surowe": "Sat, 26 Dec 2026 18:30:51 -0500",
-   "streszczenie": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service."
+   "region": "europe",
+   "tytul": "Germany news: Job market faces 'lackluster' 2027",
+   "url": "https://www.dw.com/en/germany-news-job-market-faces-lackluster-2027/live-80302889?maca=en-rss-en-all-1573-rdf",
+   "opublikowano": "2026-12-28T07:41:00Z",
+   "opublikowano_surowe": "2026-12-28T07:41:00Z",
+   "streszczenie": "Germany's employment agency predicted another difficult year for job seekers in 2027. Meanwhile, young Germans are drinking less, but festive peer pressure persists. Follow DW for the latest."
+  },
+  {
+   "zrodlo": "Deutsche Welle",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Trump says US military launched strike on Cuba",
+   "url": "https://www.dw.com/en/trump-says-us-military-launched-strike-on-cuba/a-80303103?maca=en-rss-en-all-1573-rdf",
+   "opublikowano": "2026-12-28T07:36:00Z",
+   "opublikowano_surowe": "2026-12-28T07:36:00Z",
+   "streszczenie": "The US president said he had authorized a 'precision' strike on a key Cuban naval yard. He has threatened further military action if Cuba retaliates."
   },
   {
    "zrodlo": "Deutsche Welle",
@@ -1123,11 +1143,11 @@
    "zrodlo": "Deutsche Welle",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Sheikh Hasina on her way to Bangladesh border — reports",
-   "url": "https://www.dw.com/en/sheikh-hasina-on-her-way-to-bangladesh-border-reports/a-80302475?maca=en-rss-en-all-1573-rdf",
+   "tytul": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+   "url": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
    "opublikowano": "2026-12-28T02:53:00Z",
    "opublikowano_surowe": "2026-12-28T02:53:00Z",
-   "streszczenie": "Former Bangladeshi Prime Minister Sheikh Hasina is in India's West Bengal and heading for the Petrapole-Benapole border. Dhaka insists she will be arrested if she enters the country."
+   "streszczenie": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country."
   },
   {
    "zrodlo": "Deutsche Welle",
@@ -1230,180 +1250,40 @@
    "streszczenie": "In the first such strike under Prime Minister Gadi Eisenkot, Israel struck Hezbollah's Abu Issa in the south of Beirut. Hezbollah confirmed his death early Sunday."
   },
   {
-   "zrodlo": "Deutsche Welle",
+   "zrodlo": "Euronews",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "India news: Texas couple held over child sexual abuse",
-   "url": "https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-rdf",
-   "opublikowano": "2026-12-27T05:54:00Z",
-   "opublikowano_surowe": "2026-12-27T05:54:00Z",
-   "streszczenie": "The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest."
-  },
-  {
-   "zrodlo": "Deutsche Welle",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Cuba's president vows 'no surrender' as US tensions rise",
-   "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
-   "opublikowano": "2026-12-27T03:43:00Z",
-   "opublikowano_surowe": "2026-12-27T03:43:00Z",
-   "streszczenie": "Tensions between Cuba and the United States have been building up for months as the Trump administration amps up economic pressure and threatens military action against the island nation."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Haiti bars two former presidents and slain leader’s widow from 2027 elections",
-   "url": "https://www.france24.com/en/americas/20261228-haiti-2027-elections-former-presidents-barred",
-   "opublikowano": "2026-12-28T03:49:30Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 03:49:30 GMT",
-   "streszczenie": "Haiti’s electoral council on Sunday barred former presidents Michel Martelly and Jocelerme Privert and Martine Moise, widow of assassinated president Jovenel Moise, from running in next year’s elections. The council approved 19 of 31 presidential candidates. Those excluded can appeal before the final list is published on January 18."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Live: Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-   "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says",
-   "opublikowano": "2026-12-28T03:33:01Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 03:33:01 GMT",
-   "streszczenie": "A chemical reaction set off multiple explosions in a shoe factory in Beirut on Monday, Hezbollah said, after the blasts sent residents fleeing and sparked reports of Israeli strikes.Initial media reports citing unnamed sources suggested Israel had conducted new airstrikes, which both an Israeli military official and Hezbollah quickly denied. Follow our liveblog for the latest updates."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "US lawmakers warn against military action in Cuba as fears of attack grow",
-   "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
-   "opublikowano": "2026-12-28T00:31:23Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 00:31:23 GMT",
-   "streszczenie": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington had “a chance to free Cuba” and expressed concern over the country's growing arsenal of drones and missiles."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
-   "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
-   "opublikowano": "2026-12-27T23:43:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 23:43:00 GMT",
-   "streszczenie": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the Benapole border crossing as her Awami League party urged supporters to gather, raising fears of renewed unrest."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Trump says he will not sign bill tightening AI chip export restrictions",
-   "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
-   "opublikowano": "2026-12-27T22:38:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 22:38:00 GMT",
-   "streszczenie": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China. Congress overwhelmingly passed the bill earlier this month, drawing condemnation from Beijing, which threatened countermeasures and warned of deteriorating ties."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-   "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-   "opublikowano": "2026-12-27T21:11:34Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 21:11:34 GMT",
-   "streszczenie": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on long-range aerial strikes as movement along the front line has stagnated."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "🔴Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-   "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-   "opublikowano": "2026-12-27T20:41:01Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 20:41:01 GMT",
-   "streszczenie": ""
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Serbia's student movement declares victory of candidate Radomir Saicic in presidential election",
-   "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite",
-   "opublikowano": "2026-12-27T19:33:40Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 19:33:40 GMT",
-   "streszczenie": "Serbia’s student movement declared on Sunday that its candidate, 65-year-old chemistry professor Radomir Saicic, had won the country’s presidential election with 86.6 percent of the ballots, although final official results were not yet released."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Inside the student movement reshaping Serbia",
-   "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
-   "opublikowano": "2026-12-27T19:06:15Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 19:06:15 GMT",
-   "streszczenie": "Serbians voted for a new president this Sunday, two months after a student-backed movement swept to victory in parliamentary elections. What is it that made their campaign work? For more, FRANCE 24 spoke to political consultant Dušan Milenković."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Hasina faces arrest threat from Bangladeshi government",
-   "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
-   "opublikowano": "2026-12-27T15:59:07Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 15:59:07 GMT",
-   "streszczenie": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she rejects. Security has been tightened at the Benapole border crossing, where her supporters are being urged to gather. France 24 correspondent Novodita Kumari reports the latest."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "🔴 Cameroon: At least 21 killed in stadium crush before French rapper's concert",
-   "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-   "opublikowano": "2026-12-27T15:41:04Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 15:41:04 GMT",
-   "streszczenie": ""
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
-   "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
-   "opublikowano": "2026-12-27T14:23:39Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 14:23:39 GMT",
-   "streszczenie": "From a winter supermoon that lit up the night sky to solstice celebrations at Stonehenge and santas cropping up in unexpected places, FRANCE 24 looks back at some of the week’s most striking images."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "France designates de Gaulle home a historic monument",
-   "url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
-   "opublikowano": "2026-12-27T14:21:48Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 14:21:48 GMT",
-   "streszczenie": "The former home of France's wartime leader Charles de Gaulle has been designated a historic monument and is set to remain in the family, the culture ministry announced Sunday."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Hezbollah commander killed near Beirut",
-   "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
-   "opublikowano": "2026-12-27T13:36:18Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 13:36:18 GMT",
-   "streszczenie": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area, describing him as an immediate threat. Hezbollah confirmed the death of its senior commander, condemning what it called a “treacherous Israeli attack”, and said a funeral procession would take place in the Lebanese capital later on Sunday."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Ex PM Hasina to return to Bangladesh",
-   "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh",
-   "opublikowano": "2026-12-27T13:17:31Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 13:17:31 GMT",
-   "streszczenie": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been sentenced to death in absentia for crimes against humanity over a deadly crackdown on protesters in 2024, charges she denies. Security has been tightened at the Benapole border crossing, where her supporters are being urged to gather."
+   "tytul": "Flames and thick smoke after three blasts rock Beirut's southern suburbs",
+   "url": "https://www.euronews.com/video/2026/12/28/flames-and-thick-smoke-after-three-blasts-rock-beiruts-southern-suburbs",
+   "opublikowano": "2026-12-28T07:51:29Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:51:29 +0100",
+   "streszczenie": "A fire and multiple explosions rocked Beirut’s southern suburbs, a Hezbollah stronghold, with thick smoke, emergency crews and no casualties yet confirmed."
   },
   {
    "zrodlo": "Euronews",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Student movement-backed Radomir Saicic wins Serbian presidency, vows to be president for all",
+   "tytul": "Latest news bulletin | December 28th, 2026 – Morning",
+   "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-morning",
+   "opublikowano": "2026-12-28T06:00:33Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:00:33 +0100",
+   "streszczenie": "Catch up with the most important stories from around Europe and beyond this December 28th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
+  },
+  {
+   "zrodlo": "Euronews",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Trump refuses to sign chip export controls but lets them become law",
+   "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+   "opublikowano": "2026-12-28T05:39:33Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:39:33 +0100",
+   "streszczenie": "Trump had indicated as recently as Thursday that he would sign it, and has not explained why he changed his mind."
+  },
+  {
+   "zrodlo": "Euronews",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
    "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
    "opublikowano": "2026-12-28T04:51:20Z",
    "opublikowano_surowe": "Mon, 28 Dec 2026 05:51:20 +0100",
@@ -1520,34 +1400,24 @@
    "streszczenie": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January."
   },
   {
-   "zrodlo": "Euronews",
+   "zrodlo": "Euractiv",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Israel strikes civilian homes in Lebanon after senior Hezbollah commander killed in Israeli attack",
-   "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
-   "opublikowano": "2026-12-27T07:00:36Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 08:00:36 +0100",
-   "streszczenie": "Hezbollah confirmed Abu Issa was killed in an attack on the Doha al-Hoss area south of Beirut, and that Israel had struck civilian homes in the town of Nabi Sheet."
+   "tytul": "Trump says US launches ‘precision’ strike against Cuba",
+   "url": "https://www.rapporteur.com/news/trump-says-us-launches-precision-strike-against-cuba/",
+   "opublikowano": "2026-12-28T07:52:36Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:52:36 +0000",
+   "streszczenie": "For weeks, US media reports have suggested Trump could move to oust the Cuban government"
   },
   {
-   "zrodlo": "Euronews",
+   "zrodlo": "Euractiv",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Latest news bulletin | December 27th, 2026 – Morning",
-   "url": "https://www.euronews.com/video/2026/12/27/latest-news-bulletin-december-27th-2026-morning",
-   "opublikowano": "2026-12-27T06:00:32Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 07:00:32 +0100",
-   "streszczenie": "Catch up with the most important stories from around Europe and beyond this December 27th, 2026 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
-  },
-  {
-   "zrodlo": "Euronews",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Kazakhstan's 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
-   "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
-   "opublikowano": "2026-12-27T05:15:30Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 06:15:30 +0100",
-   "streszczenie": "Kazakhstan plans to build Central Asia's largest data centre campus in Ekibastuz, the country's main coal-fired power generation hub. The project promises cheap electricity and billions in export revenue, but experts question its feasibility, energy costs and environmental impact."
+   "tytul": "Serbia’s student movement wins presidency as Vučić era ends",
+   "url": "https://www.rapporteur.com/news/serbias-student-movement-wins-presidency-as-vucic-era-ends/",
+   "opublikowano": "2026-12-28T07:24:05Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:24:05 +0000",
+   "streszczenie": "Saičić secured nearly 84% of the vote in an election boycotted by the former president's party"
   },
   {
    "zrodlo": "Euractiv",
@@ -1680,174 +1550,404 @@
    "streszczenie": "Some consider skipping their injections. Others swear by a chia bowl before heading to the Christmas market"
   },
   {
-   "zrodlo": "Euractiv",
+   "zrodlo": "RMF24",
    "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "The risks of online bets on clinical trials",
-   "url": "https://www.rapporteur.com/news/the-risks-of-online-bets-on-clinical-trials/",
-   "opublikowano": "2026-12-25T05:00:15Z",
-   "opublikowano_surowe": "Fri, 25 Dec 2026 05:00:15 +0000",
-   "streszczenie": "Several EU countries, such as Belgium and France, acted to restrict or ban prediction market platforms"
-  },
-  {
-   "zrodlo": "Euractiv",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Macron says he asked Iranian president to stop ‘hostile actions’ against France",
-   "url": "https://www.rapporteur.com/news/macron-says-he-asked-iranian-president-to-stop-hostile-actions-against-france/",
-   "opublikowano": "2026-12-24T15:17:35Z",
-   "opublikowano_surowe": "Thu, 24 Dec 2026 15:17:35 +0000",
-   "streszczenie": "Tehran dismissed the accusations as \"baseless\""
+   "region": "poland",
+   "tytul": "Mniej wypadków, ale więcej pijanych kierowców. Policja podsumowuje święta na drogach",
+   "url": "https://www.rmf24.pl/fakty/polska/news-mniej-wypadkow-ale-wiecej-pijanych-kierowcow-policja-podsumo,nIdn,1031914",
+   "opublikowano": "2026-12-28T08:15:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 09:15:00 +0100",
+   "streszczenie": "Mniej wypadków, ale więcej pijanych kierowców. Policja podsumowuje święta na drogach"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Trump: Kuba produkuje drony i rakiety. Stany Zjednoczone mają szansę ją „wyzwolić”",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-trump-kuba-produkuje-drony-i-rakiety-stany-zjednoczone-maja-,nIdn,1031885",
-   "opublikowano": "2026-12-28T04:56:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 05:56:00 +0100",
-   "streszczenie": "Trump: Kuba produkuje drony i rakiety. Stany Zjednoczone mają szansę ją „wyzwolić”"
+   "tytul": "Abonament RTV 2027: Stawki, zwolnienia i kary",
+   "url": "https://www.rmf24.pl/fakty/ekonomia/news-abonament-rtv-2027-stawki-zwolnienia-i-kary,nIdn,1031912",
+   "opublikowano": "2026-12-28T08:04:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 09:04:00 +0100",
+   "streszczenie": "Abonament RTV 2027: Stawki, zwolnienia i kary"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Miażdżąca przewaga kandydata studentów. Oficjalne wyniki wyborów prezydenckich w Serbii",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-miazdzaca-przewaga-kandydata-studentow-oficjalne-wyniki-wybo,nIdn,1031884",
-   "opublikowano": "2026-12-28T04:19:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 05:19:00 +0100",
-   "streszczenie": "Miażdżąca przewaga kandydata studentów. Oficjalne wyniki wyborów prezydenckich w Serbii"
+   "tytul": "USA zaatakowały Kubę. Iran błyskawicznie zareagował",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-usa-zaatakowaly-kube-iran-blyskawicznie-zareagowal,nIdn,1031909",
+   "opublikowano": "2026-12-28T08:02:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 09:02:00 +0100",
+   "streszczenie": "USA zaatakowały Kubę. Iran błyskawicznie zareagował"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Trump zapowiedział, że zakaże przesyłania pieniędzy do Somalii",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-trump-zapowiedzial-ze-zakaze-przesylania-pieniedzy-do-somali,nIdn,1031882",
-   "opublikowano": "2026-12-27T21:41:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 22:41:00 +0100",
-   "streszczenie": "Trump zapowiedział, że zakaże przesyłania pieniędzy do Somalii"
+   "tytul": "Tylu Polaków jest na płacy minimalnej. Resort podał dane",
+   "url": "https://www.rmf24.pl/fakty/ekonomia/news-tylu-polakow-jest-na-placy-minimalnej-resort-podal-dane,nIdn,1031911",
+   "opublikowano": "2026-12-28T08:00:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 09:00:00 +0100",
+   "streszczenie": "Tylu Polaków jest na płacy minimalnej. Resort podał dane"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "J.D. Vance chce rozmawiać z władzami Iranu. Wysłał swój numer w WhatsApp",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-jd-vance-chce-rozmawiac-z-wladzami-iranu-wyslal-swoj-numer-w,nIdn,1031881",
-   "opublikowano": "2026-12-27T21:09:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 22:09:00 +0100",
-   "streszczenie": "J.D. Vance chce rozmawiać z władzami Iranu. Wysłał swój numer w WhatsApp"
+   "tytul": "Kolejna fala ataków na Ukrainę. Są ofiary śmiertelne, zniszczona infrastruktura",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-kolejna-fala-atakow-na-ukraine-sa-ofiary-smiertelne-zniszczo,nIdn,1031910",
+   "opublikowano": "2026-12-28T07:54:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:54:00 +0100",
+   "streszczenie": "Kolejna fala ataków na Ukrainę. Są ofiary śmiertelne, zniszczona infrastruktura"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "„Wiemy, że jesteśmy celem tych ataków”. Sikorski zapowiada interwencję po upadku drona",
-   "url": "https://www.rmf24.pl/fakty/polityka/news-wiemy-ze-jestesmy-celem-tych-atakow-sikorski-zapowiada-inter,nIdn,1031880",
-   "opublikowano": "2026-12-27T20:34:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 21:34:00 +0100",
-   "streszczenie": "„Wiemy, że jesteśmy celem tych ataków”. Sikorski zapowiada interwencję po upadku drona"
+   "tytul": "Amerykanie uderzyli w cele na Kubie. Donald Trump zabrał głos",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-amerykanie-uderzyli-w-cele-na-kubie-donald-trump-zabral-glos,nIdn,1031907",
+   "opublikowano": "2026-12-28T07:19:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:19:00 +0100",
+   "streszczenie": "Amerykanie uderzyli w cele na Kubie. Donald Trump zabrał głos"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Radomir Saiczić prezydentem Serbii. Zwycięstwa pogratulował mu już Aleksandar Vuczić",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-radomir-saiczic-prezydentem-serbii-zwyciestwa-pogratulowal-m,nIdn,1031879",
-   "opublikowano": "2026-12-27T20:29:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 21:29:00 +0100",
-   "streszczenie": "Radomir Saiczić prezydentem Serbii. Zwycięstwa pogratulował mu już Aleksandar Vuczić"
+   "tytul": "Bezsenność dręczyła ludzi od tysięcy lat. Do walki z nią sięgano po szokujące praktyki",
+   "url": "https://www.rmf24.pl/fakty/nauka/news-bezsennosc-dreczyla-ludzi-od-tysiecy-lat-do-walki-z-nia-sieg,nIdn,1031903",
+   "opublikowano": "2026-12-28T07:15:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:15:00 +0100",
+   "streszczenie": "Bezsenność dręczyła ludzi od tysięcy lat. Do walki z nią sięgano po szokujące praktyki"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Mały chow chow zamieszkał z papieżem w Pałacu Apostolskim",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-maly-chow-chow-zamieszkal-z-papiezem-w-palacu-apostolskim,nIdn,1031878",
-   "opublikowano": "2026-12-27T20:10:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 21:10:00 +0100",
-   "streszczenie": "Mały chow chow zamieszkał z papieżem w Pałacu Apostolskim"
+   "tytul": "Tragiczny wypadek w Łódzkiem. Bus roztrzaskał się o barierę, dwie osoby zginęły",
+   "url": "https://www.rmf24.pl/regiony/lodz/news-tragiczny-wypadek-w-lodzkiem-bus-roztrzaskal-sie-o-bariere-d,nIdn,1031905",
+   "opublikowano": "2026-12-28T07:14:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:14:00 +0100",
+   "streszczenie": "Tragiczny wypadek w Łódzkiem. Bus roztrzaskał się o barierę, dwie osoby zginęły"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Petarda eksplodowała w rękach. 17-latek ma poważne oparzenia",
-   "url": "https://www.rmf24.pl/regiony/olsztyn/news-petarda-eksplodowala-w-rekach-17-latek-ma-powazne-oparzenia,nIdn,1031877",
-   "opublikowano": "2026-12-27T19:58:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 20:58:00 +0100",
-   "streszczenie": "Petarda eksplodowała w rękach. 17-latek ma poważne oparzenia"
+   "tytul": "Wyrok śmierci nazywa „farsą”. Była premier chce wrócić do kraju i „przywrócić demokrację”",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-wyrok-smierci-nazywa-farsa-byla-premier-chce-wrocic-do-kraju,nIdn,1031901",
+   "opublikowano": "2026-12-28T07:01:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:01:00 +0100",
+   "streszczenie": "Wyrok śmierci nazywa „farsą”. Była premier chce wrócić do kraju i „przywrócić demokrację”"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Grzegorz Braun oblany substancją w Poznaniu",
-   "url": "https://www.rmf24.pl/regiony/poznan/news-grzegorz-braun-oblany-substancja-w-poznaniu,nIdn,1031876",
-   "opublikowano": "2026-12-27T19:26:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 20:26:00 +0100",
-   "streszczenie": "Grzegorz Braun oblany substancją w Poznaniu"
+   "tytul": "1,5 tony substancji wartych 100 mln zł. Policjanci zlikwidowali laboratorium",
+   "url": "https://www.rmf24.pl/regiony/poznan/news-15-tony-substancji-wartych-100-mln-zl-policjanci-zlikwidowal,nIdn,1031867",
+   "opublikowano": "2026-12-28T07:00:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:00:00 +0100",
+   "streszczenie": "1,5 tony substancji wartych 100 mln zł. Policjanci zlikwidowali laboratorium"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Rosjanie atakują Ukrainę. Dron uderzył w 18-piętrowy wieżowiec",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-rosjanie-atakuja-ukraine-dron-uderzyl-w-18-pietrowy-wiezowie,nIdn,1031875",
-   "opublikowano": "2026-12-27T19:14:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 20:14:00 +0100",
-   "streszczenie": "Rosjanie atakują Ukrainę. Dron uderzył w 18-piętrowy wieżowiec"
+   "tytul": "Turniej Czterech Skoczni: Kwalifikacje w Oberstdorfie 2026",
+   "url": "https://www.rmf24.pl/fakty/sport/news-turniej-czterech-skoczni-kwalifikacje-w-oberstdorfie-2026,nIdn,1031902",
+   "opublikowano": "2026-12-28T06:57:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:57:00 +0100",
+   "streszczenie": "Turniej Czterech Skoczni: Kwalifikacje w Oberstdorfie 2026"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "United odbiło się od dna. „Czerwone Diabły” poza strefą spadkową",
-   "url": "https://www.rmf24.pl/fakty/sport/news-united-odbilo-sie-od-dna-czerwone-diably-poza-strefa-spadkow,nIdn,1031874",
-   "opublikowano": "2026-12-27T18:55:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 19:55:00 +0100",
-   "streszczenie": "United odbiło się od dna. „Czerwone Diabły” poza strefą spadkową"
+   "tytul": "Tor Poznań uratowany. „Poczuliśmy ulgę”",
+   "url": "https://www.rmf24.pl/regiony/poznan/news-tor-poznan-uratowany-poczulismy-ulge,nIdn,1031899",
+   "opublikowano": "2026-12-28T06:47:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:47:00 +0100",
+   "streszczenie": "Tor Poznań uratowany. „Poczuliśmy ulgę”"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wojna z Iranem obnażyła słabości USA. Tajny raport pokazuje, że odbudowa potrwa lata",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-wojna-z-iranem-obnazyla-slabosci-usa-tajny-raport-pokazuje-z,nIdn,1031873",
-   "opublikowano": "2026-12-27T18:21:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 19:21:00 +0100",
-   "streszczenie": "Wojna z Iranem obnażyła słabości USA. Tajny raport pokazuje, że odbudowa potrwa lata"
+   "tytul": "Ile zapłacimy dziś na stacjach? Jutro decyzja rządu ws. CPN",
+   "url": "https://www.rmf24.pl/fakty/ekonomia/news-ile-zaplacimy-dzis-na-stacjach-jutro-decyzja-rzadu-ws-cpn,nIdn,1031900",
+   "opublikowano": "2026-12-28T06:45:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:45:00 +0100",
+   "streszczenie": "Ile zapłacimy dziś na stacjach? Jutro decyzja rządu ws. CPN"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Śmiertelny wypadek na A4 na Śląsku. Pieszy znalazł się na autostradzie",
-   "url": "https://www.rmf24.pl/regiony/slaskie/news-smiertelny-wypadek-na-a4-na-slasku-pieszy-znalazl-sie-na-aut,nIdn,1031871",
-   "opublikowano": "2026-12-27T18:14:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 19:14:00 +0100",
-   "streszczenie": "Śmiertelny wypadek na A4 na Śląsku. Pieszy znalazł się na autostradzie"
+   "tytul": "Niepokój na Downing Street. Powodem noworoczne postanowienie brytyjskiego premiera",
+   "url": "https://www.rmf24.pl/ciekawostki-rmf24/news-niepokoj-na-downing-street-powodem-noworoczne-postanowienie-,nIdn,1031897",
+   "opublikowano": "2026-12-28T06:23:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:23:00 +0100",
+   "streszczenie": "Niepokój na Downing Street. Powodem noworoczne postanowienie brytyjskiego premiera"
   },
   {
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wiedział, kiedy zaatakują Iran. Oficer zarobił fortunę na zakładach",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-wiedzial-kiedy-zaatakuja-iran-oficer-zarobil-fortune-na-zakl,nIdn,1031869",
-   "opublikowano": "2026-12-27T17:42:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 18:42:00 +0100",
-   "streszczenie": "Wiedział, kiedy zaatakują Iran. Oficer zarobił fortunę na zakładach"
+   "tytul": "Turniej Czterech Skoczni 2026/2027: Terminarz, faworyci i Polacy przed startem",
+   "url": "https://www.rmf24.pl/fakty/sport/news-turniej-czterech-skoczni-20262027-terminarz-faworyci-i-polac,nIdn,1031896",
+   "opublikowano": "2026-12-28T06:17:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:17:00 +0100",
+   "streszczenie": "Turniej Czterech Skoczni 2026/2027: Terminarz, faworyci i Polacy przed startem"
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Nie żyje Tatiana Tarasowa. Legendarna trenerka łyżwiarstwa figurowego miała 79 lat",
-   "url": "https://www.rmf24.pl/fakty/sport/news-nie-zyje-tatiana-tarasowa-legendarna-trenerka-lyzwiarstwa-fi,nIdn,1031870",
-   "opublikowano": "2026-12-27T17:35:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 18:35:00 +0100",
-   "streszczenie": "Nie żyje Tatiana Tarasowa. Legendarna trenerka łyżwiarstwa figurowego miała 79 lat"
+   "tytul": "Dwie osoby ranne, cztery auta uszkodzone, sprawca uciekł",
+   "url": "https://tvn24.pl/tvnwarszawa/praga-poludnie/warszawa-dwie-osoby-ranne-w-wypadku-sprawca-uciekl-st9407360",
+   "opublikowano": "2026-12-28T08:12:58Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:12:58 GMT",
+   "streszczenie": "W niedzielę wieczorem na warszawskim Grochowie doszło do wypadku z udziałem dwóch samochodów, a dwa kolejne zostały uszkodzone. Dwie osoby trafiły do szpitala. Sprawcy zdarzenia szuka policja."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Wypadek na torach, utrudnienia pod Warszawą",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/wypadek-na-torach-utrudnienia-pod-warszawa-st9407386",
+   "opublikowano": "2026-12-28T07:51:05Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:51:05 GMT",
+   "streszczenie": "Na szlaku kolejowym pomiędzy Sulejówkiem a Mińskiem Mazowieckim przed godziną 8 pociąg potrącił człowieka. Są utrudnienia w ruchu."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Donald Trump: Stany Zjednoczone przeprowadziły precyzyjne uderzenie na Kubę",
+   "url": "https://tvn24.pl/swiat/kuba-zostala-zaatakowana-przez-usa-donald-trump-poinformowal-o-precyzyjnym-uderzeniu-st9407355",
+   "opublikowano": "2026-12-28T07:16:34Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:16:34 GMT",
+   "streszczenie": "Z mojego rozkazu Stany Zjednoczone przeprowadziły precyzyjne uderzenie na Kubę, aby wyeliminować jej ofensywne drony i program rakietowy - poinformował Donald Trump. Stacja CBS News podała, że nie są planowane kolejne uderzenia."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Jednostka specjalna powstanie na Grenlandii. Utworzą ją rybacy i myśliwi",
+   "url": "https://tvn24.pl/swiat/grenlandia-jednostka-specjalna-bedzie-dbac-o-bezpieczenstwo-utworza-ja-rybacy-i-mysliwi-st9407280",
+   "opublikowano": "2026-12-28T07:13:16Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:13:16 GMT",
+   "streszczenie": "Nowa jednostka na Grenlandii. Będzie strzec wschodniego wybrzeża"
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "\"Czy umawiała się z Radosławem Sikorskim na tę krucjatę\"? Krótka odpowiedź Anny Marii Żukowskiej",
+   "url": "https://tvn24.pl/polska/czy-umawiala-sie-z-radoslawem-sikorskim-krotka-odpowiedz-anny-marii-zukowskiej-w-rozmowie-piaseckiego-w-tvn24-st9407334",
+   "opublikowano": "2026-12-28T07:09:35Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:09:35 GMT",
+   "streszczenie": "Tutaj jest główne źródło problemu, że Donald Trump określa się mianem przyjaciela Putina - powiedziała Anna Maria Żukowska w \"Rozmowie Piaseckiego\" w TVN24, broniąc swoich słów o stałej amerykańskiej bazie w Polsce."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Urząd odłączony od internetu po cyberataku. Apel o ograniczenie wizyt",
+   "url": "https://tvn24.pl/krakow/krakow-cyberatak-na-ratusz-urzednicy-informuja-i-apeluja-st9407347",
+   "opublikowano": "2026-12-28T07:02:21Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:02:21 GMT",
+   "streszczenie": "Po cyberataku na krakowski magistrat."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Radar i mapa opadów. Deszczowi może towarzyszyć śnieg",
+   "url": "https://tvn24.pl/tvnmeteo/polska/radar-i-mapa-opadow-w-poniedzialek-fronty-niosa-deszcz-w-wiekszosci-kraju-st9407302",
+   "opublikowano": "2026-12-28T06:57:23Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:57:23 GMT",
+   "streszczenie": "Strefa opadów wędruje w poniedziałek nad Polską. W kolejnych godzinach deszcz obejmie większość kraju, lokalnie popada deszcz ze śniegiem. Lokalnie spodziewany jest także sam śnieg."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Najpopularniejszy komunikat Komisji Europejskiej w 2026 roku. Dotyczył platform dla dorosłych",
+   "url": "https://tvn24.pl/biznes/ze-swiata/najpopularniejszy-komunikat-komisji-europejskiej-w-2026-roku-dotyczyl-platform-dla-doroslych-st9407301",
+   "opublikowano": "2026-12-28T06:48:30Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:48:30 GMT",
+   "streszczenie": "Najpopularniejszy komunikat Komisji Europejskiej w 2026 roku dotyczył platform dla dorosłych. Informacja o tym, że platformy te niewystarczająco chronią dzieci przed dostępem do pornografii, wzbudziła większe zainteresowanie niż komunikat o ochronie dzieci w internecie."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Ksiądz Olszewski i Fundusz Sprawiedliwości. Ten proces dopiero się zacznie",
+   "url": "https://tvn24.pl/polska/proces-w-sprawie-ksiedza-olszewskiego-trwa-od-roku-st9400838",
+   "opublikowano": "2026-12-28T06:28:37Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:28:37 GMT",
+   "streszczenie": "Byliśmy na 16 rozprawach, ale prawdziwe fajerwerki dopiero przed nami."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Premier Słowacji ma po raz kolejny spotkać się z Putinem. Zdecydowana reakcja lidera opozycji",
+   "url": "https://tvn24.pl/swiat/slowacja-robert-fico-ma-spotkac-sie-z-putinem-zdecydowana-reakcja-lidera-opozycji-st9407278",
+   "opublikowano": "2026-12-28T06:21:26Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:21:26 GMT",
+   "streszczenie": "Informację przekazał lider opozycyjnej partii Postępowa Słowacja Michal Szimeczka."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "W Wiśle szuka syna. Rzeka oddaje mu innych",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/daniel-dyminski-w-wisle-szuka-syna-znajduje-ciala-innych-osob-st9387648",
+   "opublikowano": "2026-12-28T06:06:45Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:06:45 GMT",
+   "streszczenie": "\"Dla mnie najważniejsze jest to, że zamknąłem czyjąś historię\"."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Ukrainka i Niemiec łączą siły. Zatańczą dla Polski",
+   "url": "https://eurosport.tvn24.pl/lyzwiarstwo-figurowe/sofija-dowhal-i-nikita-remeshevskiy-utworzyli-nowa-pare-taneczna-w-lyzwiarstwie-figurowym.-beda-reprezentowac-polske_sto23367911/story.shtml",
+   "opublikowano": "2026-12-28T05:54:34Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:54:34 GMT",
+   "streszczenie": "Polska ma nową parę taneczną w łyżwiarstwie figurowym. Utworzyli ją Ukrainka Sofija Dowhal i Niemiec Nikita Remeshevskiy, o czym poinformowali w mediach społecznościowych. \"Mnóstwo pracy przed nami!\" - napisali."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Donald Trump pisze o Tajwanie. \"Oświadczenie sprzeczne z amerykańską polityką\"",
+   "url": "https://tvn24.pl/swiat/donald-trump-nazwal-tajwan-czescia-chin-kontrowersyjny-wpis-prezydenta-usa-st9407297",
+   "opublikowano": "2026-12-28T05:50:20Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:50:20 GMT",
+   "streszczenie": "Donald Trump określił Tajwan mianem Chin. To odejście od kilkudziesięcioletniej praktyki USA w kwestii suwerenności Tajwanu."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Całkowicie przebudują ulicę, duże zmiany dla pieszych i rowerzystów",
+   "url": "https://tvn24.pl/tvnwarszawa/bielany/warszawa-ulica-conrada-zostanie-przebudowana-powstanie-nowa-sciezka-rowerowa-st9406870",
+   "opublikowano": "2026-12-28T05:45:22Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:45:22 GMT",
+   "streszczenie": "Drogowcy szykują się do przebudowy ulicy Conrada na Bielanach. Ogłosili przetarg i szukają wykonawcy. Po wschodniej stronie powstanie nowa droga dla pieszych i rowerów, a istniejąca zostanie wyremontowana. Zaplanowano też nowe przejścia i przejazdy rowerowe przez jezdnię."
+  },
+  {
+   "zrodlo": "TVN24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Bus wpadł do rowu. Są ofiary śmiertelne",
+   "url": "https://tvn24.pl/lodz/lodzkie-lututow-bus-wpadl-do-rowu-sa-ofiary-smiertelne-st9407298",
+   "opublikowano": "2026-12-28T05:28:48Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:28:48 GMT",
+   "streszczenie": "Dwie osoby zginęły, a cztery zostały ranne w wypadku busa w miejscowości Lututów w powiecie wieruszowskim."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Biały Dom pokazał zdjęcia kubańskich dronów. Hegseth i Rubio komentują",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/bialy-dom-pokazal-zdjecia-kubanskich-dronow-hegsth-i-rubio-komentuja/",
+   "opublikowano": "2026-12-28T08:04:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 09:04:00 +0100",
+   "streszczenie": "Sekretarz wojny Pete Hegseth poinformował, że celem amerykańskiego ataku na Kubę było zniszczenie dronów służących do ataków z powietrza i morza, które w ocenie Białego Domu stanowiły zagrożenie dla Stanów Zjednoczonych. Głos zabrał także Marco Rubio, który ma kubańskie korzenie. Kubańczycy zasługują na wolność, dobrobyt i pokój, a nie na ten nieudany system - skomentował sekretarz stanu."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Szokujące odkrycie w lesie pod Warszawą. Spacerowicz zaalarmował służby",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/szokujace-odkrycie-w-lesie-pod-warszawa-spacerowicz-zaalarmowal-sluzby/",
+   "opublikowano": "2026-12-28T07:56:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:56:00 +0100",
+   "streszczenie": "Tragiczne odkrycie w Lesie Młochowskim koło Podkowy Leśnej. Spacerowicz natrafił tam na płód. Ciało zabezpieczono do badań, służby ustalają tożsamość matki."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Tragiczny wypadek podczas powrotu ze świątecznego wyjazdu. Dwie osoby zginęły",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/tragiczny-wypadek-podczas-powrotu-ze-swiatecznego-wyjazdu-dwie-osoby-zginely/",
+   "opublikowano": "2026-12-28T07:38:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:38:00 +0100",
+   "streszczenie": "- 18-latek oraz 63-letnia kobieta zginęli w wypadku, do którego doszło nad ranem w Lututowie. Cztery kolejne osoby zostały ranne - przekazał w Polsat News Piotr Siemicki z KPP w Wieruszowie. Jak dodał, ofiary i poszkodowani są członkami jednej rodziny, która wracała ze świątecznego wyjazdu. Ruch w miejscu wypadku jest utrudniony. Przyczyny zdarzenia są ustalane przez prokuratora."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "USA uderzyły na Kubę, Trump potwierdza. \"Na mój rozkaz\"",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/uderzenie-usa-na-kube-trump-informuje-o-uderzeniu/",
+   "opublikowano": "2026-12-28T07:19:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:19:00 +0100",
+   "streszczenie": "Na mój rozkaz przeprowadziliśmy precyzyjne uderzenie na Kubę, aby zlikwidować jej program dronów i pocisków - przekazał Donald Trump. Sekretarz stanu USA Marco Rubio był razem z prezydentem w rezydencji Mar-A-Lago podczas ataku na wyspę. Jeżeli Kuba podejmie działania zbrojne wymierzone w USA, wymierzymy jej znacznie silniejszy cios - zaznaczył Trump w mediach społecznościowych."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Trzecia Droga na bis? Zgorzelski o \"wspólnym projekcie\" PSL, Polski 2050 i Nowej Nadziei",
+   "url": "https://www.polsatnews.pl/graffiti/2026-12-28/trzecia-droga-na-bis-zgorzelski-o-wspolnym-projekcie-psl-polski-2050-i-nowej-nadziei/",
+   "opublikowano": "2026-12-28T07:19:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:19:00 +0100",
+   "streszczenie": "- Rozpoczęliśmy budowanie relacji na sytuację, kiedy będzie trzeba budować wspólny projekt z Nową Nadzieją, PSL-em, Polską 2050 - powiedział w Graffiti Piotr Zgorzelski. Wicemarszałek Sejmu zapowiedział także dalsze kroki ws. zniesienia dwukadencyjności w lutym oraz skomentował wypowiedź Katarzyny Pełczyńskiej-Nałęcz, która stwierdziła, że skrót PSL oznacza Pieniądze Stołki Lobbyści."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Ekspert wskazał zasięg dronów Gierań-5. \"Kończy się na Lubelszczyźnie\"",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/ekspert-wskazal-zasieg-dronow-geran-5-konczy-sie-na-lubelszczyznie/",
+   "opublikowano": "2026-12-28T06:31:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:31:00 +0100",
+   "streszczenie": "Zasięg dronów Gerań-5 wystrzelonych z terytorium Federacji Rosyjskiej kończy się na Lubelszczyźnie, a często wcześniej - stwierdził ekspert ds. wojskowości Mariusz Cielma. Właśnie Gerań-5 spadł w sobotni wieczór w miejscowości Miętkie-Kolonia. Ekspert zwrócił uwagę, że w odpowiedzi na zagrożenie dronami odrzutowymi rewizji wymagają zarówno polskie przepisy, jak i procedury NATO."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Kazanie włoskiego proboszcza oburzyło rodziców. Mówił o św. Mikołaju",
+   "url": "https://www.polsatnews.pl/ciekawostki/2026-12-28/swiety-mikolaj-nie-istnieje-slowa-ksiedza-na-mszy-wywolaly-burze-i-zadanie-dymisji-proboszcza/",
+   "opublikowano": "2026-12-28T06:21:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:21:00 +0100",
+   "streszczenie": "Rodzice z Mediolanu żądają zwolnienia proboszcza, który podczas mszy dla dzieci oświadczył, że św. Mikołaj nie istnieje, a prezenty kupują rodzice. W liście do arcybiskupa zarzucili kapłanowi niszczenie dziecięcych marzeń. Duchowny podtrzymał swoje słowa w oświadczeniu."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Katastrofa budowlana w Niemczech. Trwają poszukiwania 11 osób",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/katastrofa-budowlana-w-niemczech-trwaja-poszukiwania-11-osob/",
+   "opublikowano": "2026-12-28T05:52:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:52:00 +0100",
+   "streszczenie": "W Leverkusen zawalił się czteropiętrowy budynek mieszkalny. Służby prowadzą akcję ratunkową. Straż pożarna przekazała, że trwają poszukiwania 11 osób."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Piotr Zgorzelski w programie \"Graffiti\". Transmisja w Polsat News",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/piotr-zgorzelski-w-programie-graffiti-transmisja-na-zywo-w-polsat-news/",
+   "opublikowano": "2026-12-28T05:29:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:29:00 +0100",
+   "streszczenie": "Gościem Marcina Fijołka w poniedziałkowym wydaniu Graffiti będzie wicemarszałek Sejmu z ramienia PSL Piotr Zgorzelski. Transmisja na antenach Polsatu i Polsat News oraz na portalach polsatnews.pl i Interia od godz. 7:40."
+  },
+  {
+   "zrodlo": "Polsat News",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Trump zdecydował ws. ustawy o eksporcie chipów. Ostrzega przed konfliktem",
+   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-28/trump-zdecydowal-ws-ustawy-o-eksporcie-chipow-ostrzega-przed-konfliktem/",
+   "opublikowano": "2026-12-28T05:07:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:07:00 +0100",
+   "streszczenie": "Prezydent USA Donald Trump zapowiedział, że pozwoli na wejście w życie ustawy o zaostrzeniu kontroli eksportu chipów. Jednocześnie ocenił, że spowoduje to rozłam w stosunkach z Pekinem i uderzy w amerykański przemysł. Jak donosi portal Axios, Trump w prywatnych wiadomościach do republikańskich kongresmenów ostrzegł, że przegłosowana ustawa może doprowadzić do III wojny światowej."
   },
   {
    "zrodlo": "Polsat News",
@@ -1900,254 +2000,214 @@
    "streszczenie": "Radomir Saiczić, 65-letni profesor chemii wspierany przez Listę Studencką, zdobył 83,7 proc. głosów w przedterminowych wyborach prezydenckich w Serbii - wynika z danych organizacji CRTA, na które powołuje się Reuters. Głosowanie zarządzono po rezygnacji dotychczasowego przywódcy kraju Aleksandara Vuczicia."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Incydent podczas przemówienia Grzegorza Brauna. Polityk oblany substancją",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/incydent-podczas-przemowienia-grzegorza-brauna-polityk-oblany-substancja/",
-   "opublikowano": "2026-12-27T20:06:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 21:06:00 +0100",
-   "streszczenie": "Grzegorz Braun został oblany niebiesko-zieloną substancją podczas niedzielnego wiecu na poznańskim Starym Rynku. Nieznany mężczyzna zaatakował lidera Konfederacji Korony Polskiej w trakcie jego przemówienia. Interweniowała policja. Polityk mimo incydentu kontynuował swoje wystąpienie."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Tysiące żołnierzy i setki dronów. Kuba szykuje się na ewentualne starcie z USA",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/tysiace-zolnierzy-i-setki-dronow-kuba-szykuje-sie-na-ewentualne-starcie-z-usa/",
-   "opublikowano": "2026-12-27T19:47:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 20:47:00 +0100",
-   "streszczenie": "Ponad 1700 ćwiczeń obronnych, setki dronów oraz dziesiątki tysięcy żołnierzy i rezerwistów - Kuba przygotowuje się na ewentualną interwencję militarną Stanów Zjednoczonych. Jak ocenia na łamach Forbesa prof. Natasha Lindstaedt z Uniwersytetu Essex, administracja Donalda Trumpa może nie doceniać potencjału kubańskiej armii."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Radosław Sikorski o upadku drona na Lubelszczyźnie. \"Jesteśmy celem\"",
-   "url": "https://www.polsatnews.pl/gosc-wydarzen/2026-12-27/radoslaw-sikorski-o-upadku-drona-na-lubelszczyznie-jestesmy-celem/",
-   "opublikowano": "2026-12-27T19:22:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 20:22:00 +0100",
-   "streszczenie": "Radosław Sikorski był pytany w niedzielnym wydaniu programu Gość Wydarzeń m.in. o sobotnie naruszenie polskiej przestrzeni powietrznej przez rosyjskiego drona Geran-5. - Wiemy, że jesteśmy celem tych ataków, tak jak inne kraje naszego sojuszu - mówił szef polskiej dyplomacji. Zapowiedział również odpowiedź rządu. Odniósł się również do tematu jego podejścia do budowy stałej bazy USA w Polsce."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Stawiszyński o współczesnym społeczeństwie. \"Diagnoza staje się usprawiedliwieniem\"",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/stawiszynski-o-wspolczesnym-spoleczenstwie-diagnoza-staje-sie-usprawiedliwieniem/",
-   "opublikowano": "2026-12-27T18:03:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 19:03:00 +0100",
-   "streszczenie": "- Dzisiaj moim zdaniem często diagnoza staje się po prostu usprawiedliwieniem na bezradność - powiedział w programie Najważniejsze pytania filozof Tomasz Stawiszyński. Jego zdaniem współczesna kultura pozostawia coraz mniej przestrzeni na przeżywanie cierpienia, straty czy żałoby. Odniósł się również do debaty wokół ustawy regulującej psychoterapię w Polsce."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Mieszkańcy Grenlandii \"oczami i uszami wojska\". Powstanie nowa jednostka specjalna",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/mieszkancy-grenlandii-oczami-i-uszami-wojska-powstanie-nowa-jednostka-specjalna/",
-   "opublikowano": "2026-12-27T17:46:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 18:46:00 +0100",
-   "streszczenie": "Władze Danii i Grenlandii powołają jednostkę specjalną Greenlandic Rangers złożoną z lokalnych rybaków i myśliwych. Miejscowa ludność dysponuje największą wiedzą na temat możliwości przemieszczania i przetrwania w warunkach arktycznych - podkreślił minister obrony Danii Jappe Bruus. Nowa jednostka ma pomóc m.in. w patrolowaniu tamtejszych wód, czego domagał się Donald Trump."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ewakuacja w Toruniu. Akcja saperów, zabytkowy arsenał w trzech garażach",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/ewakuacja-w-toruniu-akcja-saperow-znaleziono-arsenal-w-trzech-garazach/",
-   "opublikowano": "2026-12-27T17:05:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 18:05:00 +0100",
-   "streszczenie": "Służby przeprowadziły akcję w dwóch dzielnicach Torunia. W trzech garażach należących do jednej osoby znaleziono duże ilości amunicji i pocisków, najpewniej z okresu II wojny światowej. Z tego powodu wezwano wojskowych saperów i ewakuowano około 50 osób. Z nieoficjalnych informacji wynika, że garaże należały do 49-latka, który najprawdopodobniej zginął w eksplozji na terenie ogródków działkowych."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Miliardy rosyjskich aktywów dla Ukrainy. Londyn apeluje do europejskich sojuszników",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/miliardy-rosyjskich-aktywow-dla-ukrainy-londyn-apeluje-do-europejskich-sojusznikow/",
-   "opublikowano": "2026-12-27T16:12:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 17:12:00 +0100",
-   "streszczenie": "Europa musi znaleźć kreatywne rozwiązania, które pozwolą wykorzystać zamrożone rosyjskie aktywa do wsparcia Ukrainy - zaapelował premier Wielkiej Brytanii Andy Burnham. Szef brytyjskiego rządu ocenił, że odblokowanie środków o wartości 267 mld euro mogłoby zmienić reguły gry dla Kijowa. Wezwał europejskich sojuszników do podjęcia nowych działań w 2027 roku."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Radosław Sikorski w \"Gościu Wydarzeń\". Oglądaj od godz. 19:15",
-   "url": "https://www.polsatnews.pl/gosc-wydarzen/2026-12-27/radoslaw-sikorski-w-gosciu-wydarzen-ogladaj-od-godz-1915/",
-   "opublikowano": "2026-12-27T15:49:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 16:49:00 +0100",
-   "streszczenie": "Wicepremier, minister spraw zagranicznych Radosław Sikorski będzie gościem niedzielnego wydania programu Gość Wydarzeń. Transmisja od godz. 19:15 w Polsacie, Polsat News, Wydarzeniach 24, Interii i na polsatnews.pl."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Prezydent Karol Nawrocki czy premier Donald Tusk? Wiemy kogo Polacy oceniają lepiej",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/prezydent-karol-nawrocki-czy-premier-donald-tusk-wiemy-kogo-polacy-oceniaja-lepiej/",
-   "opublikowano": "2026-12-27T15:34:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 16:34:00 +0100",
-   "streszczenie": "Karol Nawrocki lepiej oceniany od premiera Donalda Tuska w nowym sondażu United Surveys dla Wirtualnej Polski. Na prezydenta wskazało 46,2 proc. badanych, a na premiera - 40,4 proc. Badanych podzielono również względem tego, czy głosują na koalicję rządową czy opozycję."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Legendarny klub piłkarski zakończył działalność. Grali w nim Pele i Beckenbauer",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-27/legendarny-klub-pilkarski-zakonczyl-dzialalnosc-grali-w-nim-pele-i-beckenbauer/",
-   "opublikowano": "2026-12-27T15:17:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 16:17:00 +0100",
-   "streszczenie": "New York Cosmos, w którego barwach występowały największe legendy światowego futbolu, zakończył działalność z powodów finansowych. Amerykański klub nie przystąpi do rozgrywek w sezonie 2027. W przeszłości jego zawodnikami byli m.in. Pele, Franz Beckenbauer, a także reprezentanci Polski - Władysław Żmuda i Stanisław Terlecki."
+   "tytul": "USA uderzyły na Kubę. Słychać wybuchy. Są nagrania",
+   "url": "https://wiadomosci.onet.pl/swiat/usa-uderzyly-na-kube-slychac-wybuchy-sa-nagrania/c1xlvwv",
+   "opublikowano": "2026-12-28T08:14:08Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:14:08 GMT",
+   "streszczenie": "Donald Trump ogłosił, że Stany Zjednoczone na jego rozkaz przeprowadziły uderzenie na Kubę, aby zlikwidować jej program dronów i pocisków. Do sieci trafiły już pierwsze nagrania z ataku."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Makabryczne odkrycie w lesie pod Warszawą. Policja szuka matki płodu",
-   "url": "https://wiadomosci.onet.pl/warszawa/makabryczne-odkrycie-w-lesie-mlochowskim-pod-warszawa-policja-szuka-matki-plodu/e6mnkzt",
-   "opublikowano": "2026-12-28T05:08:03Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 05:08:03 GMT",
-   "streszczenie": "W Lesie Młochowskim niedaleko Nadarzyna pod Warszawą przypadkowy spacerowicz natrafił na płód — informuje serwis eWarszawa. Od razu zadzwonił na policję."
+   "tytul": "USA uderzyły na Kubę. Donald Trump stawia ultimatum [RELACJA NA ŻYWO]",
+   "url": "https://wiadomosci.onet.pl/swiat/usa-uderzyly-na-kube-donald-trump-stawia-ultimatum-relacja-na-zywo/q6f7y9e",
+   "opublikowano": "2026-12-28T08:00:51Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:00:51 GMT",
+   "streszczenie": "Prezydent USA Donald Trump poinformował w poniedziałek, że siły amerykańskie przeprowadziły precyzyjne uderzenie na Kubę. Celem ataku miało być zniszczenie programu dronów i pocisków rakietowych. \"Jeśli Kuba podejmie działania zbrojne wymierzone w USA, wojska amerykańskie wymierzą jej znacznie silniejszy cios\" — napisał na platformie Truth Social. Zapraszamy do śledzenia relacji na żywo!"
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Serbia wybrała prezydenta, Kuba zapowiada walkę w przypadku ataku USA. Podsumowanie nocy",
-   "url": "https://wiadomosci.onet.pl/swiat/serbia-wybrala-prezydenta-usa-moga-zaatakowac-kube-podsumowanie-nocy/kpvc7me",
-   "opublikowano": "2026-12-28T04:53:02Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:53:02 GMT",
-   "streszczenie": "Żaden z dwóch pozostałych kandydatów nie ma szans na urząd prezydenta Serbii. Cząstkowe wyniki wyborów po pierwszej turze wskazują, że Radomir Saiczić uzyskał 82,75 proc. głosów. USA mogą w najbliższych dniach zaatakować Kubę, jednak amerykański przywódca jednoznacznie tego nie potwierdza. Czytaj podsumowanie najważniejszych wydarzeń ostatnich godzin."
+   "tytul": "Seria celnych ciosów w Rosję. Ukraina zaatakowała ważną fabrykę. Płoną obiekty w wielu miejscach kraju",
+   "url": "https://wiadomosci.onet.pl/swiat/seria-celnych-ciosow-w-rosje-ukraina-zaatakowala-wazna-fabryke-plona-obiekty-w-wielu/38hl0r0",
+   "opublikowano": "2026-12-28T08:00:26Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:00:26 GMT",
+   "streszczenie": "Według rosyjskich mediów płonie ważna rosyjska fabryka samolotów w Smoleńsku, która produkuje również rakiety używane przez Rosję do ataków na Ukrainę. Objęte sankcjami Smoleńskie Zakłady Lotnicze (SmAZ) nie były jednak jedynym celem Ukrainy w najnowszej serii ataków."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Christine Lagarde przejmuje Davos. Ma uspokoić forum po kryzysie",
-   "url": "https://wiadomosci.onet.pl/christine-lagarde-przejmuje-davos-ma-uspokoic-forum-po-kryzysie/0vknl2c",
-   "opublikowano": "2026-12-28T04:47:34Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:47:34 GMT",
-   "streszczenie": "Poznali się w samolocie do Pekinu ponad 30 lat temu. Teraz Christine Lagarde przejmuje po Klausie Schwabie organizację, która co roku ściąga do Davos najpotężniejszych ludzi świata. Obejmuje ją po wojnie na szczycie i będzie potrzebowała wszystkich swoich znajomości."
+   "tytul": "Rosja przeciąga wojnę. Eksperci kreślą mroczny scenariusz na 2027 r. \"Putin zintensyfikuje presję\"",
+   "url": "https://wiadomosci.onet.pl/politico/czy-wojna-w-ukrainie-skonczy-sie-w-2027-r-ta-zima-bedzie-sprawdzianem/5zst7lv",
+   "opublikowano": "2026-12-28T07:46:43Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:46:43 GMT",
+   "streszczenie": "Pomimo trwających negocjacji, ogromnych strat i impasu na froncie Moskwa przeznacza coraz więcej środków na inwazję na Ukrainę. — To wyraźny znak, że [Rosjanie] nie tylko zamierzają kontynuować wojnę — uważa Anatolij Amelin, dyrektor wykonawczy ukraińskiego think tanku Instytut Przyszłości."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Rośnie napięcie między USA i Kubą. \"Nie chcemy wojny\"",
-   "url": "https://wiadomosci.onet.pl/swiat/rosnie-napiecie-miedzy-usa-i-kuba-prezydent-diaz-canel-odpowiada-trumpowi/0g4jqs3",
-   "opublikowano": "2026-12-28T04:43:39Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:43:39 GMT",
-   "streszczenie": "Prezydent Kuby Miguel Diaz-Canel zapowiedział w niedzielę, że jego kraj nie chce wojny z USA, ale w przypadku napaści wojskowej będzie bronił swojej suwerenności \"aż do samego końca\"."
+   "tytul": "USA przeprowadziły atak na Kubę. Donald Trump ostrzega przed \"znacznie silniejszym ciosem\"",
+   "url": "https://wiadomosci.onet.pl/swiat/donald-trump-przeprowadzilismy-uderzenie-na-kube/f8jef68",
+   "opublikowano": "2026-12-28T07:18:55Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:18:55 GMT",
+   "streszczenie": "— Na mój rozkaz przeprowadziliśmy precyzyjne uderzenie na Kubę, aby zlikwidować jej program dronów i pocisków — przekazał w poniedziałek Donald Trump. — Jeżeli Kuba podejmie działania zbrojne wymierzone w USA, wymierzymy jej znacznie silniejszy cios — zadeklarował amerykański prezydent w swoim wpisie na platformie Truth Social."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Prof. Dudek o politycznych ciosach i unikach 2026 roku. \"Kaczyński nie był liczony\"",
-   "url": "https://wiadomosci.onet.pl/tylko-w-onecie/karol-nawrocki-bedzie-chcial-swojego-premiera-prof-dudek-kresli-scenariusz/mgkmy1n",
-   "opublikowano": "2026-12-28T04:30:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:30:00 GMT",
-   "streszczenie": "— Moim zdaniem nikt w PiS nie wierzy w to, że Czarnek może zostać premierem, łącznie z nim samym — mówi Onetowi prof. Antoni Dudek. Zdaniem politologa Jarosław Kaczyński otrzymał w tym roku jeden z najpotężniejszych ciosów od czasów katastrofy smoleńskiej. Niedługo może jednak spełnić się jego prawdziwy polityczny koszmar. I wcale nie chodzi o utrzymanie Donalda Tuska przy władzy."
+   "tytul": "Deszczowy poniedziałek w całym kraju. W górach spadnie śnieg",
+   "url": "https://wiadomosci.onet.pl/kraj/nad-polske-nadciaga-kolejny-front-przyniesie-opady-deszczu/syesjld",
+   "opublikowano": "2026-12-28T06:54:47Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:54:47 GMT",
+   "streszczenie": "Poniedziałek w pogodzie będzie pod znakiem opadów deszczu. Pojawi się on w całej Polsce, a w górach wystąpią opady deszczu ze śniegiem oraz śniegu. Do godz. 10 na południu obowiązują alerty IMGW przed oblodzeniem."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wrocław. Sprawdź prognozę pogody w dniu 28.12.2026",
-   "url": "https://wiadomosci.onet.pl/wroclaw/wroclaw-prognoza-pogody-w-dniu-28122026/8l0fyz0",
-   "opublikowano": "2026-12-28T04:03:31Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:31 GMT",
-   "streszczenie": "Wrocław - czy dzisiejsza pogoda będzie sprzyjać mieszkańcom? Czy w dniu 28.12.2026 przydadzą się nam parasole? Pokazujemy najnowsze przewidywania meteorologów. Województwo dolnośląskie - prognoza pogody."
+   "tytul": "Grzegorz Braun oblany na wiecu w Poznaniu. Fala reakcji. \"Nie zniżajmy się do jego poziomu\"",
+   "url": "https://wiadomosci.onet.pl/kraj/braun-oblany-na-wiecu-w-poznaniu-fala-reakcji-nie-znizajmy-sie-do-jego-poziomu/nb7hvcz",
+   "opublikowano": "2026-12-28T06:45:51Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:45:51 GMT",
+   "streszczenie": "Lider Konfederacji Korony Polskiej Grzegorz Braun został oblany niebiesko-zieloną substancją w Poznaniu. Incydent wywołał komentarze po obu stronach politycznego dyskursu. \"Miejsce Brauna nie jest na wiecach, nawet na zielono. Miejsce Brauna jest w więzieniu\" — stwierdził europoseł Łukasz Kohut."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Zielona Góra. Sprawdź prognozę pogody w dniu 28.12.2026",
-   "url": "https://wiadomosci.onet.pl/lubuskie/zielona-gora-prognoza-pogody-w-dniu-28122026/w11y9s0",
-   "opublikowano": "2026-12-28T04:03:31Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:31 GMT",
-   "streszczenie": "Zielona Góra. Prognoza pogody w twoim mieście. Jak będzie pogoda na zewnątrz w dniu 28.12.2026? Przedstawiamy najnowsze przewidywania meteorologów. Województwo lubuskie - jaka jest aktualna prognoza pogody?"
+   "tytul": "Katastrofa budowlana w Niemczech. 11 osób zaginionych",
+   "url": "https://wiadomosci.onet.pl/swiat/katastrofa-budowlana-w-leverkusen-zawalil-sie-budynek-wiele-osob-zaginionych/cdcwdg3",
+   "opublikowano": "2026-12-28T06:41:04Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:41:04 GMT",
+   "streszczenie": "W Leverkusen (zachodnia część Niemiec) zawalił się wielorodzinny czteropiętrowy budynek mieszkalny. Obecnie straż pożarna przeszukuje gruzowisko w poszukiwaniu 11 zaginionych osób — podała w poniedziałek rano agencja dpa."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Warszawa. Prognoza pogody w dniu 28.12.2026",
-   "url": "https://wiadomosci.onet.pl/warszawa/warszawa-prognoza-pogody-w-dniu-28122026/nsn5bv8",
-   "opublikowano": "2026-12-28T04:03:28Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:28 GMT",
-   "streszczenie": "Warszawa. Sprawdź, jaka pogoda będzie dziś w twoim mieście. Zobacz, czy aura w dniu 28.12.2026 sprzyjać będzie przebywaniu na świeżym powietrzu? Prognoza pogody - województwo mazowieckie. Sprawdź, jaka pogoda czeka nas dziś. Prezentujemy najnowsze informacje meteorologiczne."
+   "tytul": "Słowa brytyjskiego premiera oburzyły Kreml. \"Będziemy ich ścigać i osądzać\"",
+   "url": "https://wiadomosci.onet.pl/swiat/slowa-brytyjskiego-premiera-oburzyly-kreml-bedziemy-ich-scigac-i-osadzac/he0m52j",
+   "opublikowano": "2026-12-28T06:14:35Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:14:35 GMT",
+   "streszczenie": "Brytyjski premier zapowiedział, że będzie dążył do tego, aby zamrożone rosyjskie aktywa trafiły do Ukrainy. Na te plany ostro zareagował Kreml, którego rzecznik zapowiedział, że Rosja będzie ścigać i osądzać osoby zaangażowane w taki proces."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Szczecin. Prognoza pogody w dniu 28.12.2026",
-   "url": "https://wiadomosci.onet.pl/szczecin/szczecin-prognoza-pogody-w-dniu-28122026/8p276h0",
-   "opublikowano": "2026-12-28T04:03:26Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:26 GMT",
-   "streszczenie": "Jaka pogoda będzie dziś w twoim mieście? Szczecin - prognoza w dniu 28.12.2026. Prezentujemy najnowsze przewidywania meteorologów. Województwo zachodniopomorskie - sprawdź prognozę pogody."
+   "tytul": "Ławrow stawia warunki porozumienia. \"Działania wojskowe będą kontynuowane\"",
+   "url": "https://wiadomosci.onet.pl/swiat/lawrow-stawia-warunki-porozumienia-dzialania-wojskowe-beda-kontynuowane/181hddd",
+   "opublikowano": "2026-12-28T06:10:05Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:10:05 GMT",
+   "streszczenie": "Rosja będzie kontynuować działania militarne w Ukrainie, jeśli nie dojdzie do porozumienia — oświadczył minister spraw zagranicznych Rosji Siergiej Ławrow w wywiadzie dla agencji TASS, podsumowującym mijający rok."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Toruń. Prognoza pogody w dniu 28.12.2026",
-   "url": "https://wiadomosci.onet.pl/kujawsko-pomorskie/torun-prognoza-pogody-w-dniu-28122026/65946p9",
-   "opublikowano": "2026-12-28T04:03:25Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:25 GMT",
-   "streszczenie": "Toruń - jaka będzie pogoda w twoim mieście? Czy aura w dniu 28.12.2026 sprzyjać będzie przebywaniu na świeżym powietrzu? Sprawdź, jaka pogoda czeka nas dziś. Prezentujemy najnowsze informacje meteorologiczne. Prognoza pogody - województwo kujawsko-pomorskie."
+   "tytul": "Tragiczny wypadek pod Łodzią. Bus wpadł do rowu. Są ofiary śmiertelne",
+   "url": "https://wiadomosci.onet.pl/lodz/tragiczny-wypadek-pod-lodzia-bus-wpadl-do-rowu-sa-ofiary-smiertelne/tb0cjd4",
+   "opublikowano": "2026-12-28T06:07:18Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:07:18 GMT",
+   "streszczenie": "W wyniku porannego wypadku busa w Lututowie (woj. łódzkie, pow. wieruszowski) zginęły dwie osoby — informuje TVN24."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Rzeszów - 28.12.2026. Pogoda na dziś",
-   "url": "https://wiadomosci.onet.pl/rzeszow/rzeszow-prognoza-pogody-w-dniu-28122026/1tqx37x",
-   "opublikowano": "2026-12-28T04:03:23Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:23 GMT",
-   "streszczenie": "Rzeszów. Sprawdź, jaka pogoda będzie dziś w twoim mieście. Zobacz, czy aura w dniu 28.12.2026 sprzyjać będzie przebywaniu na świeżym powietrzu? Prognoza pogody - województwo podkarpackie. Sprawdź, jaka pogoda czeka nas dziś. Prezentujemy najnowsze informacje meteorologiczne."
+   "tytul": "Rosyjski dron spadł w Polsce. Ekspert tłumaczy, jaki ma zasięg",
+   "url": "https://wiadomosci.onet.pl/kraj/rosyjski-dron-spadl-w-polsce-ekspert-tlumaczy-jaki-ma-zasieg/g95g3yc",
+   "opublikowano": "2026-12-28T05:45:47Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:45:47 GMT",
+   "streszczenie": "Zasięg drona, najprawdopodobniej Gierania-5, który spadł w sobotę w woj. lubelskim, zakładając, że wystrzelono go z Rosji, kończy się na Lubelszczyźnie — powiedział w rozmowie PAP ekspert do spraw wojskowości Mariusz Cielma."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Poznań - prognoza pogody w dniu 28.12.2026",
-   "url": "https://wiadomosci.onet.pl/poznan/poznan-prognoza-pogody-w-dniu-28122026/55gzsfp",
-   "opublikowano": "2026-12-28T04:03:22Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:22 GMT",
-   "streszczenie": "Poznań. Jaka pogoda będzie dziś w twoim mieście? Co przyniesie prognoza pogody w dniu 28.12.2026? Prezentujemy najnowsze przewidywania meteorologów. Prognoza pogody - województwo wielkopolskie."
+   "tytul": "Kto zastąpi Jarosława Kaczyńskiego? Polacy wskazali faworyta. Jest wyraźny lider",
+   "url": "https://wiadomosci.onet.pl/kraj/kto-zastapi-jaroslawa-kaczynskiego-polacy-wskazali-faworyta-jest-wyrazny-lider/xg9pv34",
+   "opublikowano": "2026-12-28T05:43:41Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:43:41 GMT",
+   "streszczenie": "Kto powinien przejąć stery w Prawie i Sprawiedliwości po Jarosławie Kaczyńskim? O wskazanie najlepszego następcy obecnego lidera PiS poproszono Polaków w sondażu United Surveys by IBRiS dla Wirtualnej Polski. Wyraźnym faworytem okazał się były premier Mateusz Morawiecki."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Opole. Prognoza pogody w dniu 28.12.2026",
-   "url": "https://wiadomosci.onet.pl/opole/opole-prognoza-pogody-w-dniu-28122026/ly641mv",
-   "opublikowano": "2026-12-28T04:03:20Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:20 GMT",
-   "streszczenie": "Jaka pogoda będzie dziś w twoim mieście? Opole - prognoza w dniu 28.12.2026. Prezentujemy najnowsze przewidywania meteorologów. Województwo opolskie - sprawdź prognozę pogody."
+   "tytul": "Czy Polacy chcą zakazu sprzedaży fajerwerków? Jest nowy sondaż",
+   "url": "https://wiadomosci.onet.pl/kraj/czy-polacy-chca-zakazu-sprzedazy-fajerwerkow-jest-nowy-sondaz/q79me91",
+   "opublikowano": "2026-12-28T05:39:24Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:39:24 GMT",
+   "streszczenie": "Zakaz sprzedaży fajerwerków i petard ma niemal tyle samo zwolenników co przeciwników — wynika z sondażu przeprowadzonego przez IBRiS dla \"Rzeczpospolitej\"."
   },
   {
    "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Olsztyn. Prognoza pogody w dniu 28.12.2026",
-   "url": "https://wiadomosci.onet.pl/olsztyn/olsztyn-prognoza-pogody-w-dniu-28122026/ehvl5p8",
-   "opublikowano": "2026-12-28T04:03:18Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:18 GMT",
-   "streszczenie": "Olsztyn - czy dzisiejsza pogoda będzie sprzyjać mieszkańcom? Czy w dniu 28.12.2026 przydadzą się nam parasole? Pokazujemy najnowsze przewidywania meteorologów. Województwo warmińsko-mazurskie - prognoza pogody."
+   "tytul": "Bombardują Ukrainę i wrzucają selfie z kokpitu. Rosyjskiego pilota-influencera zdradził kot",
+   "url": "https://wiadomosci.onet.pl/bombarduja-ukraine-i-wrzucaja-selfie-rosyjskiego-pilota-zdradzil-kot/c7pb4x5",
+   "opublikowano": "2026-12-28T05:37:41Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:37:41 GMT",
+   "streszczenie": "Mają dziesiątki tysięcy fanów, sprzedają koszulki i kalendarze, a zrzucane bomby nazywają \"prezentami\". Dwaj rosyjscy piloci starannie ukrywają twarze i nazwiska. Zostawili jednak w sieci dość śladów, by dziennikarze trafili do ich pułku."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Lublin - jakiej pogody możemy się spodziewać 28.12.2026?",
-   "url": "https://wiadomosci.onet.pl/lublin/lublin-prognoza-pogody-w-dniu-28122026/22szybw",
-   "opublikowano": "2026-12-28T04:03:17Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:03:17 GMT",
-   "streszczenie": "Sprawdź, jaka pogoda czeka województwo lubelskie. Czy warto zabrać ze sobą parasol i ciepłe okrycie. Pogoda na dziś!"
+   "tytul": "Tragiczny finał powrotu ze świąt. Wypadek busa, są ofiary śmiertelne",
+   "url": "https://wydarzenia.interia.pl/lodzkie/news-tragiczny-final-powrotu-ze-swiat-wypadek-busa-sa-ofiary-smie,nId,23593371",
+   "opublikowano": "2026-12-28T07:29:58Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:29:58 GMT",
+   "streszczenie": "Dwie osoby zginęły, a cztery zostały poszkodowane w wyniku wypadku busa, do którego doszło w poniedziałek nad ranem w Lututowie, w woj. łódzkim. Kierowca z nieznanych przyczyn zjechał z drogi i uderzył w barierę ochronną. Rodzina wracała do domu po świętach."
+  },
+  {
+   "zrodlo": "Interia Fakty",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "USA zaatakowały Kubę. Donald Trump: Na mój rozkaz",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-usa-zaatakowaly-kube-donald-trump-na-moj-rozkaz,nId,23593376",
+   "opublikowano": "2026-12-28T07:18:54Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:18:54 GMT",
+   "streszczenie": "Siły Stanów Zjednoczonych przeprowadziły precyzyjny atak na Kubę. Uderzenie odbyło się na rozkaz prezydenta USA Donalda Trumpa. Celem były obiekty produkujące rakiety oraz drony."
+  },
+  {
+   "zrodlo": "Interia Fakty",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Włoscy rodzice chcą usunięcia proboszcza. \"Niszczy dziecięce marzenia\"",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-wloscy-rodzice-chca-usuniecia-proboszcza-niszczy-dzieciece-m,nId,23593357",
+   "opublikowano": "2026-12-28T07:17:43Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:17:43 GMT",
+   "streszczenie": "Rodzice w jednej z parafii w Mediolanie, w liście do arcybiskupa miasta Mario Delpiniego, zażądali zwolnienia proboszcza, który podczas mszy dla najmłodszych powiedział, że święty Mikołaj nie istnieje. Kapłan przekonywał dzieci, że to ich rodzice przynoszą prezenty."
+  },
+  {
+   "zrodlo": "Interia Fakty",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Sąsiadów obudził huk. Katastrofa budowlana w Niemczech, 11 osób zaginionych",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-sasiadow-obudzil-huk-katastrofa-budowlana-w-niemczech-11-oso,nId,23593347",
+   "opublikowano": "2026-12-28T06:39:07Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:39:07 GMT",
+   "streszczenie": "W niemieckim Leverkusen w nocy z niedzieli na poniedziałek zawalił się dom wielorodzinny. 11 osób pozostaje zaginionych - przekazały lokalne służby. Na miejscu trwa akcja ratunkowa."
+  },
+  {
+   "zrodlo": "Interia Fakty",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Atak na Bliskim Wschodzie. Tankowiec trafiony niezidentyfikowanym pociskiem",
+   "url": "https://wydarzenia.interia.pl/bliski-wschod/news-atak-na-bliskim-wschodzie-tankowiec-trafiony-niezidentyfikow,nId,23593344",
+   "opublikowano": "2026-12-28T05:43:17Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:43:17 GMT",
+   "streszczenie": "Tankowiec został trafiony niezidentyfikowanym pociskiem u wybrzeży Omanu w niedzielę wieczorem - poinformowała brytyjska agencja monitorująca bezpieczeństwo żeglugi (UKMTO). Od początku wojny z Iranem odnotowano w regionie ponad 250 incydentów wymierzonych w statki."
+  },
+  {
+   "zrodlo": "Interia Fakty",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Trump mówi o \"wyzwoleniu\" Kuby. Hawana reaguje: \"Nie boimy się wojny\"",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-trump-mowi-o-wyzwoleniu-kuby-hawana-z-jasna-deklaracja-do-os,nId,23593340",
+   "opublikowano": "2026-12-28T05:35:25Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:35:25 GMT",
+   "streszczenie": "Stany Zjednoczone mają szansę \"wyzwolić\" Kubę - stwierdził w niedzielę Donald Trump, podkreślając, że nie jest zadowolony z tego, że reżim w Hawanie produkuje drony i rakiety. Na jego słowa szybko zareagował prezydent Kuby Miguel Diaz-Canel. Zapowiedział, że jego kraj nie chce wojny z USA, ale w przypadku napaści wojskowej będzie bronił swojej suwerenności \"aż do ostatnich konsekwencji\"."
   },
   {
    "zrodlo": "Interia Fakty",
@@ -2240,214 +2300,304 @@
    "streszczenie": "Policjanci przeprowadzili ewakuację mieszkańców na ul. Świętopełka i Bielańskiej w Toruniu. Powodem było odkrycie w trzech garażach dużej ilości pocisków i amunicji z czasów wojny. Sprawa może mieć związek ze śmiercią 49-letniego mężczyzny w Wigilię Bożego Narodzenia - podaje policja."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Strach przed atakiem USA na Kubę. Grupa państw wychodzi z ofertą",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-strach-przed-atakiem-usa-na-kube-grupa-panstw-wychodzi-z-ofe,nId,23593303",
-   "opublikowano": "2026-12-27T18:33:54Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 18:33:54 GMT",
-   "streszczenie": "Wspólnota Karaibska (CARICOM) oferuje pośrednictwo w rozmowach między Kubą a Stanami Zjednoczonymi - informuje agencja AFP. Sytuacja ma związek z narastającymi spekulacjami w sprawie możliwego ataku USA na wyspę. W okresie świątecznym u brzegów Kuby pojawiły się dwa okręty amerykańskiej marynarki wojennej. Uwagę przykuwają też ruchy amerykańskich samolotów."
-  },
-  {
-   "zrodlo": "Interia Fakty",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Poruszenie w Słowacji. Fico wybrał się do Moskwy? \"Wzywam, by odwołał\"",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-poruszenie-w-slowacji-fico-wybral-sie-do-moskwy-wzywam-by-od,nId,23593301",
-   "opublikowano": "2026-12-27T18:00:42Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 18:00:42 GMT",
-   "streszczenie": "Premier Słowacji Robert Fico udał się w niedzielę do Moskwy - poinformował lider głównej partii opozycyjnej Michal Šimečka. Polityk wezwał szefa rządu do natychmiastowego przerwania podróży. Z kolei media analizują trasę rzekomego lotu Ficy do stolicy Rosji."
-  },
-  {
-   "zrodlo": "Interia Fakty",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ukraińcy o nowym zagrożeniu ze strony Rosji. Zapowiadają odwet",
-   "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-ukraina-o-nowym-zagrozeniu-ze-strony-rosji-chodzi-o-starlink,nId,23593290",
-   "opublikowano": "2026-12-27T17:35:51Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 17:35:51 GMT",
-   "streszczenie": "Rosjanie wdrażają dodatkowe sposoby walki, które zakłócają działanie sieci Starlink - podał portal RBC-Ukraina, powołując się na doradcę prezydenta Ukrainy ds. innowacji technicznych. \"Niestety, obserwujemy pojawianie się nowych środków walki elektronicznej\" - alarmuje Serhij \"Flash\" Beskrestnow, ujawniając szczegóły."
-  },
-  {
-   "zrodlo": "Interia Fakty",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Nagłe problemy szpitala w Tomaszowie Lubelskim. \"Z dnia na dzień\"",
-   "url": "https://wydarzenia.interia.pl/lubelskie/news-nagle-problemy-szpitala-w-tomaszowie-lubelskim-z-dnia-na-dzi,nId,23593289",
-   "opublikowano": "2026-12-27T16:10:28Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 16:10:28 GMT",
-   "streszczenie": "Z powodu problemów kadrowych szpital w Tomaszowie Lubelskim zawiesił do 4 stycznia oddział chirurgii. SOR działa obecnie jako zwykła izba przyjęć. Pacjenci wymagający pilnej interwencji chirurgicznej są kierowani do innych szpitali. \"Wycofanie się lekarzy z realizacji świadczeń nastąpiło praktycznie z dnia na dzień\" - podała tomaszowska placówka."
-  },
-  {
-   "zrodlo": "Interia Fakty",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "\"10 km od polskiej granicy\". Komunikat wojska po alercie RCB",
-   "url": "https://wydarzenia.interia.pl/kraj/news-10-km-od-polskiej-granicy-komunikat-wojska-po-alercie-rcb,nId,23593291",
-   "opublikowano": "2026-12-27T15:40:03Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 15:40:03 GMT",
-   "streszczenie": "\"Odwołano zagrożenie atakiem z powietrza. Brak zagrożenia na terenie Polski\" - przekazało RCB. Wcześniej alerty otrzymali mieszkańcy części woj. lubelskiego i podkarpackiego.\"Do tej pory nie zaobserwowano naruszenia przestrzeni powietrznej Rzeczypospolitej Polskiej\" - przekazało Dowództwo Operacyjne Rodzajów Sił Zbrojnych. Wskazano, że jeden dron spadł około 10 km od polskiej granicy."
-  },
-  {
-   "zrodlo": "Interia Fakty",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Pościg w Zgierzu. Funkcjonariusze pokazali nagranie z interwencji",
-   "url": "https://wydarzenia.interia.pl/lodzkie/news-poscig-w-zgierzu-funkcjonariusze-pokazali-nagranie-z-interwe,nId,23593261",
-   "opublikowano": "2026-12-27T14:53:05Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 14:53:05 GMT",
-   "streszczenie": "Policyjny pościg w Zgierzu zakończył się zatrzymaniem 42-letniego kierowcy. Mężczyzna w trakcie ucieczki rażąco naruszał przepisy ruchu drogowego - jeździł po chodnikach, trawnikach i wzdłuż pasów. Potem porzucił auto i zaczął uciekać pieszo. Jak się okazało, na sumieniu miał o wiele więcej. Grozi mu do pięciu lat więzienia."
+   "tytul": "Co wiadomo o ataku USA na Kubę. Cztery magazyny, sześć eksplozji",
+   "url": "https://www.rp.pl/konflikty-zbrojne/art45687441-co-wiadomo-o-ataku-usa-na-kube-cztery-magazyny-szesc-eksplozji",
+   "opublikowano": "2026-12-28T07:56:49Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:56:49 +0100",
+   "streszczenie": "Według przedstawicieli administracji USA, na których powołuje się stacja CBS News, operacja, której celem było wyeliminowanie kubańskich dronów i rakiet, rozpoczęła się w poniedziałek o godzinie 8:00 czasu polskiego i objęła cztery magazyny."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Polski kapitał kreatywny. Nowe media potrzebują nowych zasad",
-   "url": "https://www.rp.pl/multimedia/art45672601-polski-kapital-kreatywny-nowe-media-potrzebuja-nowych-zasad",
-   "opublikowano": "2026-12-28T05:00:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 06:00:00 +0100",
-   "streszczenie": "Jak budować biznes oparty na tworzeniu treści w internecie? Jak wyróżnić się w dobie sztucznej inteligencji i jakich regulacji potrzebuje rynek? O tym dyskutowano podczas spotkania „Polski kapitał kreatywny”."
+   "tytul": "Urzędy skarbowe mogą wystawiać mandaty zaoczne. Nowe przepisy właśnie weszły w życie",
+   "url": "https://www.rp.pl/podatki/art45687211-urzedy-skarbowe-moga-wystawiac-mandaty-zaoczne-nowe-przepisy-wlasnie-weszly-w-zycie",
+   "opublikowano": "2026-12-28T07:53:29Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:53:29 +0100",
+   "streszczenie": "Od 26 grudnia obowiązują nowe przepisy Kodeksu karnego skarbowego, które dają urzędom skarbowym możliwość nakładania mandatów zaocznych pod nieobecność sprawcy. Zgodnie ze zmianami skarbówka może w ten sposób ukarać także osoby przebywające za granicą."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Marek A. Cichocki: Jak nie zwariować od nadmiaru pesymizmu w 2027 roku",
-   "url": "https://www.rp.pl/komentarze/art45684931-marek-a-cichocki-jak-nie-zwariowac-od-nadmiaru-pesymizmu-w-2027-roku",
-   "opublikowano": "2026-12-28T04:25:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 05:25:00 +0100",
-   "streszczenie": "Polska polityka utraciła kompas, USA szykują się do inwazji na Kubę, Unia nadal niszczy europejskie gospodarki, a Chiny zaraz wywołają ogólnoświatowy kryzys, atakując Tajwan. Być może musimy więc zmienić własne podejście do życia i zmierzyć się z tym, że wchodzimy w świat, w którym nie możemy oczekiwać pomocy ani od polityki, ani od technologii."
+   "tytul": "Internauci z całego świata wystawili ocenę Polsce. Na 10 możliwych punktów dostaliśmy zaledwie 6,2",
+   "url": "https://www.rp.pl/spoleczenstwo/art45687221-internauci-z-calego-swiata-wystawili-ocene-polsce-na-10-mozliwych-punktow-dostalismy-zaledwie-6-2",
+   "opublikowano": "2026-12-28T07:45:51Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:45:51 +0100",
+   "streszczenie": "Polska otrzymała średnio 6,2 pkt. na 10 możliwych w internetowym rankingu RateCountry. Na stronie zebrano już ponad 1,6 mln ocen z 203 państw. W komentarzach jedni nazywają nasz kraj najlepszym przyjacielem w Europie, inni zarzucają Polakom nietolerancję i uprzedzenia."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Od stycznia przelewy z numerem KSeF",
-   "url": "https://pro.rp.pl/krajowy-system-e-faktur-ksef/art45680621-od-stycznia-przelewy-z-numerem-ksef",
-   "opublikowano": "2026-12-28T04:20:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 05:20:00 +0100",
-   "streszczenie": "Od 2027 r. numer KSeF trzeba będzie podawać w poleceniach przelewu. Przepisy rozdzielają przy tym zasady oznaczania zwykłych przelewów między czynnymi podatnikami VAT oraz płatności w mechanizmie podzielonej płatności."
+   "tytul": "Królowej polskich dróg minęło 50 lat",
+   "url": "https://logistyka.rp.pl/drogowy/art45687341-krolowej-polskich-drog-minelo-50-lat",
+   "opublikowano": "2026-12-28T07:44:20Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:44:20 +0100",
+   "streszczenie": "Droga między Katowicami i Warszawą, pokrywająca się z obecnym przebiegiem A1, S8 i DK 91, zbudowana w 1976 roku jako pierwsza w Polsce trasa szybkiego ruchu i nazwana Gierkówką, ma 50 lat."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "AI zamiast juniora. Kto będzie zabiegał o pracę w 2027 r.",
-   "url": "https://www.rp.pl/praca/art45684281-ai-zamiast-juniora-kto-bedzie-zabiegal-o-prace-w-2027-r",
-   "opublikowano": "2026-12-28T04:06:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 05:06:00 +0100",
-   "streszczenie": "Początkujący pracownicy i osoby wykonujące proste, powtarzalne zadania powinny się liczyć z tym, że rozwój automatyzacji, robotyzacji i AI połączony z rosnącą płacą minimalną w 2027 r. będzie utrudniał im znalezienie pracy."
+   "tytul": "Generałowie starli się po upadku drona. „Ja dziś tylko sprzątam bałagan”",
+   "url": "https://www.rp.pl/wojsko/art45687291-generalowie-starli-sie-po-upadku-drona-ja-dzis-tylko-sprzatam-balagan",
+   "opublikowano": "2026-12-28T07:37:03Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:37:03 +0100",
+   "streszczenie": "Upadek prawdopodobnie rosyjskiego drona w pobliżu Hrubieszowa wywołał ostry spór między polskimi generałami. Gen. Bogusław Samol zakwestionował skuteczność systemu dowodzenia obroną powietrzną. Dowódca operacyjny gen. Ireneusz Nowak odpowiedział zarzutami o niekompetencję."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wystawy w 2026 roku. Czy sztukę napędza konflikt, czy dialog",
-   "url": "https://www.rp.pl/kultura/art45678281-wystawy-w-2026-roku-czy-sztuke-napedza-konflikt-czy-dialog",
-   "opublikowano": "2026-12-28T04:06:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 05:06:00 +0100",
-   "streszczenie": "Artystyczne życie w mijającym roku było rozpięte miedzy manifestacją twórczej wolności a politycznymi uwarunkowaniami, wynikającymi z niestabilności i chaosu współczesnego świata. To problem na równi globalny, jak i nasz własny."
+   "tytul": "Nie żyje Jerzy Świątek. Był koszykarzem i trenerem. Miał 92 lata",
+   "url": "https://www.rp.pl/spoleczenstwo/art45687231-nie-zyje-jerzy-swiatek-byl-koszykarzem-i-trenerem-mial-92-lata",
+   "opublikowano": "2026-12-28T07:21:18Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:21:18 +0100",
+   "streszczenie": "Nie żyje Jerzy Świątek. Wieloletni koszykarz i trener reprezentacji Polski zmarł 25 grudnia w wieku 92 lat. W czasie swojej kariery zdobył najważniejsze krajowe trofea. Przez lata związany był ze Śląskiem Wrocław."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Czy elektryk może parkować z włączonym silnikiem ponad minutę? Przepisy mówią jasno",
-   "url": "https://moto.rp.pl/na-prad/art45685081-czy-elektryk-moze-parkowac-z-wlaczonym-silnikiem-ponad-minute-przepisy-mowia-jasno",
-   "opublikowano": "2026-12-28T04:00:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 05:00:00 +0100",
-   "streszczenie": "Pozostawienie samochodu z pracującym silnikiem na parkingu może skończyć się mandatem. Jeśli samochód stoi z wyboru kierowcy, granicą jest minuta, po której zaczyna się postój. Ale co z samochodami elektrycznymi? Czy można siedzieć w zaparkowanym aucie z włączonym ogrzewaniem lub klimatyzacją przez kilkanaście minut? Różnica w działaniu napędu ma tutaj kluczowe znaczenie."
+   "tytul": "Trump ogłosił amerykański atak wojskowy na Kubę",
+   "url": "https://www.rp.pl/konflikty-zbrojne/art45687281-trump-oglosil-amerykanski-atak-wojskowy-na-kube",
+   "opublikowano": "2026-12-28T07:16:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:16:00 +0100",
+   "streszczenie": "Prezydent USA Donald Trump poinformował o ataku Stanów Zjednoczonych na kubańskie zakłady dronów i rakiet w Hawanie, grożąc reżimowi dalszym odwetem i wzywając do zakończenia dyktatury."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Co piąty samochód sprzedawany w Polsce może być z Chin. Wchodzą nowe marki",
-   "url": "https://www.rp.pl/handel/art45683851-co-piaty-samochod-sprzedawany-w-polsce-moze-byc-z-chin-wchodza-nowe-marki",
-   "opublikowano": "2026-12-28T03:31:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:31:00 +0100",
-   "streszczenie": "Chińczycy desperacko szukają rynków dla zwiększenia eksportu samochodów. Nad Wisłą ich sprzedaż także bije kolejne rekordy. Według części ekspertów w 2027 r. udział chińskich marek w polskim rynku może sięgnąć nawet 20 proc."
+   "tytul": "Tomasz Zalewski: Licencja często korzystniejsza od wyłączności",
+   "url": "https://pro.rp.pl/prawo-w-firmie/art45686201-tomasz-zalewski-licencja-czesto-korzystniejsza-od-wylacznosci",
+   "opublikowano": "2026-12-28T07:15:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:15:00 +0100",
+   "streszczenie": "Na rynku zamówień publicznych zmienia się podejście do praw własności intelektualnej. Zarówno ewolucja orzecznictwa, jak i projekt nowego rozporządzenia UE potwierdzają, że pełne przeniesienie autorskich praw majątkowych nie powinno być standardem, lecz wyjątkiem."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Dzierżyński wraca do rosyjskich szkół. Putin przywraca kult bolszewickiego kata",
-   "url": "https://www.rp.pl/polityka/art45674131-dzierzynski-wraca-do-rosyjskich-szkol-putin-przywraca-kult-bolszewickiego-kata",
-   "opublikowano": "2026-12-28T03:27:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:27:00 +0100",
-   "streszczenie": "Kreml świadomie odwołuje się do tradycji komunistycznych, stawiając na postumentach dawnych idoli. Społeczeństwo reaguje z wisielczym humorem."
+   "tytul": "Zawalił się dom wielorodzinny w Niemczech. Jedenaście osób zaginionych",
+   "url": "https://www.rp.pl/spoleczenstwo/art45687191-zawalil-sie-dom-wielorodzinny-w-niemczech-jedenascie-osob-zaginionych",
+   "opublikowano": "2026-12-28T06:49:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:49:00 +0100",
+   "streszczenie": "Straż pożarna poinformowała, że jedna z jedenastu osób zaginionych w wyniku zawalenia się budynku mieszkalnego w Leverkusen, została odnaleziona."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "O tych pracowników firmy będą w 2027 roku się bić",
-   "url": "https://www.rp.pl/praca/art45684291-o-tych-pracownikow-firmy-beda-w-2027-roku-sie-bic",
-   "opublikowano": "2026-12-28T03:24:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:24:00 +0100",
-   "streszczenie": "Wprawdzie statystyki rynku pracy wskazują raczej na przewagę pracodawców, to w przyszłym roku nie zabraknie zawodów i specjalizacji, w których to firmy będą musiały konkurować o pracowników."
+   "tytul": "Prof. Antoni Dudek: Największym atutem Karola Nawrockiego jest to, że wszyscy liderzy prawicy się na niego orientują",
+   "url": "https://www.rp.pl/polityka/art45687141-prof-antoni-dudek-najwiekszym-atutem-karola-nawrockiego-jest-to-ze-wszyscy-liderzy-prawicy-sie-na-niego-orientuja",
+   "opublikowano": "2026-12-28T06:36:21Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:36:21 +0100",
+   "streszczenie": "– Nie potrafię wskazać żadnego działania tego polityka, którego celem byłoby pozyskanie kogokolwiek poza elektoratem, który wybrał go na prezydenta – mówi o Karolu Nawrockim prof. Antoni Dudek, politolog i historyk."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Sondaż: Fajerwerki dzielą Polaków. A projekt utknął w Sejmie",
-   "url": "https://www.rp.pl/spoleczenstwo/art45674141-sondaz-fajerwerki-dziela-polakow-a-projekt-utknal-w-sejmie",
-   "opublikowano": "2026-12-28T03:24:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:24:00 +0100",
-   "streszczenie": "Około połowa badanych chce zakazu sprzedaży fajerwerków, druga połowa jest przeciwnego zdania – wynika z sondażu IBRiS, dla „Rzeczpospolitej”. Choć w Sejmie trwają prace nad ograniczeniem używania fajerwerków, przepisy nie zostaną prawdopodobnie uchwalone z powodu sprzeciwu koalicyjnego PSL."
+   "tytul": "Prezydentka Kielc: Zaczynamy kompleksowo myśleć o odporności klimatycznej miasta",
+   "url": "https://regiony.rp.pl/okiem-samorzadowca/art45676981-prezydentka-kielc-zaczynamy-kompleksowo-myslec-o-odpornosci-klimatycznej-miasta",
+   "opublikowano": "2026-12-28T06:20:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:20:00 +0100",
+   "streszczenie": "Chcemy gromadzić wodę w zbiornikach retencyjnych, a następnie wykorzystywać ją, na przykład do podlewania miejskiej roślinności – mówi Agata Wojda, prezydentka Kielc."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Najdłuższa przerwa w historii polskiego handlu. W poniedziałek możliwe kłopoty",
-   "url": "https://www.rp.pl/handel/art45685141-najdluzsza-przerwa-w-historii-polskiego-handlu-w-poniedzialek-mozliwe-klopoty",
-   "opublikowano": "2026-12-28T03:24:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:24:00 +0100",
-   "streszczenie": "Od 28 grudnia sezon wyprzedaży ruszy z pełną mocą. Tym bardziej, że sklepy stacjonarne otwierają się po aż czterodniowej przerwie. W wielu zapowiada się gorący dzień, części towarów zabraknie."
+   "tytul": "Atak na świątynię w Kalifornii. Eksplozje w Libanie. W Paryżu zamknięto słynny dom handlowy",
+   "url": "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45687101-atak-na-swiatynie-w-kalifornii-eksplozje-w-libanie-w-paryzu-zamknieto-slynny-dom-handlowy",
+   "opublikowano": "2026-12-28T06:11:01Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:11:01 +0100",
+   "streszczenie": "Przedstawiamy przegląd najważniejszych wydarzeń mijającej nocy: W Kalifornii doszło do strzelaniny w świątyni sikhijskiej, a u wybrzeży Omanu pocisk trafił tankowiec. Japonia wykonała dwa wyroki śmierci, natomiast w Paryżu dobiegła końca 170-letnia historia słynnego domu handlowego BHV."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Dać dłużnikowi drugą szansę. Komornicy proponują trzecią drogę",
-   "url": "https://www.rp.pl/prawnicy/art45667301-dac-dluznikowi-druga-szanse-komornicy-proponuja-trzecia-droge",
-   "opublikowano": "2026-12-28T03:13:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:13:00 +0100",
-   "streszczenie": "Ponad 21 tys. upadłości konsumenckich rocznie, w wielu sprawach bez żadnego majątku, a w każdej obowiązkowo syndyk. Część prawników, w tym komorników, chce, by w najprostszych sprawach syndyka zastąpił komornik."
+   "tytul": "Finanse samorządów: Rok 2027 będzie trudny, ale i tak lepszy niż kolejne",
+   "url": "https://regiony.rp.pl/finanse-w-regionach/art45677001-finanse-samorzadow-rok-2027-bedzie-trudny-ale-i-tak-lepszy-niz-kolejne",
+   "opublikowano": "2026-12-28T06:05:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:05:00 +0100",
+   "streszczenie": "Chociaż w sektorze samorządowym w przyszłym roku będzie więcej pieniędzy niż w tym, samorządowcy nie patrzą na sytuację finansową optymistycznie. Najczęściej powtarzają: nie będzie gorzej niż teraz, ale problemy nabrzmiewają."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wynajem lokalu dla firmy musi być od nowego roku w KSeF. Chyba że nie chce faktury",
-   "url": "https://pro.rp.pl/krajowy-system-e-faktur-ksef/art45679191-wynajem-lokalu-dla-firmy-musi-byc-od-nowego-roku-w-ksef-chyba-ze-nie-chce-faktury",
-   "opublikowano": "2026-12-28T03:05:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:05:00 +0100",
-   "streszczenie": "Właściciel mieszkania, który wynajmuje je przedsiębiorcy, musi wystawiać faktury w KSeF. Nawet jeśli jest zwolniony z VAT. Od nowego roku będzie miał ten obowiązek także wtedy, gdy miesięczny czynsz nie przekracza 10 tys. zł. Ale jest szansa na jego uniknięcie."
+   "tytul": "Twórcy AI zaciągają hamulec. Ich modele potrafią już oszukiwać nadzorców",
+   "url": "https://cyfrowa.rp.pl/ai/art45686601-tworcy-ai-zaciagaja-hamulec-ich-modele-potrafia-juz-oszukiwac-nadzorcow",
+   "opublikowano": "2026-12-28T06:00:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:00:00 +0100",
+   "streszczenie": "Niezależni eksperci ostrzegają, że twórcy Claude’a mogą mieć coraz większe problemy z kontrolowaniem własnych agentów AI. Technologiczni giganci nakładają kolejne ograniczenia na swoje modele. Google blokuje próby łamania szyfrów, a Anthropic – część badań nad tworzeniem nowych modeli AI."
   },
   {
    "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Najważniejsze drogi zbudowaliśmy. Zostały trudne i kosztowne inwestycje",
-   "url": "https://www.rp.pl/transport/art45673731-najwazniejsze-drogi-zbudowalismy-zostaly-trudne-i-kosztowne-inwestycje",
-   "opublikowano": "2026-12-28T03:04:00Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 04:04:00 +0100",
-   "streszczenie": "Budujemy mniej dróg niż dekadę temu, ale zostały nam głównie skomplikowane inwestycje. Wymagają nie tylko drogich tuneli czy estakad, lecz również akceptacji społecznej."
+   "tytul": "Krzysztof Ratajski odpada z mistrzostw świata w darcie. Ale po znakomitym widowisku",
+   "url": "https://sport.rp.pl/dart/art45686921-krzysztof-ratajski-odpada-z-mistrzostw-swiata-w-darcie-ale-po-znakomitym-widowisku",
+   "opublikowano": "2026-12-28T05:55:06Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:55:06 +0100",
+   "streszczenie": "Krzysztof Ratajski marzenia o mistrzostwie świata w darcie musi odłożyć przynajmniej o rok. Polaka w trzeciej rundzie turnieju zatrzymał Niemiec Martin Schindler."
   },
   {
-   "zrodlo": "Rzeczpospolita",
+   "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Koniec roku w biurach podróży. Cena wakacji w Bułgarii wystrzeliła, jak korek od szampana",
-   "url": "https://turystyka.rp.pl/biura-podrozy/art45686951-koniec-roku-w-biurach-podrozy-cena-wakacji-w-bulgarii-wystrzelila-jak-korek-od-szampana",
-   "opublikowano": "2026-12-28T00:25:17Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 01:25:17 +0100",
-   "streszczenie": "Ceny ulubionych wakacyjnych kierunków Polaków rozjechały się w ostatnim tygodniu. Liderem wzrostu została Bułgaria, a spadku – Wyspy Kanaryjskie. Co jeszcze widać w analizie Traveldaty?"
+   "region": "warsaw",
+   "tytul": "Wypadek na torach, utrudnienia pod Warszawą",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/wypadek-na-torach-utrudnienia-pod-warszawa-st9407386",
+   "opublikowano": "2026-12-28T07:51:05Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:51:05 GMT",
+   "streszczenie": "Na szlaku kolejowym pomiędzy Sulejówkiem a Mińskiem Mazowieckim przed godziną 8 pociąg potrącił człowieka. Są utrudnienia w ruchu."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "W Wiśle szuka syna. Rzeka oddaje mu innych",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/daniel-dyminski-w-wisle-szuka-syna-znajduje-ciala-innych-osob-st9387648",
+   "opublikowano": "2026-12-28T06:06:45Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:06:45 GMT",
+   "streszczenie": "\"Dla mnie najważniejsze jest to, że zamknąłem czyjąś historię\"."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Całkowicie przebudują ulicę, duże zmiany dla pieszych i rowerzystów",
+   "url": "https://tvn24.pl/tvnwarszawa/bielany/warszawa-ulica-conrada-zostanie-przebudowana-powstanie-nowa-sciezka-rowerowa-st9406870",
+   "opublikowano": "2026-12-28T05:45:22Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 05:45:22 GMT",
+   "streszczenie": "Drogowcy szykują się do przebudowy ulicy Conrada na Bielanach. Ogłosili przetarg i szukają wykonawcy. Po wschodniej stronie powstanie nowa droga dla pieszych i rowerów, a istniejąca zostanie wyremontowana. Zaplanowano też nowe przejścia i przejazdy rowerowe przez jezdnię."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Stacja ładowania, cysterna i agregat. Zasilą autobusy w kryzysowych sytuacjach",
+   "url": "https://tvn24.pl/tvnwarszawa/komunikacja/warszawa-nowy-sprzet-w-mza-stacja-ladowania-cysterna-i-agregat-zasila-autobusy-w-kryzysowych-sytuacjach-st9407109",
+   "opublikowano": "2026-12-27T16:01:30Z",
+   "opublikowano_surowe": "Sun, 27 Dec 2026 16:01:30 GMT",
+   "streszczenie": "Mobilna stacja ładowania i cysterna, a także agregat prądotwórczy. To sprzęt Miejskich Zakładów Autobusowych. Ma on pomóc utrzymać kursy autobusów, gdy zabraknie paliwa na stacjach albo prądu w sieci."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Płód w lesie. Na miejscu policja",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/nadarzyn-las-mlochowski-plod-znaleziony-w-lesie-na-miejscu-policja-st9407160",
+   "opublikowano": "2026-12-27T15:06:44Z",
+   "opublikowano_surowe": "Sun, 27 Dec 2026 15:06:44 GMT",
+   "streszczenie": "Spacerowicz w lesie Młochowskim znalazł płód i powiadomił służby. Na miejscu pracuje policja."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "To ma być nie tylko budynek z salami lekcyjnymi. Konkurs na szkołę",
+   "url": "https://tvn24.pl/tvnwarszawa/bialoleka/warszawa-przy-ulicy-bialoleckiej-ma-powstac-szkola-podstawowa-dzielnica-rozpisala-konkurs-szczegoly-st9406709",
+   "opublikowano": "2026-12-27T12:36:45Z",
+   "opublikowano_surowe": "Sun, 27 Dec 2026 12:36:45 GMT",
+   "streszczenie": "Dzielnica Białołęka rozpisała konkurs na koncepcję szkoły podstawowej. Ma ona powstać przy ulicy Białołęckiej oraz pomieścić ponad tysiąc uczniów i czterdzieści klas. Ma powstać też hala sportowa z trybunami. Postawiono akcent na bliskość natury: lekcje na świeżym powietrzu, szklarnię i ogródki warzywne."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Czterolatka zgubiła się na Trakcie Królewskim",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-czterolatka-zgubila-sie-na-starowce-zareagowali-przechodnie-pomogla-policja-st9406720",
+   "opublikowano": "2026-12-27T11:30:17Z",
+   "opublikowano_surowe": "Sun, 27 Dec 2026 11:30:17 GMT",
+   "streszczenie": "4-letnia dziewczynka z Albanii zgubiła się w tłumie w okolicy Krakowskiego Przedmieścia. Dzięki reakcji przechodniów i pomocy policji, dziecko wróciło pod opiekę najbliższych."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Dzielnica kupiła agregat prądotwórczy, może zasilać kilka budynków",
+   "url": "https://tvn24.pl/tvnwarszawa/ochota/warszawa-urzad-dzielnicy-ochota-kupil-agregat-pradotworczy-trafi-na-uczelnie-st9406559",
+   "opublikowano": "2026-12-27T10:04:42Z",
+   "opublikowano_surowe": "Sun, 27 Dec 2026 10:04:42 GMT",
+   "streszczenie": "Dzielnica Ochota zainwestowała w agregat prądotwórczy. Urządzenie kosztowało ponad 150 tysięcy złotych. Posłuży Akademii Pedagogiki Specjalnej, będzie również zasilało punkt schronienia zlokalizowany pod jednym z obiektów uczelni."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Huk dotkliwy dla ludzi i zwierząt. Apel o nieużywanie fajerwerków",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-huk-dotkliwy-dla-ludzi-i-zwierzat-apel-o-nieuzywanie-fajerwerkow-st9406134",
+   "opublikowano": "2026-12-27T08:03:18Z",
+   "opublikowano_surowe": "Sun, 27 Dec 2026 08:03:18 GMT",
+   "streszczenie": "Fajerwerki i petardy to huk oraz zaśmiecone środowisko. Hałas jest uciążliwy nie tylko dla zwierząt. Może być źródłem silnego stresu dla dzieci, seniorów i osób szczególnie wrażliwych. Ratusz i Rada Warszawy apelują o wybieranie spokojniejszych sposobów świętowania."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Ogień objął trzy domy w zabudowie szeregowej",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/skierdy-legionowo-pozar-w-szeregowcu-ogien-objal-trzy-domy-st9406365",
+   "opublikowano": "2026-12-26T15:04:20Z",
+   "opublikowano_surowe": "Sat, 26 Dec 2026 15:04:20 GMT",
+   "streszczenie": "W nocy wybuchł pożar w miejscowości Skierdy (powiat legionowski). Płonęły trzy domy w zabudowie szeregowej. Strażacy walczyli z ogniem blisko pięć godzin."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "\"Chciał ominąć dziki\", doszło do czołowego zderzenia. Jedna osoba nie żyje",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/ostroleka-gaczyska-wypadek-zderzenie-trzy-osoby-poszkodowane-st9406331",
+   "opublikowano": "2026-12-26T13:36:13Z",
+   "opublikowano_surowe": "Sat, 26 Dec 2026 13:36:13 GMT",
+   "streszczenie": "W wypadku pod Ostrołęką."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Policzyli, ile kosztowało oświetlenie ulic w najdłuższą noc roku",
+   "url": "https://tvn24.pl/tvnwarszawa/ulice/warszawa-ile-kosztowalo-oswietlenie-ulic-w-najdluzsza-noc-w-roku-drogowcy-wyliczyli-st9406070",
+   "opublikowano": "2026-12-26T11:25:34Z",
+   "opublikowano_surowe": "Sat, 26 Dec 2026 11:25:34 GMT",
+   "streszczenie": "Drogowcy wyliczyli, ile kosztowało oświetlenie ulic w najdłuższą noc roku. Latarnie świeciły około 16 godzin, co kosztowało ponad 164 tysiące złotych."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Od nowego roku będzie miastem. 115. na Mazowszu",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/rzekun-od-nowego-roku-bedzie-miastem-115-na-mazowszu-st9405966",
+   "opublikowano": "2026-12-26T10:34:59Z",
+   "opublikowano_surowe": "Sat, 26 Dec 2026 10:34:59 GMT",
+   "streszczenie": "Prawa miejskie uzyska Rzekuń w powiecie ostrołęckim."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Wpadł do rowu i uderzył w przepust. Kierowca nie żyje",
+   "url": "https://tvn24.pl/tvnwarszawa/okolice/wolomin-postoliska-wypadek-na-lokalnej-drodze-kierowca-uderzyl-w-przepust-nie-zyje-st9405912",
+   "opublikowano": "2026-12-26T08:58:14Z",
+   "opublikowano_surowe": "Sat, 26 Dec 2026 08:58:14 GMT",
+   "streszczenie": "W pierwszy dzień świąt Bożego Narodzenia doszło do tragicznego wypadku. Pod Wołominem zginął 79-letni kierowca auta osobowego."
+  },
+  {
+   "zrodlo": "TVN Warszawa",
+   "kategoria": "NEWS",
+   "region": "warsaw",
+   "tytul": "Wypadek na Trasie Toruńskiej. Trzy osoby w szpitalu",
+   "url": "https://tvn24.pl/tvnwarszawa/ulice/wypadek-na-s8-zderzenie-samochodu-osobowego-i-autobusu-na-trasie-torunskiej-st9405896",
+   "opublikowano": "2026-12-26T07:58:19Z",
+   "opublikowano_surowe": "Sat, 26 Dec 2026 07:58:19 GMT",
+   "streszczenie": "Na Trasie Toruńskiej w Warszawie doszło do zderzenia samochodu osobowego z autobusem. Kierowca auta osobowego - jak podała policja - prawdopodobnie był pod wpływem środków odurzających. Do szpitala trafiły trzy osoby, w tym kobieta w ciąży."
   },
   {
    "zrodlo": "RMF24 Warszawa",
@@ -3403,6 +3553,56 @@
    "zrodlo": "Spider’s Web",
    "kategoria": "Tech",
    "region": "poland",
+   "tytul": "Claude miał ukryty skaner komputera. Gdy został przyłapany, Anthropic go wyłączył",
+   "url": "https://spidersweb.pl/2026/12/anthropic-claude-zbieranie-informacji-o-komputerach.html",
+   "opublikowano": "2026-12-28T08:02:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 09:02:00 +0100",
+   "streszczenie": "Claude miał ukryty skaner komputera. Gdy został przyłapany, Anthropic go wyłączył"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Pracownik Anthropic chce dać AI prawo do zabijania. Asimov przewraca się w grobie",
+   "url": "https://spidersweb.pl/2026/12/anthropic-ai-prawo-do-zabijania.html",
+   "opublikowano": "2026-12-28T07:17:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:17:00 +0100",
+   "streszczenie": "Pracownik Anthropic chce dać AI prawo do zabijania. Asimov przewraca się w grobie"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Kliknąłem zielony budzik w Żappce. Stare żappsy przepadną już 4 stycznia",
+   "url": "https://spidersweb.pl/2026/12/wygasniecie-zappsy-2026.html",
+   "opublikowano": "2026-12-28T06:51:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:51:00 +0100",
+   "streszczenie": "Kliknąłem zielony budzik w Żappce. Stare żappsy przepadną już 4 stycznia"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Karta graficzna zapaliła się w komputerze. Po chwili się włączył i zapaliła się drugi raz",
+   "url": "https://spidersweb.pl/2026/12/rtx-5060-pali-sie.html",
+   "opublikowano": "2026-12-28T06:01:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:01:00 +0100",
+   "streszczenie": "Karta graficzna zapaliła się w komputerze. Po chwili się włączył i zapaliła się drugi raz"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Najlepsze eSIM turystyczne na 2027 rok: ranking 5 usług",
+   "url": "https://spidersweb.pl/2026/12/najlepsze-esim-turystyczne-na-2027-rok-ranking-5-uslug.html",
+   "opublikowano": "2026-12-28T05:59:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:59:00 +0100",
+   "streszczenie": "Najlepsze eSIM turystyczne na 2027 rok: ranking 5 usług"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
    "tytul": "AI zużywająca tyle prądu, co lampka LED. Największy problem jednak da się rozwiązać",
    "url": "https://spidersweb.pl/2026/12/ai-zuzywajaca-96-proc-mniej-energii.html",
    "opublikowano": "2026-12-28T05:10:00Z",
@@ -3498,56 +3698,6 @@
    "opublikowano": "2026-12-27T15:00:00Z",
    "opublikowano_surowe": "Sun, 27 Dec 2026 16:00:00 +0100",
    "streszczenie": "Wystarczy się upierać, a AI zmienia zdanie. Nawet przy bólu w klatce piersiowej"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Kiedyś musiałeś kliknąć fałszywy link. Dziś nawet zakupy w znanym sklepie nie dają pewności",
-   "url": "https://spidersweb.pl/2026/12/agenci-ai-kradziez-danych-kart-platniczych.html",
-   "opublikowano": "2026-12-27T09:00:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 10:00:00 +0100",
-   "streszczenie": "Kiedyś musiałeś kliknąć fałszywy link. Dziś nawet zakupy w znanym sklepie nie dają pewności"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Agenty AI mają zakaz wstępu do dużego banku. Czekam na to w Polsce",
-   "url": "https://spidersweb.pl/2026/12/banki-agenci-ai-dostep-do-pieniedzy.html",
-   "opublikowano": "2026-12-27T08:45:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 09:45:00 +0100",
-   "streszczenie": "Agenty AI mają zakaz wstępu do dużego banku. Czekam na to w Polsce"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Wsiadłem do Ryanaira w Szwecji. Nad głową miałem polskie Trójmiasto",
-   "url": "https://spidersweb.pl/2026/12/ryanair-reklama-polski.html",
-   "opublikowano": "2026-12-27T08:30:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 09:30:00 +0100",
-   "streszczenie": "Wsiadłem do Ryanaira w Szwecji. Nad głową miałem polskie Trójmiasto"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Byłem w mieście, gdzie widać mnóstwo dzieci na ulicach. Dotarło do mnie, jak źle jest z Polską",
-   "url": "https://spidersweb.pl/2026/12/szwecja-dzieci-kontra-polska.html",
-   "opublikowano": "2026-12-27T08:00:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 09:00:00 +0100",
-   "streszczenie": "Byłem w mieście, gdzie widać mnóstwo dzieci na ulicach. Dotarło do mnie, jak źle jest z Polską"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Zrobiłem najlepszy uchwyt na smartfona na trenażer. Wystarczyły dwa elementy",
-   "url": "https://spidersweb.pl/2026/12/quadlock-uchwyty-opinie.html",
-   "opublikowano": "2026-12-27T07:30:00Z",
-   "opublikowano_surowe": "Sun, 27 Dec 2026 08:30:00 +0100",
-   "streszczenie": "Zrobiłem najlepszy uchwyt na smartfona na trenażer. Wystarczyły dwa elementy"
   },
   {
    "zrodlo": "MamStartup",
@@ -3703,6 +3853,36 @@
    "zrodlo": "CyberDefence24",
    "kategoria": "Tech",
    "region": "poland",
+   "tytul": "„Produkują” scam na skalę przemysłową. Tak działa globalny biznes oszustw internetowych",
+   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/produkuja-scam-na-skale-przemyslowa-tak-dziala-globalny-biznes-oszustw-internetowych",
+   "opublikowano": "2026-12-28T07:18:55Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:18:55 +0100",
+   "streszczenie": "Za oszustwami w internecie coraz rzadziej stoją działający w pojedynkę przestępcy. To często rozbudowane struktury przypominające korporacje, z własnym zapleczem technologicznym, podziałem obowiązków i wielomiliardowymi przychodami. W procederze uczestniczą nie tylko cyberprzestępcy, ale również osoby zmuszane do pracy w zamkniętych centrach oszustw. Walka z tym zjawiskiem wymaga współpracy banków, organów ścigania, platform cyfrowych i rządów."
+  },
+  {
+   "zrodlo": "CyberDefence24",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "AI dobrze wie, gdzie zerkasz",
+   "url": "https://cyberdefence24.pl/technologie/ai-dobrze-wie-gdzie-zerkasz",
+   "opublikowano": "2026-12-28T05:50:02Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:50:02 +0100",
+   "streszczenie": "Modele sztucznej inteligencji potrafią dokładnie pokazać linię wzroku, ujawniając, gdzie dana osoba kierowała swoją uwagę. Walka o skupienie nabiera jeszcze większego znaczenia."
+  },
+  {
+   "zrodlo": "CyberDefence24",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Zhakowano polskiego operatora płatności. Wyciekły dane klientów",
+   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-polskiego-operatora-platnosci-wyciekly-dane-klientow",
+   "opublikowano": "2026-12-28T05:42:09Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:42:09 +0100",
+   "streszczenie": "Wyciekły dane partnerów i klientów polskiego operatora płatności Paymove. Spółka wskazała, do jakich informacji atakujący miał dostęp. O wszystkim zawiadomiono m.in. Centralne Biuro Zwalczania Cyberprzestępczości."
+  },
+  {
+   "zrodlo": "CyberDefence24",
+   "kategoria": "Tech",
+   "region": "poland",
    "tytul": "Utrudnienia po ataku hakerskim w Krakowie. Urząd Miasta apeluje do mieszkańców",
    "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/utrudnienia-po-ataku-hakerskim-w-krakowie-urzad-miasta-apeluje-do-mieszkancow",
    "opublikowano": "2026-12-27T14:07:20Z",
@@ -3820,36 +4000,6 @@
    "streszczenie": "Amerykanie chcą w znacznie większym stopniu wykorzystywać wojska cybernetyczne w przygotowaniu i prowadzeniu działań militarnych, zwiększyć zaangażowanie prywatnych przedsiębiorstw oraz przenieść część odpowiedzialności za zwalczanie zagrożeń na sojuszników. Co ciekawe, jedynym przeciwnikiem wskazanym z nazwy w jawnej części nowej strategii cybernetycznej USA są Chiny. Nie wymieniono Rosji, Iranu ani Korei Północnej."
   },
   {
-   "zrodlo": "CyberDefence24",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "AI może obniżyć koszty w energetyce o 25 proc. Eksperci jednak ostrzegają",
-   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/ai-moze-obnizyc-koszty-w-energetyce-o-25-proc-eksperci-jednak-ostrzegaja",
-   "opublikowano": "2026-12-25T10:30:00Z",
-   "opublikowano_surowe": "Fri, 25 Dec 2026 11:30:00 +0100",
-   "streszczenie": "Sztuczna inteligencja może zmniejszyć koszty operacyjne przedsiębiorstw energetycznych nawet o jedną czwartą, ograniczyć liczbę przerw w dostawach prądu i przyspieszyć usuwanie awarii. Takie możliwości wskazuje najnowsza analiza EY. Eksperci przestrzegają jednak, że wdrażanie AI w infrastrukturze krytycznej bez odpowiednich zabezpieczeń może stworzyć nowe możliwości działania cyberprzestępcom. Szczególne znaczenie ma bezpieczeństwo systemów przemysłowych, od których zależy produkcja i dostarczanie energii."
-  },
-  {
-   "zrodlo": "CyberDefence24",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Ekspert: wycieki danych powinny nauczyć nas pokory",
-   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/poradniki/ekspert-wycieki-danych-powinny-nauczyc-nas-pokory",
-   "opublikowano": "2026-12-25T08:00:03Z",
-   "opublikowano_surowe": "Fri, 25 Dec 2026 09:00:03 +0100",
-   "streszczenie": "Rok 2026, a szczególnie jego końcówka, stał pod znakiem cyberataków oraz wycieków danych. W rozmowie z Piotrem Combikiem, radcą prawnym oraz ekspertem cyberbezpieczeństwa, omówiliśmy wiele aspektów związanych z naszą codziennością w cyberprzestrzeni."
-  },
-  {
-   "zrodlo": "CyberDefence24",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Polska na ćwiczeniach NATO. Co zmieniło się przez ostatnie lata?",
-   "url": "https://cyberdefence24.pl/armia-i-sluzby/wojsko-polskie/polska-na-cwiczeniach-nato-co-zmienilo-sie-przez-ostatnie-lata",
-   "opublikowano": "2026-12-25T06:00:01Z",
-   "opublikowano_surowe": "Fri, 25 Dec 2026 07:00:01 +0100",
-   "streszczenie": "Blisko stu przedstawicieli Wojsk Obrony Cyberprzestrzeni, zmodyfikowany scenariusz i nowe ramy współpracy sojuszniczej – tak wyglądał udział Polski w Cyber Coalition 2026. O tym, jak na przestrzeni lat zmieniła się rola naszego kraju w ćwiczeniach NATO i jakie efekty przynosi wspólne budowanie zdolności cyberobronnych, opowiada w rozmowie z CyberDefence24 Beata Nowicka z DKWOC."
-  },
-  {
    "zrodlo": "Dental Tribune",
    "kategoria": "Stomatologia",
    "region": "world",
@@ -3858,6 +4008,16 @@
    "opublikowano": "2021-01-13T10:25:23Z",
    "opublikowano_surowe": "Wed, 13 Jan 2021 10:25:23 +0000",
    "streszczenie": ""
+  },
+  {
+   "zrodlo": "Dentistry.co.uk",
+   "kategoria": "Stomatologia",
+   "region": "europe",
+   "tytul": "Reflections on the Dental Sales Market Review",
+   "url": "https://dentistry.co.uk/2026/12/28/reflections-on-the-dental-sales-market-review/",
+   "opublikowano": "2026-12-28T07:56:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:56:00 +0000",
+   "streszczenie": "Reflections on the Dental Sales Market Review from Christie & Co’s Paul Graham and Practice Plan’s Nigel Jones reveal what buyers look for as practice sales pick up and why NHS income is regaining its appeal. According to Paul Graham, managing director of the medical division of Christie & Co, after a couple of years…"
   },
   {
    "zrodlo": "Dentistry.co.uk",
@@ -3938,166 +4098,6 @@
    "opublikowano": "2026-12-18T12:41:50Z",
    "opublikowano_surowe": "Fri, 18 Dec 2026 12:41:50 +0000",
    "streszczenie": "Dentistry’s end-of-year survey invites the whole dental team to share what would improve working life, help patients get the care they need and make the biggest difference to dentistry in 2027. As 2026 draws to a close, Dentistry wants to hear from dental professionals across the UK about the changes you’d most like to see…"
-  },
-  {
-   "zrodlo": "Dentistry.co.uk",
-   "kategoria": "Stomatologia",
-   "region": "europe",
-   "tytul": "GDC misses fitness to practise timeliness standard for ninth successive year",
-   "url": "https://dentistry.co.uk/2026/12/18/gdc-psa-review-2026-fitness-to-practise-delays/",
-   "opublikowano": "2026-12-18T10:38:10Z",
-   "opublikowano_surowe": "Fri, 18 Dec 2026 10:38:10 +0000",
-   "streszczenie": "The General Dental Council (GDC) failed to meet the standard for fitness to practise timeliness for the ninth successive year, prompting the Professional Standards Authority (PSA) to write again to the health secretary about continuing delays and older open cases. The PSA’s review, covering 1 October 2025 to 30 September 2026, found that the GDC…"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "„Project Christmas Smile” – przedświąteczna akcja bezpłatnej pomocy stomatologicznej",
-   "url": "https://dentonet.pl/lekarz/project-christmas-smile-przedswiateczna-akcja-bezplatnej-pomocy-stomatologicznej/",
-   "opublikowano": "2026-12-24T06:16:46Z",
-   "opublikowano_surowe": "Thu, 24 Dec 2026 06:16:46 +0000",
-   "streszczenie": "Pięć gabinetów stomatologicznych w amerykańskim hrabstwie Sarasota na Florydzie włączyło się w przedświąteczną akcję bezpłatnej pomocy dentystycznej. W ramach „Project Christmas Smile” pacjenci mogli skorzystać z podstawowych zabiegów, na które nie zawsze mogą sobie pozwolić ze względu na rosnące ceny usług stomatologicznych. Inicjatywa odbyła się już po raz 22. Rosnące koszty leczenia stomatologicznego sprawiają, że […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Jak zadbać o zęby podczas świąt i uniknąć pilnej wizyty u dentysty?",
-   "url": "https://dentonet.pl/pacjent/jak-zadbac-o-zeby-podczas-swiat-i-uniknac-pilnej-wizyty-u-dentysty/",
-   "opublikowano": "2026-12-24T06:15:46Z",
-   "opublikowano_surowe": "Thu, 24 Dec 2026 06:15:46 +0000",
-   "streszczenie": "Świąteczne ciasta, słodycze, orzechy i słodkie napoje to dla wielu osób nieodłączny element Bożego Narodzenia. Niestety, częste podjadanie i zmiana codziennych nawyków mogą niekorzystnie wpływać na zdrowie zębów. Jak uniknąć próchnicy, ukruszenia zęba i innych problemów, które mogą zepsuć świąteczny wypoczynek? Boże Narodzenie to czas, kiedy pozwalamy sobie na nieco więcej kulinarnych przyjemności. Na stołach […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Syndrom świątecznej choinki. Jak alergia na choinkę może wpływać na jamę ustną?",
-   "url": "https://dentonet.pl/pacjent/syndrom-swiatecznej-choinki-jak-alergia-na-choinke-moze-wplywac-na-jame-ustna/",
-   "opublikowano": "2026-12-24T06:14:44Z",
-   "opublikowano_surowe": "Thu, 24 Dec 2026 06:14:44 +0000",
-   "streszczenie": "Udekorowana choinka to dla wielu osób nieodłączny element świąt Bożego Narodzenia. Niestety, dla alergików może oznaczać nie tylko piękny zapach igliwia, ale również kichanie, zatkany nos, łzawienie oczu, kaszel, a nawet zaostrzenie objawów astmy. Zjawisko to określa się mianem „Christmas Tree Syndrome”, czyli syndromu świątecznej choinki. Co kryje się pod tą nazwą i czy świąteczne […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Zdrowia, spokoju i chwili oddechu. Czego dentyści życzą sobie nawzajem?",
-   "url": "https://dentonet.pl/lekarz/zdrowia-spokoju-i-chwili-oddechu-czego-dentysci-zycza-sobie-nawzajem/",
-   "opublikowano": "2026-12-24T06:10:37Z",
-   "opublikowano_surowe": "Thu, 24 Dec 2026 06:10:37 +0000",
-   "streszczenie": "Czego lekarze dentyści życzą przedstawicielom swojej profesji z okazji Świąt Bożego Narodzenia? Przede wszystkim zdrowia, spokoju oraz prawdziwego odpoczynku z dala od gabinetu i codziennego pośpiechu. Zachęcamy do obejrzenia krótkiego materiału wideo, w którym lekarze dentyści – klinicyści, doświadczeni praktycy, wykładowcy i szkoleniowcy – dzielą się swoimi świątecznymi życzeniami. Do tych słów dołącza się również […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Zdrowych i spokojnych Świąt Bożego Narodzenia!",
-   "url": "https://dentonet.pl/lekarz/zdrowych-i-spokojnych-swiat-bozego-narodzenia/",
-   "opublikowano": "2026-12-24T06:00:06Z",
-   "opublikowano_surowe": "Thu, 24 Dec 2026 06:00:06 +0000",
-   "streszczenie": "Drodzy Czytelnicy! Z okazji Świąt Bożego Narodzenia życzymy Wam przede wszystkim spokoju, radości i pięknych chwil spędzonych w gronie najbliższych. Niech ten wyjątkowy czas pozwoli choć na chwilę zwolnić tempo i odpocząć od codziennych obowiązków. Życzymy Wam zdrowia, spełnienia marzeń, wielu powodów do uśmiechu oraz niegasnącej pasji do tego, co robicie. Wesołych Świąt! Redakcja Dentonetu"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Nowoczesna diagnostyka obrazowa – zadbaj o swoje zdrowie",
-   "url": "https://dentonet.pl/pacjent/nowoczesna-diagnostyka-obrazowa-zadbaj-o-swoje-zdrowie/",
-   "opublikowano": "2026-12-23T10:14:28Z",
-   "opublikowano_surowe": "Wed, 23 Dec 2026 10:14:28 +0000",
-   "streszczenie": "Troska o własne zdrowie zaczyna się od szybkiego wykrycia nieprawidłowości w organizmie. Współczesna medycyna pozwala lekarzom zajrzeć w głąb ludzkiego ciała bez żadnej ingerencji chirurgicznej. Dzięki precyzyjnym metodom obrazowania zyskujesz trafną diagnozę oraz bezcenny spokój ducha. Wczesne rozpoznanie problemu ułatwia szybki powrót do pełnej sprawności fizycznej. Kiedy warto wykonać dokładne prześwietlenie organizmu? Lekarz zleca zaawansowaną diagnostykę […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Po kilku latach dyskusji Niemcy wprowadzają podatek od słodzonych napojów",
-   "url": "https://dentonet.pl/lekarz/po-kilku-latach-dyskusji-niemcy-wprowadzaja-podatek-od-slodzonych-napojow/",
-   "opublikowano": "2026-12-23T06:36:51Z",
-   "opublikowano_surowe": "Wed, 23 Dec 2026 06:36:51 +0000",
-   "streszczenie": "Republika Federalna Niemiec dołącza do coraz większej grupy państw, które ograniczają spożycie cukru za pomocą instrumentów fiskalnych. Bundestag przyjął przepisy wprowadzające podatek od napojów słodzonych, a 18 grudnia 2026 r. zatwierdziła je druga izba niemieckiego parlamentu – Bundesrat. Nowy podatek zacznie obowiązywać 1 stycznia 2028 r. Według danych WHO podobne podatki obejmujące napoje słodzone stosuje […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Ohio: Mobilny gabinet stomatologiczny dociera do dzieci w całym stanie",
-   "url": "https://dentonet.pl/lekarz/ohio-mobilny-gabinet-stomatologiczny-dociera-do-dzieci-w-calym-stanie/",
-   "opublikowano": "2026-12-23T06:30:31Z",
-   "opublikowano_surowe": "Wed, 23 Dec 2026 06:30:31 +0000",
-   "streszczenie": "Dwa fotele dentystyczne, nowoczesne wyposażenie i zespół gotowy do pracy w terenie – tak wygląda mobilny gabinet stomatologiczny Uniwersytetu Stanowego Ohio. Dzięki niemu dzieci z mniejszych miejscowości i obszarów wiejskich mogą korzystać z bezpłatnego leczenia oraz profilaktyki. Program wspiera również kształcenie przyszłych lekarzy dentystów. Dostęp do dentysty nie dla wszystkich dzieci jest równie łatwy. W […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Wzrost liczby cyberataków wyzwaniem dla polskiego systemu ochrony zdrowia",
-   "url": "https://dentonet.pl/lekarz/wzrost-liczby-cyberatakow-wyzwaniem-dla-polskiego-systemu-ochrony-zdrowia/",
-   "opublikowano": "2026-12-23T06:22:13Z",
-   "opublikowano_surowe": "Wed, 23 Dec 2026 06:22:13 +0000",
-   "streszczenie": "Cyberzagrożenia należy traktować na równi z ryzykiem pożaru, powodzi czy blackoutu, ponieważ mogą tak samo sparaliżować funkcjonowanie placówki medycznej oraz zagrozić życiu pacjentów – przyznali uczestnicy 9. edycji konferencji naukowo-szkoleniowej „Innovation Day”, zorganizowanej przez redakcję PolitykaZdrowotna.com. Przedstawiciel Ministerstwa Zdrowia poinformował podczas wydarzenia, że rok do roku liczba cyberataków na polski system zdrowia wzrosła o 40% […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Rola diety i suplementacji w profilaktyce stomatologicznej",
-   "url": "https://dentonet.pl/wideo/rola-diety-i-suplementacji-w-profilaktyce-stomatologicznej/",
-   "opublikowano": "2026-12-23T06:04:05Z",
-   "opublikowano_surowe": "Wed, 23 Dec 2026 06:04:05 +0000",
-   "streszczenie": "Prawidłowo zbilansowana dieta oraz właściwa podaż witamin mają fundamentalne znaczenie dla zachowania zdrowia tkanek jamy ustnej. Edukacja dietetyczna stanowi ważny element pracy profilaktycznej higienistki stomatologicznej. Stan jamy ustnej jest bezpośrednim odzwierciedleniem ogólnej kondycji organizmu. Nieprawidłowe nawyki żywieniowe oraz niedobory mikroskładników mogą objawiać się m.in. nadwrażliwością zębów, krwawieniem dziąseł, zaburzeniami regeneracji czy skłonnością do stanów zapalnych. […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Czy zanieczyszczenie powietrza może mieć związek z chorobami przyzębia i miazgi?",
-   "url": "https://dentonet.pl/lekarz/czy-zanieczyszczenie-powietrza-moze-miec-zwiazek-z-chorobami-przyzebia-i-miazgi/",
-   "opublikowano": "2026-12-23T06:02:18Z",
-   "opublikowano_surowe": "Wed, 23 Dec 2026 06:02:18 +0000",
-   "streszczenie": "Smog kojarzy się przede wszystkim z zagrożeniem chorobami układu oddechowego i krążenia. Coraz więcej uwagi poświęca się jednak również jego możliwemu wpływowi na zdrowie jamy ustnej. Przegląd systematyczny opublikowany w „BDJ Open” wskazuje, że stężenie zanieczyszczeń powietrza i temperatura mogą mieć związek między innymi z występowaniem chorób przyzębia i zapalenia miazgi. Autorzy podkreślają jednak, że […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Ropień przyzębny u 70-latki leczony hydrożelem kolagenowym bez antybiotyku",
-   "url": "https://dentonet.pl/lekarz/ropien-przyzebny-u-70-latki-leczony-hydrozelem-kolagenowym-bez-antybiotyku/",
-   "opublikowano": "2026-12-23T05:54:00Z",
-   "opublikowano_surowe": "Wed, 23 Dec 2026 05:54:00 +0000",
-   "streszczenie": "Ropień przyzębny wymaga szybkiej interwencji, ale nie każdy przypadek wiąże się z koniecznością zastosowania antybiotyku ogólnoustrojowego. Autorzy z Wydziału Nauk Chirurgicznych Uniwersytetu w Turynie opisali leczenie 70-letniej pacjentki, u której po po profesjonalnym mechanicznym usunięciu złogów z powierzchni zębów zastosowano hydrożel na bazie kolagenu typu 1. Po trzech miesiącach od rozpoczęcia terapii odnotowano wyraźną poprawę […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Wietnam chce przyciągać zagranicznych pacjentów. Jednym z priorytetów stomatologia",
-   "url": "https://dentonet.pl/lekarz/wietnam-chce-przyciagac-zagranicznych-pacjentow-jednym-z-priorytetow-stomatologia/",
-   "opublikowano": "2026-12-22T06:35:39Z",
-   "opublikowano_surowe": "Tue, 22 Dec 2026 06:35:39 +0000",
-   "streszczenie": "Wietnam zamierza umocnić swoją pozycję na rynku turystyki medycznej w Azji Południowo-Wschodniej. Ważną rolę w tej strategii ma odegrać stomatologia, która ma zostać objęta pilotażowym programem rozwoju turystyki medycznej. Kraj chce przyciągać pacjentów konkurencyjnymi cenami, nowoczesnym wyposażeniem gabinetów i rozbudową infrastruktury opieki nad osobami przyjeżdżającymi na leczenie. Szczególne znaczenie mają mieć implantologia i stomatologia estetyczna […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Premia to nie wszystko. Czego naprawdę potrzebują asystentki i higienistki?",
-   "url": "https://dentonet.pl/asysta/premia-to-nie-wszystko-czego-naprawde-potrzebuja-asystentki-i-higienistki/",
-   "opublikowano": "2026-12-22T06:33:10Z",
-   "opublikowano_surowe": "Tue, 22 Dec 2026 06:33:10 +0000",
-   "streszczenie": "Czy wyższa premia, dodatkowy bonus lub atrakcyjny upominek wystarczą, aby zmotywować zespół gabinetu stomatologicznego? Niekoniecznie. Pracownicy mogą mieć bardzo różne oczekiwania, a to, co dla jednej osoby jest formą docenienia, dla innej może nie mieć większego znaczenia. Dlatego zamiast automatycznie zwiększać wysokość nagród, warto najpierw zapytać członków zespołu, czego rzeczywiście potrzebują. W artykule opublikowanym w […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Węgry: Spór o finansowanie publicznej stomatologii – dentyści zapowiadają strajk",
-   "url": "https://dentonet.pl/lekarz/wegry-spor-o-finansowanie-publicznej-stomatologii-dentysci-zapowiadaja-strajk/",
-   "opublikowano": "2026-12-22T05:59:58Z",
-   "opublikowano_surowe": "Tue, 22 Dec 2026 05:59:58 +0000",
-   "streszczenie": "Ponad 1100 węgierskich lekarzy dentystów poparło zapowiedź dwudniowego strajku w publicznej stomatologii. Protest zaplanowano na 29 i 30 grudnia 2026 r. Jego organizatorzy domagają się zmian w zasadach finansowania gabinetów, wskazując na rosnące koszty prowadzenia praktyk i różnice w wysokości wsparcia otrzymywanego przez lekarzy dentystów oraz lekarzy rodzinnych. Inicjatywę protestacyjną ogłosił Róbert Poncz – jeden […]"
   },
   {
    "zrodlo": "Reasons to be Cheerful",
@@ -4203,6 +4203,46 @@
    "zrodlo": "Nauka w Polsce",
    "kategoria": "Dobre",
    "region": "poland",
+   "tytul": "Naukowcy opracowali drewno, które świeci w ciemności",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116578%2Cnaukowcy-opracowali-drewno-ktore-swieci-w-ciemnosci.html",
+   "opublikowano": "2026-12-28T08:06:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 08:06:00 +0000",
+   "streszczenie": "Naukowcy opracowali drewno, które świeci w ciemności tryton pon., 12/28/2026 - 09:06 2 minuty"
+  },
+  {
+   "zrodlo": "Nauka w Polsce",
+   "kategoria": "Dobre",
+   "region": "poland",
+   "tytul": "Małżeństwo chemików walczy z dezinformacją",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116602%2Cmalzenstwo-chemikow-walczy-z-dezinformacja.html",
+   "opublikowano": "2026-12-28T07:42:04Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:42:04 +0000",
+   "streszczenie": "Małżeństwo chemików walczy z dezinformacją tryton pon., 12/28/2026 - 08:42 5 minut"
+  },
+  {
+   "zrodlo": "Nauka w Polsce",
+   "kategoria": "Dobre",
+   "region": "poland",
+   "tytul": "Rok 2026 w nauce/ AI a problemy milenijne, ludzie znów blisko Księżyca, w Polsce - protest naukowców",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116477%2Crok-2026-w-nauce-ai-problemy-milenijne-ludzie-znow-blisko-ksiezyca-w-polsce",
+   "opublikowano": "2026-12-28T07:20:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:20:00 +0000",
+   "streszczenie": "Rok 2026 w nauce/ AI a problemy milenijne, ludzie znów blisko Księżyca, w Polsce - protest naukowców tryton pon., 12/28/2026 - 08:20 8 minut"
+  },
+  {
+   "zrodlo": "Nauka w Polsce",
+   "kategoria": "Dobre",
+   "region": "poland",
+   "tytul": "Eksperci: problematyczne korzystanie z internetu wymaga globalnych działań",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116557%2Ceksperci-problematyczne-korzystanie-z-internetu-wymaga-globalnych-dzialan",
+   "opublikowano": "2026-12-28T07:01:00Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 07:01:00 +0000",
+   "streszczenie": "Eksperci: problematyczne korzystanie z internetu wymaga globalnych działań tryton pon., 12/28/2026 - 08:01 5 minut"
+  },
+  {
+   "zrodlo": "Nauka w Polsce",
+   "kategoria": "Dobre",
+   "region": "poland",
    "tytul": "Tworzywa sztuczne z dwutlenku węgla",
    "url": "https://naukawpolsce.pl/aktualnosci/news%2C116561%2Ctworzywa-sztuczne-z-dwutlenku-wegla.html",
    "opublikowano": "2026-12-27T15:10:00Z",
@@ -4248,46 +4288,6 @@
    "opublikowano": "2026-12-27T08:40:00Z",
    "opublikowano_surowe": "Sun, 27 Dec 2026 08:40:00 +0000",
    "streszczenie": "Rybie głosy jako tajne sygnały tryton ndz., 12/27/2026 - 09:40 2 minuty"
-  },
-  {
-   "zrodlo": "Nauka w Polsce",
-   "kategoria": "Dobre",
-   "region": "poland",
-   "tytul": "Ekspertka: piernik toruński był sprzedawany w aptekach, a jego składnik wykorzystuje stomatologia",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116586%2Cekspertka-piernik-torunski-byl-sprzedawany-w-aptekach-jego-skladnik",
-   "opublikowano": "2026-12-26T13:10:00Z",
-   "opublikowano_surowe": "Sat, 26 Dec 2026 13:10:00 +0000",
-   "streszczenie": "Ekspertka: piernik toruński był sprzedawany w aptekach, a jego składnik wykorzystuje stomatologia tryton sob., 12/26/2026 - 14:10 2 minuty"
-  },
-  {
-   "zrodlo": "Nauka w Polsce",
-   "kategoria": "Dobre",
-   "region": "poland",
-   "tytul": "Eksperymentalne leczenie schizofrenii mRNA",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116592%2Ceksperymentalne-leczenie-schizofrenii-mrna.html",
-   "opublikowano": "2026-12-26T11:20:00Z",
-   "opublikowano_surowe": "Sat, 26 Dec 2026 11:20:00 +0000",
-   "streszczenie": "Eksperymentalne leczenie schizofrenii mRNA tryton sob., 12/26/2026 - 12:20 2 minuty"
-  },
-  {
-   "zrodlo": "Nauka w Polsce",
-   "kategoria": "Dobre",
-   "region": "poland",
-   "tytul": "Im ktoś jest nam bliższy, tym łatwiej akceptujemy ryzyko zakażenia",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116580%2Cim-ktos-jest-nam-blizszy-tym-latwiej-akceptujemy-ryzyko-zakazenia.html",
-   "opublikowano": "2026-12-26T08:50:00Z",
-   "opublikowano_surowe": "Sat, 26 Dec 2026 08:50:00 +0000",
-   "streszczenie": "Im ktoś jest nam bliższy, tym łatwiej akceptujemy ryzyko zakażenia tryton sob., 12/26/2026 - 09:50 3 minuty"
-  },
-  {
-   "zrodlo": "Nauka w Polsce",
-   "kategoria": "Dobre",
-   "region": "poland",
-   "tytul": "Trzy lata po terapii genowej wzrok nadal 100 razy lepszy",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116544%2Ctrzy-lata-po-terapii-genowej-wzrok-nadal-100-razy-lepszy.html",
-   "opublikowano": "2026-12-26T08:40:00Z",
-   "opublikowano_surowe": "Sat, 26 Dec 2026 08:40:00 +0000",
-   "streszczenie": "Trzy lata po terapii genowej wzrok nadal 100 razy lepszy tryton sob., 12/26/2026 - 09:40 2 minuty"
   },
   {
    "zrodlo": "Nauka w Polsce",

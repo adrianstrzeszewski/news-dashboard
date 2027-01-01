@@ -1,9 +1,9 @@
 {
- "zebrano": "2027-01-01T11:11:04Z",
- "kanalow_ok": 30,
- "kanalow_bledy": 4,
+ "zebrano": "2027-01-01T14:21:38Z",
+ "kanalow_ok": 29,
+ "kanalow_bledy": 5,
  "niepelny": false,
- "wpisow": 410,
+ "wpisow": 395,
  "kanaly": [
   {
    "zrodlo": "BBC News",
@@ -94,8 +94,9 @@
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "url": "https://tvn24.pl/najnowsze.xml",
-   "status": "ok",
-   "wpisow": 15
+   "status": "blad",
+   "wpisow": 0,
+   "komunikat": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "zrodlo": "Polsat News",
@@ -129,8 +130,9 @@
    "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
    "url": "https://tvn24.pl/tvnwarszawa/najnowsze.xml",
-   "status": "ok",
-   "wpisow": 15
+   "status": "blad",
+   "wpisow": 0,
+   "komunikat": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "zrodlo": "RMF24 Warszawa",
@@ -221,9 +223,8 @@
    "zrodlo": "Dentonet",
    "kategoria": "Stomatologia",
    "url": "https://dentonet.pl/feed/",
-   "status": "blad",
-   "wpisow": 0,
-   "komunikat": "HTTPError: HTTP Error 415: Unsupported Media Type"
+   "status": "ok",
+   "wpisow": 15
   },
   {
    "zrodlo": "Positive News",
@@ -253,6 +254,36 @@
    "zrodlo": "BBC News",
    "kategoria": "NEWS",
    "region": "world",
+   "tytul": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-01T13:10:09Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:10:09 GMT",
+   "streszczenie": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-01T12:16:53Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:16:53 GMT",
+   "streszczenie": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "In pictures: World rings in new year with spectacular celebrations",
+   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-01T11:47:07Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:47:07 GMT",
+   "streszczenie": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
    "tytul": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
    "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
    "opublikowano": "2027-01-01T11:03:29Z",
@@ -267,17 +298,7 @@
    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
    "opublikowano": "2027-01-01T10:41:37Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 10:41:37 GMT",
-   "streszczenie": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2027-01-01T10:06:43Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:06:43 GMT",
-   "streszczenie": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day."
+   "streszczenie": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table."
   },
   {
    "zrodlo": "BBC News",
@@ -380,24 +401,24 @@
    "streszczenie": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day."
   },
   {
-   "zrodlo": "BBC News",
+   "zrodlo": "BBC Europe",
    "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "'This is no way to live': Cubans call for change after US strikes",
-   "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-31T17:51:20Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 17:51:20 GMT",
-   "streszczenie": "Cubans in Havana tell the BBC about what change they wish to see in their country."
+   "region": "europe",
+   "tytul": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-01T12:16:53Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:16:53 GMT",
+   "streszczenie": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
   },
   {
-   "zrodlo": "BBC News",
+   "zrodlo": "BBC Europe",
    "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-31T17:09:13Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 17:09:13 GMT",
-   "streszczenie": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness."
+   "region": "europe",
+   "tytul": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
+   "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-01T12:16:53Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:16:53 GMT",
+   "streszczenie": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
   },
   {
    "zrodlo": "BBC Europe",
@@ -530,24 +551,34 @@
    "streszczenie": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb."
   },
   {
-   "zrodlo": "BBC Europe",
+   "zrodlo": "Guardian Europe",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "What Russia thinks of US strikes on Cuba",
-   "url": "https://www.bbc.co.uk/news/videos/c6744epz0vk0o?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-28T15:26:43Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 15:26:43 GMT",
-   "streszczenie": "BBC's Steve Rosenberg breaks down Moscow's response to US strikes on Cuba, which President Trump has described as a \"precision strike\"."
+   "tytul": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-dmitry-glukhovsky-registration-ukraine-war",
+   "opublikowano": "2027-01-01T14:00:22Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:00:22 GMT",
+   "streszczenie": "Dmitry Glukhovsky’s Registration depicts the harsh reality of Putin’s war in Russian provincial towns and among the urban middle class who once opposed it In the northern Russian city of Vologda, Ulyana, a young woman working in a beauty salon, finds out she is pregnant. Her boyfriend, Sasha, has gone to fight in Ukraine at the urging of his mother, who needs money to pay off a mortgage. When Sasha is critically wounded and taken to a military hospital in Moscow, Ulyana sees a chance to secure her and her unborn child’s future: if she marries him before he dies, she stands to receive millions "
   },
   {
-   "zrodlo": "BBC Europe",
+   "zrodlo": "Guardian Europe",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Serbia's student-led movement declares victory in presidential election",
-   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2026-12-28T03:10:33Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 03:10:33 GMT",
-   "streszczenie": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA."
+   "tytul": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+   "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+   "opublikowano": "2027-01-01T13:49:01Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:49:01 GMT",
+   "streszczenie": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers. As a criminal investigation into the blaze at Le Constellation bar in Crans-Montana continues, Ignazio Cassis told the several hundred people attending Friday’s ceremony that authorities’ duty to them went beyond remembrance and solidarity. Continue re"
+  },
+  {
+   "zrodlo": "Guardian Europe",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "opublikowano": "2027-01-01T13:26:36Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:26:36 GMT",
+   "streszczenie": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in"
   },
   {
    "zrodlo": "Guardian Europe",
@@ -557,7 +588,7 @@
    "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
    "opublikowano": "2027-01-01T10:35:02Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 10:35:02 GMT",
-   "streszczenie": "David Attenborough puts nature centre stage, as Pope Leo talks of hope and UAE sets off world record fireworks shell Europe’s largest New Year fireworks display lit up London’s sky and 100,000 people gathered along the River Thames to hear David Attenborough declare nature was the “key to our survival”. The 12-minute display featured the music of the late singer Bonnie Tyler, and ended with the voice of of the late actor Michael Caine uttering one of his most celebrated film lines: “You were only supposed to blow the bloody doors off”. Continue reading..."
+   "streszczenie": "David Attenborough puts nature centre stage, as Pope Leo talks of hope and UAE sets off world record fireworks shell Europe’s largest new year fireworks display lit up London’s sky and 100,000 people gathered along the River Thames to hear David Attenborough declare nature was the “key to our survival”. The 12-minute display featured the music of the late singer Bonnie Tyler, and ended with the voice of the late actor Michael Caine uttering one of his most celebrated film lines: “You were only supposed to blow the bloody doors off.” Continue reading..."
   },
   {
    "zrodlo": "Guardian Europe",
@@ -623,31 +654,11 @@
    "zrodlo": "Guardian Europe",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
-   "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
-   "opublikowano": "2026-12-31T15:38:06Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 15:38:06 GMT",
-   "streszczenie": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the cu"
-  },
-  {
-   "zrodlo": "Guardian Europe",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Letters to loved ones to fill Brussels square in proposed European memorial to victims of totalitarianism",
-   "url": "https://www.theguardian.com/world/2026/dec/31/never-break-love-into-crumbs-an-extraordinary-letter-from-a-mother-to-her-daughter-on-the-eve-of-her-execution",
-   "opublikowano": "2026-12-31T14:50:16Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 14:50:16 GMT",
-   "streszczenie": "Final letter of executed Czech dissident to her teenage daughter to form part of remembrance of millions of victims On a bright winter morning, a steady stream of people cross Esplanade Solidarność in Brussels, reading phones, pulling suitcases or walking purposefully across the blank pedestrian area alongside the European parliament. It seems unlikely, but this workaday corner of Brussels could one day evoke the darkest pages of European history: a memorial to the millions of victims of totalitarianism from across the continent. Continue reading..."
-  },
-  {
-   "zrodlo": "Guardian Europe",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-   "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-   "opublikowano": "2026-12-31T13:41:41Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 13:41:41 GMT",
-   "streszczenie": "Prime minister Péter Magyar returns from holiday after attack by suspect believed to have made racist threats A 56-year-old man suspected of posting racist threats online has been arrested after shooting and killing a nine-year-old Roma girl in Hungary as she lay on the bed with her parents watching TV, officials and local media have said. The country’s prime minister, Péter Magyar, urged calm and promised a thorough investigation on Thursday, saying police would examine any potential racist motive behind the “horrific, unacceptable, inexplicable, and incomprehensible” crime. Continue reading."
+   "tytul": "Gucci boss apologises after saying top customers ‘milked like cows’ – video",
+   "url": "https://www.theguardian.com/business/video/2026/dec/31/gucci-boss-luca-de-meo-apologises-after-saying-top-customers-milked-like-cows-kering-video",
+   "opublikowano": "2026-12-30T23:40:45Z",
+   "opublikowano_surowe": "Wed, 30 Dec 2026 23:40:45 GMT",
+   "streszczenie": "A leaked video filmed at a recent employee meeting shows Luca de Meo, CEO of Gucci’s owner, Kering, describing its top customers as ‘crazies’ whom the company has chosen to ‘milk like cows’. He also said its most valuable clients, who spend tens of thousands of euros annually, ‘must have some kind of pathology’. The remarks, made at an employee town hall in December, were posted on Instagram on Tuesday, triggering a 4% drop in Kering’s share price by Wednesday. De Meo apologised in a LinkedIn video on Wednesday, admitting his words were wrong Gucci battles PR disaster after boss says top custo"
   },
   {
    "zrodlo": "Guardian Europe",
@@ -690,24 +701,104 @@
    "streszczenie": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at Russia’s slide into a more brutal totalitarian rule and what it reveals about a president who is running out of options One accomplishment that Vladimir Putin can claim from 2026 – perhaps the only one – is to have sustained the myth that he is a master strategist in the minds of Donald Trump and his credulous emissaries. The facts about the war in Ukraine demonstrate the opposite. Mr Putin led his country into a bloody quagmire, expecting a swift victory. He claims it is an existential"
   },
   {
-   "zrodlo": "Guardian Europe",
+   "zrodlo": "The Guardian",
    "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
-   "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-   "opublikowano": "2026-12-29T15:00:02Z",
-   "opublikowano_surowe": "Tue, 29 Dec 2026 15:00:02 GMT",
-   "streszczenie": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the right into local or national government in Germany, France and most recently Spain. Research has identified links between cheap Chinese imports and rightward voting patterns in several countries, including France, Germany, Italy and the UK. Continue reading..."
+   "region": "world",
+   "tytul": "Ballet without barriers: how smart fashion is evolving for dancers in wheelchairs",
+   "url": "https://www.theguardian.com/stage/2027/jan/01/ballet-without-barriers-smart-fashion-evolving-wheelchair-dancers",
+   "opublikowano": "2027-01-01T14:00:20Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:00:20 GMT",
+   "streszczenie": "Tutus used to get caught in the wheels of Suzie Birchwood’s chair. Now costumes fitted with electrodes are freeing her to dance without fear Suzie Birchwood has spent years mastering classical ballet from her wheelchair, learning to use its movement as an extension of her body. She can glide across a stage and appear to hover, or tilt backwards before sweeping upright again. Pushing against the chair to stand, she stretches her body into long lines that would be the envy of an able-bodied ballet dancer. Continue reading..."
   },
   {
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Pimlico Plumbers used workaround to avoid classing engineers as workers, supreme court rules",
-   "url": "https://www.theguardian.com/law/2027/jan/01/pimlico-plumbers-mischief-avoid-classing-engineers-as-workers-supreme-court-rules",
-   "opublikowano": "2027-01-01T11:00:17Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 11:00:17 GMT",
-   "streszczenie": "Judge says in newly emerged ruling that firm contrived workaround of 2018 decision which would have entitled engineers to sick pay and holiday Hundreds of Pimlico Plumbers engineers may have been deprived of benefits such as holiday and sickness pay for years after the supreme court confirmed they were entitled to them, it has emerged. Rather than respect the court’s landmark 2018 decision that, one of its engineers was legally defined as a worker rather than being self-employed, an employment tribunal judge has said Pimlico Plumbers contrived a legal workaround designed to reimpose bogus self"
+   "tytul": "Crans-Montana bereaved have ‘right to justice’, says Swiss president on anniversary of fire",
+   "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+   "opublikowano": "2027-01-01T13:49:01Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:49:01 GMT",
+   "streszczenie": "Survivors, relatives and emergency workers attend ceremony marking a year since blaze that killed 41 people Switzerland’s president has told survivors and bereaved families they have a “right to justice” at a ceremony marking the first anniversary of a new year fire that swept through a crowded ski resort bar, killing 41 mainly young partygoers. As a criminal investigation into the blaze at Le Constellation bar in Crans-Montana continues, Ignazio Cassis told the several hundred people attending Friday’s ceremony that authorities’ duty to them went beyond remembrance and solidarity. Continue re"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "California starts new year drenched by powerful winter storm",
+   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+   "opublikowano": "2027-01-01T13:40:16Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:40:16 GMT",
+   "streszczenie": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains. After a brief respite following three days of thunderstorms, meteorologists warned that the strongest rain was expected to begin around the time revelers rang in the new year at midnight, and last through much of Friday. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Russia violated new year ceasefire killing six people, says Ukraine",
+   "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+   "opublikowano": "2027-01-01T13:26:36Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:26:36 GMT",
+   "streszczenie": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+   "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+   "opublikowano": "2027-01-01T13:24:26Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:24:26 GMT",
+   "streszczenie": "Former president gives first message since US strikes, as Donald Trump predicts Castros will leave island Raúl Castro has expressed confidence that Cubans can “overcome all obstacles” in his first public statement since the US military strikes on Havana. The former president said in a new year message published by state media on Friday that a population “united by duty and principles” could move forward and make 2027 a good year. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Nuclear plant could be built in south Wales without UK government signoff",
+   "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+   "opublikowano": "2027-01-01T13:00:20Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:00:20 GMT",
+   "streszczenie": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy. Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Digested week: The joy of missing out and 88 returned wigs help 2026 end on a high | Lucy Mangan",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/digested-week-joy-of-missing-out-returned-wigs-2026-end-on-a-high",
+   "opublikowano": "2027-01-01T12:56:21Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:56:21 GMT",
+   "streszczenie": "Why dwell on political events when a chow chow has entered the Vatican and there is a nice slice of schadenfreude to enjoy? Like massages and like sex, Christmas is lovely when it stops. At last we have reached the far side, the calm after the storm, the bit where there are no people (goodbye family! Goodbye friends! Goodbye guest of all kinds! It was a particular kind of torture to have you. Yes, absolutely, same again next year, no way), where there’s no cooking – just the microwaving of leftovers and conscientious ploughing through the festive nuts and chocolate – and, if you booked your an"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "US school group that educates children using AI prepares to open London branch",
+   "url": "https://www.theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london",
+   "opublikowano": "2027-01-01T12:00:19Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:00:19 GMT",
+   "streszczenie": "Alpha School in US dispenses with traditional teachers and uses screen-based learning with staff ‘guides’ A US private school group that replaces teachers with motivational “guides” and boasts of educating children at double speed using AI-powered apps is preparing to open a London branch in 2027. Alpha School, which relies on screen-based learning while charging US students up to £55,000 a year, has been wining and dining groups of prospective parents at upmarket London restaurants, while embarking on a hiring spree to staff its operation. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Darts player’s amputated toe, pickled in vodka for 27 years, sells for £5,000",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/darts-players-amputated-toe-pickled-in-vodka-for-27-years-sells-for-5000",
+   "opublikowano": "2027-01-01T11:58:39Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:58:39 GMT",
+   "streszczenie": "Former champion Bobby George had kept toe in jar behind his home bar since it was removed because of genetic deformity They say that one person’s trash is another one’s treasure. And in the world of sporting memorabilia, it seems, that includes an amputated toe. Aaron Devitt, an insurance executive, has become the proud owner of the darts player Bobby George ’s pickled appendage after paying £5,000 for it at auction. The toe, which was removed in 1999 because of a genetic deformity, has been preserved in vodka and kept behind George’s home bar for 27 years. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Deep snow hampers rescue efforts at avalanche-hit Kashmir village",
+   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "opublikowano": "2027-01-01T11:52:54Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:52:54 GMT",
+   "streszczenie": "At least 65 people killed by avalanche that ​buried Gund Gul Sheikh, with 13 others believed trapped Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit village in Indian-administered Kashmir, an army official has said. At least 65 people have been ⁠killed by the avalanche that ​buried Gund Gul Sheikh village, in the Gurez valley in the Himalayas, the federal minister, Jitendra Singh, said on Thursday. The disaster was reported three days after it occurred when survivors managed to reach a network signal and call ⁠for help. Continue reading..."
   },
   {
    "zrodlo": "The Guardian",
@@ -727,37 +818,7 @@
    "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
    "opublikowano": "2027-01-01T10:45:20Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 10:45:20 GMT",
-   "streszczenie": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo has agreed to a one-month ceasefire with rebel groups in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the DRC’s government and the Front for the Refoundation of the Nation (FRN) rebel alliance, came into force late on 31 December 2026 and covers areas of North Kivu and South Kivu provinces. Continue reading..."
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Storm Eric ushers in UK new year with snow, ice and wind warnings",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
-   "opublikowano": "2027-01-01T10:18:09Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:18:09 GMT",
-   "streszczenie": "Snow expected in parts of Wales, Midlands and southern England after man dies in Cairngorms ‘small avalanche’ Storm Eric will bring heavy rain, strong winds and snow in England and Wales on New Year’s Day, while climbers in the Scottish Highlands have been urged to take extra care after the death of a mountaineer in the Cairngorms. Weather warnings remain in place across large parts of the UK on Friday. A yellow weather warning for ice stretches from the Shetland islands down to north Wales, while the Met Office has issued another yellow warning for snow in southern Wales and central England. "
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Nature boys and girls – here’s your chance to get published in the Guardian",
-   "url": "https://www.theguardian.com/environment/2021/aug/27/nature-lovers-guardian-young-country-diary-writers",
-   "opublikowano": "2027-01-01T10:00:45Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:00:45 GMT",
-   "streszczenie": "Our wildlife series Young Country Diary is looking for articles about nature in winter – and the age range now includes 15- and 16-years-olds Once again, the Young Country Diary series is open for submissions! Every three months we ask you to send us an article written by a child aged 8-16. The article needs to be about a recent encounter they’ve had with nature – whether it’s a thriving rockpool, a beetle on the move or a bird on a branch. Continue reading..."
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "‘It’s been brilliant for Wells’: How Hot Fuzz reinvented England’s smallest city",
-   "url": "https://www.theguardian.com/uk-news/2027/jan/01/how-hot-fuzz-reinvented-englands-smallest-city-wells",
-   "opublikowano": "2027-01-01T10:00:17Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:00:17 GMT",
-   "streszczenie": "As the comedy celebrates its 20th anniversary, film tourism is booming, and new generations of fanatics are visiting Tour guide and Hot Fuzz expert Siobhan Goodwin was pointing out key spots in St Cuthbert’s churchyard, the setting for the cult action comedy film’s blood-soaked fete scene. “The rifle range was over there and the splat the rat game took place about here,” Goodwin said. “And this is where the local newspaper reporter Tim Messenger was squished [by a church pinnacle pushed off the roof by a hooded figure]. Continue reading..."
+   "streszczenie": "Agreement covers areas of country’s east where conflict has made it harder to contain deadly outbreak of Ebola The Democratic Republic of the Congo government and rebel groups have agreed to a one-month ceasefire in the country’s east, where conflict has made it harder to contain an outbreak of Ebola. The ceasefire, described as a “humanitarian pause”, between the government and the Front for the Refoundation of the Nation (FRN), a rebel alliance, came into force late on Thursday and covers areas of North Kivu and South Kivu provinces. Continue reading..."
   },
   {
    "zrodlo": "The Guardian",
@@ -783,16 +844,6 @@
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "‘The gay family doesn’t matter’: how conception technicality stripped non-birth mother of her rights",
-   "url": "https://www.theguardian.com/world/2027/jan/01/non-biological-mother-stripped-parental-rights-dangerous-precedent",
-   "opublikowano": "2027-01-01T09:00:17Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:00:17 GMT",
-   "streszczenie": "Ruling she has no legal ties to her children as they were not conceived via artificial insemination sets ‘dangerous’ precedent, warns parent known as M2 A woman who was stripped of her parental rights after a judge found that her wife had conceived their children through sexual intercourse with a male colleague rather than artificial insemination has said the ruling sets a “dangerous” precedent. The woman, referred to as M2 in a family court judgment, is now hoping to take the case to the European court of human rights (ECHR). She has described the ruling as a shocking injustice that raises co"
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
    "tytul": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
    "url": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
    "opublikowano": "2027-01-01T06:58:16Z",
@@ -800,54 +851,144 @@
    "streszczenie": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach Get our breaking news email , free app or daily news podcast Chemist Warehouse has revealed that about 4,300 customers in Australia and New Zealand have had their personal information illegally accessed in a data breach. In a statement to Guardian Australia, a spokesperson said the attack affected “a small subset of Chemist Warehouse’s online records”. Those records contained data about “potentially fraudulent declined online payment attempts”, cust"
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Mother of girl killed in Melbourne jetski strike calls for greater regulation of water craft",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/mother-of-girl-killed-in-melbourne-jetski-strike-calls-regulation-ntwnfb",
-   "opublikowano": "2027-01-01T05:27:42Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 05:27:42 GMT",
-   "streszczenie": "Latoya Fulupualasi Tonuia, 16, and Hajj Walid Akoumi, 66, died after jetski collision at Altona Beach in Victoria Get our breaking news email , free app or daily news podcast The mother of a 16-year-old girl killed by a jetski at a Melbourne beach this week has called for tougher regulations on the use of the water craft, but says she forgives the men arrested over the incident . Latoya Fulupualasi Tonuia and Hajj Walid Akoumi, 66, died and two others were injured after the jetski collided into them at Altona Beach on Monday. Continue reading..."
+   "tytul": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
+   "opublikowano": "2027-01-01T13:54:17Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:54:17 +0000",
+   "streszczenie": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
-   "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
-   "opublikowano": "2027-01-01T05:00:10Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 05:00:10 GMT",
-   "streszczenie": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few"
+   "tytul": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
+   "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
+   "opublikowano": "2027-01-01T13:46:44Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:46:44 +0000",
+   "streszczenie": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "NSW woman accused of siphoning $1.1m from elderly friend’s bank accounts",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
-   "opublikowano": "2027-01-01T04:55:18Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 04:55:18 GMT",
-   "streszczenie": "Karen Maree Richardson, 56, who was allegedly entrusted to pay old friend’s bills, charged with 18 counts of fraud and denied bail Get our breaking news email , free app or daily news podcast A farmer who allegedly trusted an old friend to help pay his bills is seeking more than $1m in compensation after his accounts were systematically emptied. Karen Maree Richardson, 56, was refused bail in a virtual court on Friday after she was charged with 18 counts of fraud relating to her alleged access to the farmer’s bank accounts. Continue reading..."
+   "tytul": "Pope Leo warns against ‘worship of power’ in New Year address",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
+   "opublikowano": "2027-01-01T13:25:57Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:25:57 +0000",
+   "streszczenie": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "One Nation’s NSW leader is opposing datacentres. That could put him at odds with Gina Rinehart",
-   "url": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
-   "opublikowano": "2027-01-01T04:49:47Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 04:49:47 GMT",
-   "streszczenie": "Mike Newman says party would prevent datacentres being built near homes or on prime farmland if it won government at March state election Get our breaking news email , free app or daily news podcast One Nation’s leader in New South Wales has ruled out supporting datacentres near homes in a pitch to voters ahead of the March state election. Mike Newman said the party would not support datacentres “on prime agricultural land, near residential areas, or where they would consume large volumes of groundwater”, in a statement reported by the Sydney Morning Herald on Friday. Continue reading..."
+   "tytul": "The new year brings new wages, healthcare cuts and tariffs to the US",
+   "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
+   "opublikowano": "2027-01-01T13:22:14Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:22:14 +0000",
+   "streszczenie": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Kiefer Sutherland charged with three misdemeanors after alleged assault of Uber driver",
-   "url": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
-   "opublikowano": "2027-01-01T03:16:35Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 03:16:35 GMT",
-   "streszczenie": "Actor known for role in TV show 24 charged with assault, battery and criminal threats against Rafael Manvelyan, previously claiming he acted in self-defense Kiefer Sutherland has been charged with three misdemeanors and could face jail time after he allegedly assaulted a ride-share driver in Los Angeles almost a year ago . On Wednesday, the LA city attorney charged the 60-year-old actor with one misdemeanor count each of criminal threats, battery and assault likely to produce great bodily injury. Continue reading..."
+   "tytul": "2026: Al Jazeera’s year in numbers",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss",
+   "opublikowano": "2027-01-01T13:20:49Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:20:49 +0000",
+   "streszczenie": "Al Jazeera published over 19,000 articles and recorded tens of billions of views."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Iran to host meeting with five regional countries: Why it matters",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss",
+   "opublikowano": "2027-01-01T13:20:02Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:20:02 +0000",
+   "streszczenie": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss",
+   "opublikowano": "2027-01-01T12:54:02Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:54:02 +0000",
+   "streszczenie": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Russia bookends ceasefires with attacks so Ukraine gets no respite",
+   "url": "https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss",
+   "opublikowano": "2027-01-01T12:52:59Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:52:59 +0000",
+   "streszczenie": "Russia chooses its targets strategically to ensure that civilians and soldiers get no relief, Ukrainian authorities say."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Indian-administered Kashmir mourns avalanche victims",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
+   "opublikowano": "2027-01-01T12:01:22Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:01:22 +0000",
+   "streszczenie": "People in Indian-administered Kashmir have offered funeral prayers for victims of a devastating avalanche that killed at"
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Ethiopia’s elusive quest for regional hegemony",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
+   "opublikowano": "2027-01-01T11:59:41Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:59:41 +0000",
+   "streszczenie": "Addis Ababa cannot credibly call for dialogue while actively supporting the forces waging war on Sudan."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+   "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+   "opublikowano": "2027-01-01T11:50:58Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:50:58 +0000",
+   "streszczenie": "Search and rescue teams continue looking for 13 missing residents, official says."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Mandarin-first in Xinjiang: What China’s new rules mean for Uighur language",
+   "url": "https://www.aljazeera.com/news/2027/1/1/mandarin-first-in-xinjiang-what-chinas-new-rules-mean-for-uighur-language?traffic_source=rss",
+   "opublikowano": "2027-01-01T11:49:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:49:00 +0000",
+   "streszczenie": "Latest such step by Beijing ends the Uighur language's equal status with Mandarin in Xinjiang."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Who did New Year best? The world welcomes 2027",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/who-did-new-year-best-the-world-welcomes-2027?traffic_source=rss",
+   "opublikowano": "2027-01-01T11:37:19Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:37:19 +0000",
+   "streszczenie": "From spectacular fireworks and drone shows to dancing in the streets, here’s how the world welcomed 2027."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+   "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+   "opublikowano": "2027-01-01T11:15:34Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:15:34 +0000",
+   "streszczenie": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan."
   },
   {
    "zrodlo": "Al Jazeera",
@@ -860,144 +1001,24 @@
    "streszczenie": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities."
   },
   {
-   "zrodlo": "Al Jazeera",
+   "zrodlo": "NPR",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
-   "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
-   "opublikowano": "2027-01-01T10:37:01Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:37:01 +0000",
-   "streszczenie": "Cuba has stressed that the US should respect Havana's sovereignty and international law."
+   "tytul": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+   "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+   "opublikowano": "2027-01-01T12:23:19Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 07:23:19 -0500",
+   "streszczenie": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year."
   },
   {
-   "zrodlo": "Al Jazeera",
+   "zrodlo": "NPR",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-   "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-   "opublikowano": "2027-01-01T10:31:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:31:00 +0000",
-   "streszczenie": "The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "New Year protests erupt in Berlin over house evictions",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
-   "opublikowano": "2027-01-01T09:57:56Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:57:56 +0000",
-   "streszczenie": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-   "opublikowano": "2027-01-01T09:41:06Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:41:06 +0000",
-   "streszczenie": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
-   "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche?traffic_source=rss",
-   "opublikowano": "2027-01-01T08:43:39Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:43:39 +0000",
-   "streszczenie": "As rescue efforts continue, residents accuse the government of a slow response and abandoning people in remote areas."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Israeli attacks in Gaza kill 15, including two children",
-   "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
-   "opublikowano": "2027-01-01T08:36:29Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:36:29 +0000",
-   "streszczenie": "The dead include seven members of the same family, all of whom were cousins of a Gaza-based Al Jazeera correspondent."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "From Havana: Cuba on edge amid fears of another US attack",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-   "opublikowano": "2027-01-01T08:12:45Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:12:45 +0000",
-   "streszczenie": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Iran to host foreign ministers of five nations for regional security talks",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-   "opublikowano": "2027-01-01T08:07:19Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:07:19 +0000",
-   "streszczenie": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-   "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
-   "opublikowano": "2027-01-01T07:19:03Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:19:03 +0000",
-   "streszczenie": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Eisenkot is carrying on Netanyahu’s settlement project",
-   "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
-   "opublikowano": "2027-01-01T07:10:41Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:10:41 +0000",
-   "streszczenie": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-   "opublikowano": "2027-01-01T07:10:27Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:10:27 +0000",
-   "streszczenie": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Nigerian capital welcomes 2027 with first New Year fireworks",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-   "opublikowano": "2027-01-01T07:08:24Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:08:24 +0000",
-   "streszczenie": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Latin America’s failure to stand together on Cuba emboldens Trump",
-   "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-   "opublikowano": "2027-01-01T07:06:38Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:06:38 +0000",
-   "streszczenie": "By acquiescing to US military interventionism, Latin American governments are putting their own sovereignty at risk."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Iraqi PM’s rift with key Shia alliance deepens amid disarmament push",
-   "url": "https://www.aljazeera.com/news/2027/1/1/disarmament-drive-deepens-rift-between-iraqi-pm-and-dominant-shia-alliance?traffic_source=rss",
-   "opublikowano": "2027-01-01T07:04:16Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:04:16 +0000",
-   "streszczenie": "Ali al-Zaidi's efforts to curb Iranian influence are straining relations with the parties that backed his appointment."
+   "tytul": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+   "opublikowano": "2027-01-01T11:50:49Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 06:50:49 -0500",
+   "streszczenie": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress."
   },
   {
    "zrodlo": "NPR",
@@ -1047,7 +1068,7 @@
    "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
    "opublikowano": "2027-01-01T05:00:00Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 00:00:00 -0500",
-   "streszczenie": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?"
+   "streszczenie": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?"
   },
   {
    "zrodlo": "NPR",
@@ -1080,24 +1101,44 @@
    "streszczenie": "What the latest tariffs on Canadian imports will mean for the American car industry."
   },
   {
-   "zrodlo": "NPR",
+   "zrodlo": "Deutsche Welle",
    "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "2026 was the year that AI became impossible to ignore",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-   "opublikowano": "2026-12-31T17:31:03Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 12:31:03 -0500",
-   "streszczenie": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern."
+   "region": "europe",
+   "tytul": "Family killed as Israeli strikes on Gaza continue",
+   "url": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+   "opublikowano": "2027-01-01T12:49:00Z",
+   "opublikowano_surowe": "2027-01-01T12:49:00Z",
+   "streszczenie": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance."
   },
   {
-   "zrodlo": "NPR",
+   "zrodlo": "Deutsche Welle",
    "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-   "opublikowano": "2026-12-31T17:24:51Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 12:24:51 -0500",
-   "streszczenie": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft."
+   "region": "europe",
+   "tytul": "Can Japan break China's grip on rare earths?",
+   "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-all-1573-rdf",
+   "opublikowano": "2027-01-01T12:00:00Z",
+   "opublikowano_surowe": "2027-01-01T12:00:00Z",
+   "streszczenie": "With Beijing taking a hard line on Tokyo over territorial and security issues, Japan is taking steps to develop its own rare earths supply chain for domestic industry."
+  },
+  {
+   "zrodlo": "Deutsche Welle",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "New Year's Eve: How the world ushered in 2027",
+   "url": "https://www.dw.com/en/new-year-s-eve-how-the-world-ushered-in-2027/live-80324032?maca=en-rss-en-all-1573-rdf",
+   "opublikowano": "2027-01-01T11:43:00Z",
+   "opublikowano_surowe": "2027-01-01T11:43:00Z",
+   "streszczenie": "From the Pacific islands to New York's Times Square, people around the world bid farewell to 2026 and welcomed 2027. Look back at the celebrations as they unfolded with DW's coverage from around the globe."
+  },
+  {
+   "zrodlo": "Deutsche Welle",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Switzerland remembers Crans-Montana bar fire victims 1 year on",
+   "url": "https://www.dw.com/en/switzerland-remembers-crans-montana-bar-fire-victims-1-year-on/a-80330454?maca=en-rss-en-all-1573-rdf",
+   "opublikowano": "2027-01-01T11:11:00Z",
+   "opublikowano_surowe": "2027-01-01T11:11:00Z",
+   "streszczenie": "The 2026 New Year's disaster at a bar in Crans-Montana, Switzerland, claimed the lives of 41 people, with many of those injured having years of treatment ahead of them."
   },
   {
    "zrodlo": "Deutsche Welle",
@@ -1210,44 +1251,64 @@
    "streszczenie": "The synthesizer is a pop music mainstay that is being celebrated in Germany throughout 2027 for bringing people and cultures together. And anyone can play."
   },
   {
-   "zrodlo": "Deutsche Welle",
+   "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Hungary: Man shoots dead 9-year-old Roma girl",
-   "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf",
-   "opublikowano": "2026-12-31T13:45:00Z",
-   "opublikowano_surowe": "2026-12-31T13:45:00Z",
-   "streszczenie": "A man suspected of posting racist threats on social media shot and killed a 9-year-old Roma girl in western Hungary. Prime Minister Peter Magyar has described the ‌attack as \"incomprehensible.\""
+   "tytul": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
+   "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+   "opublikowano": "2027-01-01T13:34:34Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:34:34 GMT",
+   "streszczenie": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month."
   },
   {
-   "zrodlo": "Deutsche Welle",
+   "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Russia, Ukraine exchange 350 POWs each in latest swap",
-   "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
-   "opublikowano": "2026-12-31T12:27:00Z",
-   "opublikowano_surowe": "2026-12-31T12:27:00Z",
-   "streszczenie": "Russia and Ukraine have completed the latest stage of a prisoner-of-war exchange, bringing the total number of personnel swapped this week to 1,400. A 48-hour ceasefire to mark the New Year also came into effect."
+   "tytul": "Powerful storm batters California",
+   "url": "https://www.france24.com/en/powerful-storm-batters-california",
+   "opublikowano": "2027-01-01T13:06:55Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:06:55 GMT",
+   "streszczenie": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25 centimetres of rain, rising to 41 centimetres in higher elevations. The National Weather Service also confirmed that tornado-strength winds touched down in Altadena, northeast of Los Angeles, on Thursday. Caitlin Brown reports."
   },
   {
-   "zrodlo": "Deutsche Welle",
+   "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Germany news: Revelers welcome the new year",
-   "url": "https://www.dw.com/en/germany-news-revelers-welcome-the-new-year/live-80324353?maca=en-rss-en-all-1573-rdf",
-   "opublikowano": "2026-12-31T10:48:00Z",
-   "opublikowano_surowe": "2026-12-31T10:48:00Z",
-   "streszczenie": "While millions of people in Germany partied their way into 2027, some animals took shelter in local airports. In Berlin, the police and fire departments summed up a night of celebrations. Follow DW for more."
+   "tytul": "Trump raises Castro family on Cuba",
+   "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
+   "opublikowano": "2027-01-01T13:03:19Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:03:19 GMT",
+   "streszczenie": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said targeted drones and missiles posing a threat to the United States. Asked about what comes next, the president said all options remained on the table and made further remarks about the Castro family, which has dominated Cuba's communist leadership since Fidel Castro led the 1959 revolution. Dr. Andrew Smith, Director of the University of New Hampshire Survey Center, shares further ins"
   },
   {
-   "zrodlo": "Deutsche Welle",
+   "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
-   "url": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
-   "opublikowano": "2026-12-31T10:23:00Z",
-   "opublikowano_surowe": "2026-12-31T10:23:00Z",
-   "streszczenie": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran."
+   "tytul": "2026 in Review: The year's best sports moments",
+   "url": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
+   "opublikowano": "2027-01-01T12:46:27Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:46:27 GMT",
+   "streszczenie": "Incredible feats, records and tears: a look back at the sporting moments that defined 2026"
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Six civilians killed in Ukraine truce",
+   "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce",
+   "opublikowano": "2027-01-01T11:44:04Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:44:04 GMT",
+   "streszczenie": "Russians and Ukrainians marked the New Year on Friday amid a temporary pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have accused each other of violating the terms of the truce, casting doubt over the prospects for a more lasting de-escalation. Shirli Sitbon reports."
+  },
+  {
+   "zrodlo": "France 24",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "14 killed in Israeli strikes on Gaza",
+   "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+   "opublikowano": "2027-01-01T11:43:12Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:43:12 GMT",
+   "streszczenie": "Israeli strikes have killed at least 14 Palestinians in Gaza, including children and the son of a local mayor, with the death toll potentially rising as further strikes are reported across the enclave. The killings have continued despite the change of government in Israel, with Gadi Eisenkot replacing Benjamin Netanyahu as prime minister three weeks ago. More than 75,000 Palestinians have been killed in Gaza since October 7, 2023. France 24 correspondent Noga Tarnopolsky reports the latest from Jerusalem."
   },
   {
    "zrodlo": "France 24",
@@ -1317,7 +1378,7 @@
    "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
    "opublikowano": "2027-01-01T08:45:27Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 08:45:27 GMT",
-   "streszczenie": "Former Cuban president Raul Castro said in a New Year address on Friday that the Caribbean island could \"overcome all obstacles\" hours after US President Donald Trump said that he expected the family of communist leaders would have to leave Cuba. Trump's comment appeared to reinforce a White House push for complete change in Cuba's government."
+   "streszczenie": "Former Cuban president Raul Castro said in a New Year address on Friday that the Caribbean island could \"overcome all obstacles\" hours after US President Donald Trump said that he expected the family of communist leaders would have to leave Cuba. Iran earlier denied US claims that it sent attack drones and military advisers to Cuba."
   },
   {
    "zrodlo": "France 24",
@@ -1340,64 +1401,34 @@
    "streszczenie": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog for the latest updates."
   },
   {
-   "zrodlo": "France 24",
+   "zrodlo": "Euronews",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-   "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales",
-   "opublikowano": "2027-01-01T05:44:02Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 05:44:02 GMT",
-   "streszczenie": "China on Friday vowed to implement countermeasures after US President Donald Trump announded a 15-year ban on the sale of Chinese vehicles in the US domestic market. Beijing said the new US legislation was \"extremely vile in nature\" and violated the principles of the World Trade Organization."
+   "tytul": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
+   "url": "https://www.euronews.com/video/2027/01/01/winter-storms-flood-los-angeles-and-blanket-sierra-nevada-in-snow",
+   "opublikowano": "2027-01-01T13:50:42Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:50:42 +0100",
+   "streszczenie": "Powerful winter storms slam California, flooding Los Angeles, postponing the Rose Parade and burying Sierra Nevada towns under heavy snow."
   },
   {
-   "zrodlo": "France 24",
+   "zrodlo": "Euronews",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
-   "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
-   "opublikowano": "2027-01-01T03:16:07Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 03:16:07 GMT",
-   "streszczenie": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one-year anniversary of a deadly fire that broke out in a bar, killing 41 people gathered to celebrate the New Year. Switzerland's president said victims and their families \"have a right to truth\" about the incident as a criminal investigation drags on."
+   "tytul": "Switzerland remembers 41 victims of Crans-Montana bar fire",
+   "url": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire",
+   "opublikowano": "2027-01-01T13:25:24Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:25:24 +0100",
+   "streszczenie": "Survivors and families mark one year since the Crans-Montana bar fire that killed 41, with a lakeside tribute, candlelit vigil and ongoing probe."
   },
   {
-   "zrodlo": "France 24",
+   "zrodlo": "Euronews",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
-   "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california",
-   "opublikowano": "2026-12-31T22:02:03Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 22:02:03 GMT",
-   "streszczenie": "A barrage of El Nino-charged storms drenched southern California and even spun off a tornado Thursday, as forecasters warned the most severe weather would land overnight in the first hours of 2027."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
-   "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
-   "opublikowano": "2026-12-31T21:51:20Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 21:51:20 GMT",
-   "streszczenie": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year ceasefire that appeared to be largely holding despite reports of a deadly drone strike in Ukraine's Kharkiv."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Cuba calls for 'respectful' dialogue with US, deploys anti-aircraft guns in Havana",
-   "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana",
-   "opublikowano": "2026-12-31T19:54:04Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 19:54:04 GMT",
-   "streszczenie": "Weary Cubans prepared to usher in the New Year on Thursday with army vehicles and anti-aircraft guns stationed in central Havana, days after US air strikes hit a military shipyard in the Cuban capital. President Miguel Diaz-Canel said the countries' differences could be tackled through \"respectful, serious and responsible dialogue\"."
-  },
-  {
-   "zrodlo": "France 24",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "🔴 Follow live: Macron delivers his final New Year's speech as French president",
-   "url": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
-   "opublikowano": "2026-12-31T18:58:36Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 18:58:36 GMT",
-   "streszczenie": ""
+   "tytul": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
+   "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+   "opublikowano": "2027-01-01T12:12:48Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:12:48 +0100",
+   "streszczenie": "Trump says “nothing imminent” is planned for new strikes on Iran amid new mystery explosions on New Year’s night, while US media says he is considering new strikes."
   },
   {
    "zrodlo": "Euronews",
@@ -1493,6 +1524,16 @@
    "zrodlo": "Euronews",
    "kategoria": "NEWS",
    "region": "europe",
+   "tytul": "Trump, Cuba and a white dove: Peruvian shamans reveal their 2027 predictions",
+   "url": "https://www.euronews.com/video/2027/01/01/trump-cuba-and-a-white-dove-peruvian-shamans-reveal-their-2027-predictions",
+   "opublikowano": "2027-01-01T05:59:08Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 06:59:08 +0100",
+   "streszczenie": "On a hilltop in Lima, Peruvian shamans greet 2027 with offerings, music and a white dove, seeking peace and foreseeing dialogue between the US and Cuba."
+  },
+  {
+   "zrodlo": "Euronews",
+   "kategoria": "NEWS",
+   "region": "europe",
    "tytul": "'History will judge my years in office', French president Emmanuel Macron says in final New Year address",
    "url": "https://www.euronews.com/2027/01/01/history-will-judge-my-years-in-office-french-president-emmanuel-macron-says-in-final-new-y",
    "opublikowano": "2027-01-01T05:57:02Z",
@@ -1508,46 +1549,6 @@
    "opublikowano": "2027-01-01T05:45:45Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 06:45:45 +0100",
    "streszczenie": "The attacks in Antioquia, Tolima and Norte de Santander come amid escalating armed violence in Colombia. President Abelardo de la Espriella has ordered a stronger offensive against FARC dissidents."
-  },
-  {
-   "zrodlo": "Euronews",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Europe welcomes 2027 with fireworks, grapes and hopes for peace",
-   "url": "https://www.euronews.com/2027/01/01/europe-welcomes-2027-with-fireworks-grapes-and-hopes-for-peace",
-   "opublikowano": "2027-01-01T05:05:56Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 06:05:56 +0100",
-   "streszczenie": "New Year celebrations across Europe were marked by dazzling fireworks and light shows in the night skies, as crowds gathered at famous landmarks in Paris, Madrid, Rome, London and Berlin to welcome 2027."
-  },
-  {
-   "zrodlo": "Euronews",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Berlin, Paris and London welcome 2027 with fireworks and street parties",
-   "url": "https://www.euronews.com/video/2027/01/01/berlin-paris-and-london-welcome-2027-with-fireworks-and-street-parties",
-   "opublikowano": "2027-01-01T01:38:28Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 02:38:28 +0100",
-   "streszczenie": "Berlin, Paris and London rang in 2027 with huge street parties, dazzling fireworks and light displays, drawing locals and tourists in their thousands."
-  },
-  {
-   "zrodlo": "Euronews",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Hong Kong rings in 2027 with its longest-ever fireworks show",
-   "url": "https://www.euronews.com/video/2026/12/31/hong-kong-welcomes-2027-with-its-largest-ever-fireworks-show",
-   "opublikowano": "2026-12-31T19:59:20Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 20:59:20 +0100",
-   "streszczenie": "Hong Kong welcomed 2027 with more than 50,000 fireworks over Victoria Harbour, in what organisers called the city's largest-ever New Year's Eve display."
-  },
-  {
-   "zrodlo": "Euronews",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Rome's Capuchin crypt turns human bones into religious art",
-   "url": "https://www.euronews.com/video/2026/12/31/romes-capuchin-crypt-turns-human-bones-into-religious-art",
-   "opublikowano": "2026-12-31T18:29:58Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 19:29:58 +0100",
-   "streszczenie": "Built from 1626, the Capuchin crypt’s bone art reflects Franciscan beliefs on death and resurrection, yet humidity and metro vibrations endanger it."
   },
   {
    "zrodlo": "Euractiv",
@@ -1703,6 +1704,86 @@
    "zrodlo": "RMF24",
    "kategoria": "NEWS",
    "region": "poland",
+   "tytul": "Niezamieszkana wyspa, ścisły rezerwat. To tu Nowy Rok dotarł najpóźniej",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-niezamieszkana-wyspa-scisly-rezerwat-to-tu-nowy-rok-dotarl-n,nIdn,1032440",
+   "opublikowano": "2027-01-01T14:05:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 15:05:00 +0100",
+   "streszczenie": "Niezamieszkana wyspa, ścisły rezerwat. To tu Nowy Rok dotarł najpóźniej"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Kolejny atak Izraela w Strefie Gazy. Wśród zabitych jest siedmioro członków jednej rodziny",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-kolejny-atak-izraela-w-strefie-gazy-wsrod-zabitych-jest-sied,nIdn,1032439",
+   "opublikowano": "2027-01-01T13:59:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:59:00 +0100",
+   "streszczenie": "Kolejny atak Izraela w Strefie Gazy. Wśród zabitych jest siedmioro członków jednej rodziny"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Rosja informuje ws. Holandii. „Zbliżyła się maksymalnie do statusu strony konfliktu w Ukrainie”",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-rosja-informuje-ws-holandii-zblizyla-sie-maksymalnie-do-stat,nIdn,1032435",
+   "opublikowano": "2027-01-01T13:02:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:02:00 +0100",
+   "streszczenie": "Rosja informuje ws. Holandii. „Zbliżyła się maksymalnie do statusu strony konfliktu w Ukrainie”"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Eksplozja butli z gazem w bloku w Kaźmierzu. Kilka osób poszkodowanych",
+   "url": "https://www.rmf24.pl/regiony/poznan/news-eksplozja-butli-z-gazem-w-bloku-w-kazmierzu-kilka-osob-poszk,nIdn,1032437",
+   "opublikowano": "2027-01-01T12:44:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:44:00 +0100",
+   "streszczenie": "Eksplozja butli z gazem w bloku w Kaźmierzu. Kilka osób poszkodowanych"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Cudowny zwrot akcji w Australii. Maja Chwalińska dała Polsce prowadzenie!",
+   "url": "https://www.rmf24.pl/fakty/sport/news-cudowny-zwrot-akcji-w-australii-maja-chwalinska-dala-polsce-,nIdn,1032433",
+   "opublikowano": "2027-01-01T12:10:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:10:00 +0100",
+   "streszczenie": "Cudowny zwrot akcji w Australii. Maja Chwalińska dała Polsce prowadzenie!"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Tragedia w Wielkopolsce. Auto prowadzone przez 17-latka uderzyło w drzewo",
+   "url": "https://www.rmf24.pl/regiony/news-tragedia-w-wielkopolsce-auto-prowadzone-przez-17-latka-uderz,nIdn,1032432",
+   "opublikowano": "2027-01-01T12:07:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:07:00 +0100",
+   "streszczenie": "Tragedia w Wielkopolsce. Auto prowadzone przez 17-latka uderzyło w drzewo"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Nowy Rok bez pokoju. Kijów i Moskwa oskarżają się o łamanie rozejmu",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-nowy-rok-bez-pokoju-kijow-i-moskwa-oskarzaja-sie-o-lamanie-r,nIdn,1032429",
+   "opublikowano": "2027-01-01T11:40:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:40:00 +0100",
+   "streszczenie": "Nowy Rok bez pokoju. Kijów i Moskwa oskarżają się o łamanie rozejmu"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Dożywotni zakaz sprzedaży papierosów dla całego pokolenia. Przełomowe prawo wchodzi w życie",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-dozywotni-zakaz-sprzedazy-papierosow-dla-calego-pokolenia-pr,nIdn,1032431",
+   "opublikowano": "2027-01-01T11:16:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:16:00 +0100",
+   "streszczenie": "Dożywotni zakaz sprzedaży papierosów dla całego pokolenia. Przełomowe prawo wchodzi w życie"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
    "tytul": "Żywe dziecko i 31 ciał. Ratownicy dotarli do wioski, na którą zeszła lawina",
    "url": "https://www.rmf24.pl/fakty/swiat/news-zywe-dziecko-i-31-cial-ratownicy-dotarli-do-wioski-na-ktora-,nIdn,1032427",
    "opublikowano": "2027-01-01T10:40:00Z",
@@ -1770,234 +1851,64 @@
    "streszczenie": "Feta w iście zachodnim stylu. Kim Dzong Un przywitał Nowy Rok na stadionie"
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Rekordzistka na mapie Polski. Ta wieś jest większa niż niektóre państwa Europy razem wzięte",
-   "url": "https://www.rmf24.pl/regiony/zakopane/news-rekordzistka-na-mapie-polski-ta-wies-jest-wieksza-niz-niekto,nIdn,1031971",
-   "opublikowano": "2027-01-01T08:14:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:14:00 +0100",
-   "streszczenie": "Rekordzistka na mapie Polski. Ta wieś jest większa niż niektóre państwa Europy razem wzięte"
+   "tytul": "Wybuch w domu wielorodzinnym. Pięć osób poszkodowanych, akcja służb",
+   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/wybuch-w-domu-wielorodzinnym-piec-osob-poszkodowanych-akcja-sluzb/",
+   "opublikowano": "2027-01-01T13:37:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:37:00 +0100",
+   "streszczenie": "Pięć osób, w tym jeden ratownik, ucierpiało w wyniku pożaru, który wywołany został przez wybuch butli z gazem w jednym z bloków w Wielkopolsce. Konstrukcja budynku nie została uszkodzona. Pożar mieszkania dogasza 12 zastępów straży."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Nie żyje Marcin „Różal” Różalski. Miał 48 lat",
-   "url": "https://www.rmf24.pl/nie-zyje/news-nie-zyje-marcin-rozal-rozalski-mial-48-lat,nIdn,1032419",
-   "opublikowano": "2027-01-01T08:03:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:03:00 +0100",
-   "streszczenie": "Nie żyje Marcin „Różal” Różalski. Miał 48 lat"
+   "tytul": "Fiasko misji ONZ, działali w niej polscy żołnierze. Koniec po niemal 50 latach",
+   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/fiasko-misji-onz-dzialali-w-niej-polscy-zolnierze-koniec-po-niemal-50-latach/",
+   "opublikowano": "2027-01-01T13:21:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:21:00 +0100",
+   "streszczenie": "Siły pokojowe ONZ wycofują się z Libanu po blisko 50 latach. Zabiegał o to m.in. Izrael, który zarzucał wojskom - współtworzonym także przez polskich żołnierzy - porażkę w powstrzymaniu Hezbollahu. Część komentatorów obawia się pogorszenia sytuacji w regionie. Zakończenie misji będzie miało również konsekwencje gospodarcze i społeczne."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Tragiczny sylwester. Dwie osoby nie żyją po pożarze w Katowicach",
-   "url": "https://www.rmf24.pl/fakty/polska/news-tragiczny-sylwester-dwie-osoby-nie-zyja-po-pozarze-w-katowic,nIdn,1032418",
-   "opublikowano": "2027-01-01T07:39:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:39:00 +0100",
-   "streszczenie": "Tragiczny sylwester. Dwie osoby nie żyją po pożarze w Katowicach"
+   "tytul": "Tragiczne wypadki, zginęli 17-latkowie. Trudna noc na polskich drogach",
+   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/tragiczne-wypadki-zgineli-17-latkowie-trudna-noc-na-polskich-drogach/",
+   "opublikowano": "2027-01-01T13:04:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:04:00 +0100",
+   "streszczenie": "W Wielkopolsce w wyniku uderzenia auta w drzewo zginął 17-letni kierowca Volkswagena. Z kolei w powiecie otwockim BMW dachowało po uderzeniu w ogrodzenie. Nie żyje 17-letnia pasażerka, a ranny 18-latek trafił do szpitala."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "W tej części Polski znów zrobi się biało. IMGW ostrzega również przed wichurami",
-   "url": "https://www.rmf24.pl/fakty/polska/news-w-tej-czesci-polski-znow-zrobi-sie-bialo-imgw-ostrzega-rowni,nIdn,1032415",
-   "opublikowano": "2027-01-01T07:22:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:22:00 +0100",
-   "streszczenie": "W tej części Polski znów zrobi się biało. IMGW ostrzega również przed wichurami"
+   "tytul": "Sylwester nr 1 w Polsacie. Ponad 3,57 mln widzów powitało Nowy Rok ze stacją",
+   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/sylwester-nr-1-w-polsacie-ponad-357-mln-widzow-powitalo-nowy-rok-ze-stacja/",
+   "opublikowano": "2027-01-01T12:13:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:13:00 +0100",
+   "streszczenie": "Polsat wygrał sylwestrową rywalizację! Sylwestrową Moc Przebojów oglądało średnio ponad 2,63 mln widzów, a na przełomie roku ze stacją było ich ponad 3,57 mln. Koncert z wrocławskiego placu Wolności wyprzedził konkurencyjne widowiska we wszystkich czterech analizowanych grupach widzów."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Rewolucja na mapie Polski. Koniec z tymi nazwami",
-   "url": "https://www.rmf24.pl/fakty/polska/news-rewolucja-na-mapie-polski-koniec-z-tymi-nazwami,nIdn,1032416",
-   "opublikowano": "2027-01-01T07:10:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:10:00 +0100",
-   "streszczenie": "Rewolucja na mapie Polski. Koniec z tymi nazwami"
+   "tytul": "Nowa gmina na mapie Polski. Obudzili się w zupełnie innym miejscu",
+   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/nowa-gmina-na-mapie-polski-obudzili-sie-w-zupelnie-innym-miejscu/",
+   "opublikowano": "2027-01-01T12:00:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:00:00 +0100",
+   "streszczenie": "15 tys. mieszkańców dotychczasowej gminy Chełm obudziło się w noworoczny piątek w gminie Pokrówka. Zmiana nazwy ma wyeliminować niejasności wynikające z sąsiedztwa miasta Chełm. Za korektą opowiedziała się większość mieszkańców uczestniczących w konsultacjach."
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Te imiona rodzice najczęściej wybierali dla swoich dzieci w 2026 roku",
-   "url": "https://www.rmf24.pl/regiony/news-te-imiona-rodzice-najczesciej-wybierali-dla-swoich-dzieci-w-,nIdn,1032089",
-   "opublikowano": "2027-01-01T06:57:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:57:00 +0100",
-   "streszczenie": "Te imiona rodzice najczęściej wybierali dla swoich dzieci w 2026 roku"
-  },
-  {
-   "zrodlo": "RMF24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Poważny wypadek w sylwestra w Małopolsce. Quad zderzył się z osobówką",
-   "url": "https://www.rmf24.pl/regiony/krakow/news-powazny-wypadek-w-sylwestra-w-malopolsce-quad-zderzyl-sie-z-,nIdn,1032413",
-   "opublikowano": "2027-01-01T06:54:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:54:00 +0100",
-   "streszczenie": "Poważny wypadek w sylwestra w Małopolsce. Quad zderzył się z osobówką"
-  },
-  {
-   "zrodlo": "RMF24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Minimalna krajowa 2027 już obowiązuje. Sprawdź, ile wynosi wynagrodzenie „na rękę”",
-   "url": "https://www.rmf24.pl/fakty/ekonomia/news-minimalna-krajowa-2027-juz-obowiazuje-sprawdz-ile-wynosi-wyn,nIdn,1032411",
-   "opublikowano": "2027-01-01T06:33:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:33:00 +0100",
-   "streszczenie": "Minimalna krajowa 2027 już obowiązuje. Sprawdź, ile wynosi wynagrodzenie „na rękę”"
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Chwalińska wyszła z opresji. Emocje rosną",
-   "url": "https://eurosport.tvn24.pl/tenis/united-cup-2027/2027/maja-chwalinska-belinda-bencic-wynik-meczu-na-zywo-i-relacja-live-united-cup-2027_sto23368796/story.shtml",
-   "opublikowano": "2027-01-01T10:49:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:49:00 GMT",
-   "streszczenie": "Polscy tenisiści rozpoczęli obronę tytułu w turnieju United Cup. Ich pierwszym rywalem jest Szwajcaria. Na otwarcie Maja Chwalińska mierzy się z Belindą Bencic. Relacja i wynik na żywo w eurosport.pl."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Awantura domowa w Policach. Trzy osoby ranne, jedna ciężko",
-   "url": "https://tvn24.pl/szczecin/police-awantura-w-mieszkaniu-trzy-osoby-ranne-jedna-w-ciezkim-stanie-st9413168",
-   "opublikowano": "2027-01-01T10:41:29Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:41:29 GMT",
-   "streszczenie": "W Policach (woj. zachodniopomorskie)."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Marcin Różalski nie żyje",
-   "url": "https://eurosport.tvn24.pl/sporty-walki/marcin-rozalski-nie-zyje.-byly-mistrz-ksw-mial-48-lat_sto23368789/story.shtml",
-   "opublikowano": "2027-01-01T10:40:18Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:40:18 GMT",
-   "streszczenie": "Polskie środowisko sportów walki pogrążone w żałobie. W sylwestrową noc zmarł jeden z najbardziej charakterystycznych, ale i kontrowersyjnych zawodników, mocno zaangażowany w ratowanie zwierząt Marcin Różalski. Były mistrz federacji KSW miał 48 lat."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "\"W dziesięć minut wszystko stało w ogniu\". Polacy o pożarze hotelu w Kenii",
-   "url": "https://tvn24.pl/swiat/kenia-pozar-hotelu-w-sylwestrowa-noc-relacja-polakow-st9413161",
-   "opublikowano": "2027-01-01T10:33:09Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:33:09 GMT",
-   "streszczenie": "W hotelu Neptune Beach Paradise w rejonie Diani Beach w Kenii w sylwestrową noc wybuchł pożar. Według relacji świadków wiatr najprawdopodobniej zniósł jeden z fajerwerków, który spadł na słomiany dach."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Załamanie pogody w Kalifornii. \"Najgorsze dopiero przed nami\"",
-   "url": "https://tvn24.pl/tvnmeteo/swiat/zalamanie-pogody-w-kalifornii-najgorsze-dopiero-przed-nami-st9413059",
-   "opublikowano": "2027-01-01T10:17:12Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:17:12 GMT",
-   "streszczenie": "Na przełomie roku pogoda nie oszczędza mieszkańców Kalifornii. Do amerykańskiego stanu dotarła potężna burza, niosąca ulewy i silny wiatr. Po raz pierwszy w historii przełożono słynną Paradę Róż. Na południu stanu rozwinęło się tornado, a przy rzece służby znalazły ciało."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Najniższa krajowa w 2027 roku. Nowa płaca minimalna",
-   "url": "https://tvn24.pl/biznes/pieniadze/najnizsza-krajowa-w-2027-roku-nowa-placa-minimalna-st9412995",
-   "opublikowano": "2027-01-01T10:07:08Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:07:08 GMT",
-   "streszczenie": "Od 1 stycznia 2027 roku obowiązuje wyższa płaca minimalna. W ciągu ostatniej dekady najniższa krajowa wzrosła ponad dwukrotnie. W tym samym czasie znacząco zwiększyły się jednak koszty życia, a ceny wzrosły o około 60 procent."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Uderzył w ogrodzenie i dachował. Zginęła 17-letnia pasażerka",
-   "url": "https://tvn24.pl/tvnwarszawa/okolice/dabrowka-samochod-uderzyl-w-ogrodzenie-i-dachowal-zginela-17-letnia-pasazerka-st9413123",
-   "opublikowano": "2027-01-01T10:04:31Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:04:31 GMT",
-   "streszczenie": "Tragiczny wypadek w powiecie otwockim. W noworoczny poranek zginęła 17-letnia pasażerka BMW. Prowadzony przez 18-letniego kierowcę pojazd dachował."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "O której godzinie dzisiaj konkurs w Garmisch-Partenkirchen?",
-   "url": "https://eurosport.tvn24.pl/skoki-narciarskie/turniej-czterech-skoczni/2026-2027/o-ktorej-godzinie-dzisiaj-konkurs-w-garmisch-partenkirchen_sto23368793/story.shtml",
-   "opublikowano": "2027-01-01T09:57:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:57:00 GMT",
-   "streszczenie": "Pora na drugą odsłonę Turnieju Czterech Skoczni - noworoczny konkurs w Garmisch-Partenkirchen. Wystąpi w nim trzech Polaków: Kacper Tomasiak, Paweł Wąsek i Maciej Kot. O której godzinie początek zawodów na Grosse Olympiaschanze? Gdzie oglądać?"
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Wybuch w mieszkaniu, spalone pawilony. Strażacy podsumowali sylwestrową noc",
-   "url": "https://tvn24.pl/tvnwarszawa/praga-poludnie/warszawa-wybuch-w-mieszkaniu-spalone-pawilony-strazacy-podsumowali-sylwestrowa-noc-st9413008",
-   "opublikowano": "2027-01-01T09:55:57Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:55:57 GMT",
-   "streszczenie": "W sylwestrową noc w Warszawie doszło do ponad 60 pożarów. Jedna osoba została ranna w wyniku wybuchu paliwa do biokominka. Na Pradze-Południe spłonęły pawilony handlowe, na Białołęce pożar śmietników doprowadził do zniszczenia elewacji marketu."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Groźny wypadek na Podhalu. Dziewięć osób rannych",
-   "url": "https://tvn24.pl/krakow/bor-grozny-wypadek-na-podhalu-poszkodowani-walcza-o-zycie-st9413116",
-   "opublikowano": "2027-01-01T09:54:32Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:54:32 GMT",
-   "streszczenie": "W miejscowości Bór."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Karetka jechała do pacjenta, doszło do wypadku. Trzy osoby w szpitalu",
-   "url": "https://tvn24.pl/katowice/myslowice-karetka-jechala-do-pacjenta-doszlo-do-zderzenia-trzy-osoby-w-szpitalu-st9413020",
-   "opublikowano": "2027-01-01T09:16:38Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:16:38 GMT",
-   "streszczenie": "W Mysłowicach (woj. śląskie)."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ceny paliw. Stawki w nowym roku",
-   "url": "https://tvn24.pl/biznes/pieniadze/ceny-paliw-1-stycznia-2027-stawki-w-nowym-roku-st9412980",
-   "opublikowano": "2027-01-01T09:08:38Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:08:38 GMT",
-   "streszczenie": "W piątek, 1 stycznia na stacjach paliw benzyna i olej napędowy są nieznacznie droższe niż w czwartek. W 2027 roku program Ceny Paliwa Niżej będzie obowiązywał w ograniczonej formie, a stawki mogą wzrosnąć już od 5 stycznia."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Zaraz po północy miejska choinka stanęła w ogniu",
-   "url": "https://tvn24.pl/krakow/pozar-choinki-w-nowej-hucie-strazacy-interweniowali-tuz-po-polnocy-st9412993",
-   "opublikowano": "2027-01-01T08:58:15Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:58:15 GMT",
-   "streszczenie": "Płomienie na szczycie kilkumetrowej choinki w centrum krakowskiej Nowej Huty. Prawdopodobną przyczyną pożaru były fajerwerki."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Pożar w noc sylwestrową, nie żyją dwie osoby",
-   "url": "https://tvn24.pl/katowice/katowice-pozar-w-noc-sylwestrowa-nie-zyja-dwie-osoby-st9412986",
-   "opublikowano": "2027-01-01T08:27:57Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:27:57 GMT",
-   "streszczenie": "W Katowicach."
-  },
-  {
-   "zrodlo": "TVN24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Noworoczne orędzie Wołodymyra Zełenskiego",
-   "url": "https://tvn24.pl/swiat/noworoczne-oredzie-wolodymyra-zelenskiego-st9412961",
-   "opublikowano": "2027-01-01T08:24:46Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:24:46 GMT",
-   "streszczenie": "Ukraina dąży do pokoju, ale aby go osiągnąć, trzeba być jeszcze silniejszym - oświadczył prezydent Wołodymyr Zełenski w noworocznym orędziu telewizyjnym. Nawiązał w nim między innymi do działań Elona Muska i słów Donalda Trumpa."
+   "tytul": "Pierwszy taki zakaz w Unii Europejskiej. Media społecznościowe nie dla wszystkich",
+   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/pierwszy-taki-zakaz-w-unii-europejskiej-media-spolecznosciowe-nie-dla-wszystkich/",
+   "opublikowano": "2027-01-01T11:42:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:42:00 +0100",
+   "streszczenie": "Grecja jako pierwszy kraj w Unii Europejskiej wprowadziła zakaz korzystania z mediów społecznościowych przez osoby poniżej 15. roku życia. Obostrzenie zaczęło obowiązywać od początku nowego roku. Dla zarządców platform oznacza to konieczność wdrożenia pilnych zmian w infrastrukturze."
   },
   {
    "zrodlo": "Polsat News",
@@ -2090,64 +2001,134 @@
    "streszczenie": "Karol Nawrocki znalazł się na czele sondażu na człowieka roku 2026. W badaniu United Surveys by IBRiS dla Wirtualnej Polski prezydent uzyskał niemal dwukrotnie więcej wskazań niż zajmująca drugie miejsce tenisistka Iga Świątek. Podium zamknął twórca WOŚP Jerzy Owsiak. W czołówce, obok polityków i sportowców, znaleźli się również artyści."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Msza święta ze Świątyni Opatrzności Bożej w Nowy Rok. Transmisja na żywo",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/msza-swieta-ze-swiatyni-opatrznosci-bozej-w-nowy-rok-transmisja-na-zywo/",
-   "opublikowano": "2027-01-01T06:48:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:48:00 +0100",
-   "streszczenie": "Zapraszamy na transmisję mszy świętej w Nowy Rok na polsatnews.pl i w Polsat News. Nabożeństwo odprawione zostanie w warszawskiej Świątyni Opatrzności Bożej. Początek o godz. 9:00."
+   "tytul": "Rządowe Centrum Bezpieczeństwa ostrzega przed niebezpieczną pogodą. \"Zachowaj ostrożność\"",
+   "url": "https://wiadomosci.onet.pl/kraj/alerty-rcb-dla-poludnia-polski-mozliwe-przerwy-w-dostawie-pradu/dbffxfm",
+   "opublikowano": "2027-01-01T14:00:07Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:00:07 GMT",
+   "streszczenie": "Po południu w Nowy Rok Rządowe Centrum Bezpieczeństwa wydało alerty dla części pięciu województw położonych na południu Polski. Dziś oraz jutro prognozowany jest silny wiatr, który może doprowadzić do przerw w dostawie prądu."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Samochód może stać nieużywany w garażu. Właścicielowi i tak grozi prawie 10 tys. zł opłaty",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/samochod-moze-stac-nieuzywany-w-garazu-wlascicielowi-i-tak-grozi-prawie-10-tys-zl-oplaty/",
-   "opublikowano": "2027-01-01T06:27:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:27:00 +0100",
-   "streszczenie": "Wysokie ceny benzyny to nie jedyne utrapienie kierowców. W 2027 roku czeka nas podwyżka opłat za brak obowiązkowego ubezpieczenia OC. Zmianę odczują nie tylko właściciele samochodów osobowych, ale także ciężarówek i motocykli. Zapłacić trzeba nawet wtedy, gdy pojazd w ogóle nie wyjeżdża z garażu."
+   "tytul": "Zmiana na mapie Polski. 12 miejscowości uzyskało prawa miejskie",
+   "url": "https://wiadomosci.onet.pl/kraj/polska-ma-12-nowych-miast-leza-w-az-szesciu-wojewodztwach/s1j1rxt",
+   "opublikowano": "2027-01-01T13:58:12Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:58:12 GMT",
+   "streszczenie": "1 stycznia 2027 r. prawa miejskie uzyskało w Polsce 12 miejscowości. Oznacza to, że liczba miast w całym kraju wzrosła z 1026 do 1038."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Ruch Trumpa po ataku na Kubę. Wraca ustawa z czasów makkartyzmu",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/ruch-trumpa-po-ataku-na-kube-wraca-ustawa-z-czasow-makkartyzmu/",
-   "opublikowano": "2027-01-01T05:44:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 06:44:00 +0100",
-   "streszczenie": "Donald Trump sięga po martwą dotąd ustawę z czasów makkartyzmu - radykalnego nurtu antykomunistycznego w amerykańskiej polityce. Chodzi o przepisy przewidujące delegalizację partii komunistycznych. Decyzja prezydenta ma związek z niedawnym atakiem na Kubę. W czwartek Trump polecił amerykańskim służbom i prokuraturze wziąć pod lupę organizacje powiązane z kubańskim reżimem."
+   "tytul": "Trump nie wyklucza wysłania żołnierzy na Kubę. \"Wszystkie opcje są otwarte\"",
+   "url": "https://wiadomosci.onet.pl/swiat/donald-trump-o-kolejnym-kroku-usa-na-kubie-wszystkie-opcje-sa-otwarte/j5q52b5",
+   "opublikowano": "2027-01-01T13:46:15Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:46:15 GMT",
+   "streszczenie": "Prezydent USA Donald Trump nie wykluczył wysłania wojsk lądowych na Kubę — podaje CNN. Jego słowa padły kilka dni po poniedziałkowych amerykańskich uderzeniach z 28 grudnia w stocznię na wyspie, w której, według urzędników, znajdowały się kubańskie ofensywne drony i rakiety."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Zełenski o \"grze\" Putina z Trumpem. Skomentował świąteczne zawieszenia broni",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/zelenski-o-grze-putina-z-trumpem-skomentowal-swiateczne-zawieszenia-broni/",
-   "opublikowano": "2027-01-01T05:02:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 06:02:00 +0100",
-   "streszczenie": "Wołodymyr Zełenski sceptycznie odniósł się do decyzji Władimira Putina. W rozmowie z magazynem The Atlantic ocenił, że świąteczny rozejm to element gry Kremla, który nie chce stracić przychylności Donalda Trumpa. Ukraiński prezydent nie krył też rozczarowania postawą Waszyngtonu."
+   "tytul": "Ostatnie godziny samowoli Trumpa. W niedzielę w samo południe \"niebieskie tsunami\" oficjalnie przetoczy się Kapitol",
+   "url": "https://wiadomosci.onet.pl/politico/niebieskie-tsunami-przejmuje-kongres-usa-ostatnie-chwile-samowoli-trumpa/3xs3wmq",
+   "opublikowano": "2027-01-01T13:34:09Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:34:09 GMT",
+   "streszczenie": "Po niedzielnych uroczystościach z pompą nowi przywódcy Izby Reprezentantów i Senatu podejmą pierwsze kroki w kierunku realizacji swojego programu i powstrzymania od działania Donalda Trumpa, który stanie się pozbawioną realnej władzy \"kulawą kaczką\"."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Północ wybiła! Polacy przywitali 2027 rok. Sylwestrowa Moc Przebojów rozgrzała Wrocław",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/polnoc-wybila-polacy-przywitali-2027-rok-sylwestrowa-moc-przebojow-rozgrzala-wroclaw/",
-   "opublikowano": "2026-12-31T23:00:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 00:00:00 +0100",
-   "streszczenie": "Eksplozja radości, strzelające korki od szampana, uściski, śmiech i mnóstwo noworocznych życzeń składanych najbliższym. Polacy przywitali już 2027 rok. Wiele osób bawiło się na imprezach zorganizowanych lub u siebie w domach. Tłumy przyciągnęła też Sylwestrowa Moc Przebojów. Na Placu Wolności we Wrocławiu stanęła ogromna scena, a o wspaniałą atmosferę zadbały największe gwiazdy polskiej piosenki."
+   "tytul": "Donald Tusk wymienia noworoczne postanowienia. Wskazał \"najważniejsze zobowiązanie\"",
+   "url": "https://wiadomosci.onet.pl/kraj/donald-tusk-o-postanowieniach-na-nowy-rok-wskazal-najwazniejsze-z-nich/my2v3g7",
+   "opublikowano": "2027-01-01T13:31:57Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:31:57 GMT",
+   "streszczenie": "Donald Tusk w nagraniu opublikowanym w mediach społecznościowych podzielił się swoimi postanowieniami noworocznymi. Premier wymienił przy tym m.in. walkę o pieniądze z Europy dla Polski i przebiegnięcie półmaratonu. Jako najważniejsze zobowiązanie wskazał wygraną jesienią. Wówczas w Polsce mają odbyć się wybory parlamentarne."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wymijające słowa Trumpa ws. Iranu. Media o taktyce \"zasłony dymnej\"",
-   "url": "https://www.polsatnews.pl/wiadomosc/2026-12-31/wymijajace-slowa-trumpa-ws-iranu-media-o-taktyce-zaslony-dymnej/",
-   "opublikowano": "2026-12-31T22:57:00Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 23:57:00 +0100",
-   "streszczenie": "- Nie podjęliśmy jeszcze decyzji - powiedział Donald Trump portalowi Axios w odpowiedzi na pytanie dotyczące kwestii Iranu. Dziennikarze ostrzegają przy tym, że niektóre z poprzednich deklaracji polityka o braku decyzji okazywały się zasłoną dymną. W środę Trump naradzał się w sprawie Iranu z kluczowymi doradcami, podczas gdy Teheran grozi odwetem."
+   "tytul": "W sylwestra poszli spać w gminie Chełm. W Nowy Rok obudzili się już w innej",
+   "url": "https://wiadomosci.onet.pl/lublin/31-grudnia-mieszkali-w-gminie-chelm-1-stycznia-obudzili-sie-w-pokrowce/dtbcpys",
+   "opublikowano": "2027-01-01T13:10:03Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:10:03 GMT",
+   "streszczenie": "W Nowy Rok mieszkańcy dotychczasowej gminy Chełm obudzili się w gminie Pokrówka (woj. lubelskie). To dlatego, że 1 stycznia 2027 r. nastąpiła zmiana nazwy, o którą zabiegano już od dłuższego czasu."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Wybuch w domu w Wielkopolsce. Pięć osób jest rannych, w tym strażak",
+   "url": "https://wiadomosci.onet.pl/poznan/wybuch-w-domu-w-wielkopolsce-piec-osob-jest-rannych-w-tym-strazak/lkfcf7n",
+   "opublikowano": "2027-01-01T12:56:52Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:56:52 GMT",
+   "streszczenie": "Wybuch butli z gazem był powodem pożaru w jednym z bloków w Kaźmierzu (woj. wielkopolskie). Konstrukcja budynku nie została uszkodzona. Pożar mieszkania dogasza 12 zastępów straży."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Mocne słowa w noworocznym przemówieniu. Król Fryderyk X wysyła polityczne przesłanie Donaldowi Trumpowi",
+   "url": "https://wiadomosci.onet.pl/swiat/grenlandia-w-oredziu-fryderyka-x-krol-wskazal-na-presje-w-nato/ml5e7rh",
+   "opublikowano": "2027-01-01T12:56:04Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:56:04 GMT",
+   "streszczenie": "Próba przejęcia Grenlandii przez Donalda Trumpa wystawiła na próbę spójność NATO i wywołała strach wśród mieszkańców Grenlandii. Król Danii Fryderyk X wyraźnie to podkreślił w swoim przemówieniu sylwestrowym."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Groźny wypadek na Podhalu w sylwestrową noc. Dziewięć osób rannych",
+   "url": "https://wiadomosci.onet.pl/krakow/grozny-wypadek-na-podhalu-w-sylwestrowa-noc-dziewiec-osob-rannych/ydqr4tr",
+   "opublikowano": "2027-01-01T12:20:52Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:20:52 GMT",
+   "streszczenie": "W nocy z czwartku na piątek na drodze łączącej miejscowości Bór i Gronków (woj. małopolskie, pow. nowotarski) zderzyły się trzy samochody osobowe. Dwie osoby z dziewięciu rannych mają ciężkie obrażenia."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Euro na krawędzi nowego kryzysu. \"Który kraj będzie następny? Kiedy to powstrzymamy?\"",
+   "url": "https://wiadomosci.onet.pl/swiat/euro-zmierza-ku-nowemu-kryzysowi-kto-bedzie-nastepny-kiedy-to-powstrzymamy/980wtgm",
+   "opublikowano": "2027-01-01T12:18:39Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:18:39 GMT",
+   "streszczenie": "Po 25 latach w obiegu euro jest zagrożone jak rzadko kiedy wcześniej. Eksperci wskazują, że zwłaszcza zadłużenie Francji jest tykającą bombą — która po zmianie władzy może nie poradzić sobie z kryzysem tak dobrze jak Grecja — i ostrzegają przed fundamentalną wadą konstrukcyjną unii walutowej."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Zjazd mafii, którego może nie było. Co naprawdę wydarzyło się w Hawanie w 1946 r.",
+   "url": "https://wiadomosci.onet.pl/zjazd-mafii-ktorego-moze-nie-bylo-co-wydarzylo-sie-w-hawanie-w-1946-r/l1cczfk",
+   "opublikowano": "2027-01-01T12:06:22Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:06:22 GMT",
+   "streszczenie": "Ponad 20 bossów, luksusowy hotel nad morzem, wyrok śmierci na wspólnika i Frank Sinatra do kolacji. Tak od pół wieku opowiada się o naradzie, którą pod koniec grudnia 1946 r. miał zwołać w Hawanie Charles \"Lucky\" Luciano. Kłopot w tym, że wiele szczegółów pochodzi z książki, której wiarygodność podważano już w dniu premiery."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Pracownicy, kierowcy, pacjenci. Te zmiany weszły w życie 1 stycznia 2027 r.",
+   "url": "https://wiadomosci.onet.pl/kraj/nowe-przepisy-weszly-w-zycie-zmiany-dotycza-milionow-polakow/yp0fxe2",
+   "opublikowano": "2027-01-01T12:02:49Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:02:49 GMT",
+   "streszczenie": "Początek roku jest okresem zmian wchodzących w życie w różnych dziedzinach. Powinni na nie zwrócić uwagę m.in. kierowcy, emeryci czy pracownicy. Co zmieniło się wraz z nadejściem 2027 r.? Wyjaśniamy."
+  },
+  {
+   "zrodlo": "Onet Wiadomości",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Kiedy terrorystki przegłosowały terrorystów. Tak zaczął się w RFN krwawy rok 1977",
+   "url": "https://wiadomosci.onet.pl/terrorystki-przeglosowaly-terrorystow-tak-zaczal-sie-w-rfn-krwawy-1977/p3vmr9w",
+   "opublikowano": "2027-01-01T11:15:39Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:15:39 GMT",
+   "streszczenie": "Dom wakacyjny nad Morzem Północnym, przełom 1976 i 1977 r. Najbardziej poszukiwani terroryści Niemiec Zachodnich spierają się nie o to, czy zabić federalnego prokuratora generalnego, ale jak szybko to zrobić. Mężczyźni chcą sami wybrać moment. Kobiety naciskają, by nie czekać, i to one wygrywają."
   },
   {
    "zrodlo": "Onet Wiadomości",
@@ -2170,134 +2151,74 @@
    "streszczenie": "Stołeczna straż pożarna podsumowała sylwestrową noc oraz poranek noworoczny. W Warszawie doszło do ponad 60 pożarów, w tym na terenie jednego z bazarów. Jedna osoba odniosła obrażenia po wybuchu biokominka w jednym z mieszkań na Bemowie."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Tragiczny wypadek pod Warszawą. Nie żyje 17-latka",
-   "url": "https://wiadomosci.onet.pl/warszawa/tragiczny-wypadek-w-dabrowce-samochod-dachowal-nie-zyje-17-letnia-pasazerka/h5de1w6",
-   "opublikowano": "2027-01-01T10:48:19Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:48:19 GMT",
-   "streszczenie": "W piątek nad ranem na terenie wsi Dąbrówka (woj. mazowieckie, powiat otwocki) doszło do tragicznego w skutkach wypadku. Samochód marki BMW kierowany przez 18-latka najpierw uderzył w ogrodzenie, a następnie dachował — informuje TVN Warszawa."
+   "tytul": "Jechałem pierwszą klasą Pendolino. Ewenement na polskiej kolei",
+   "url": "https://wydarzenia.interia.pl/transport-publiczny/news-jechalem-pierwsza-klasa-pendolino-ewenement-na-polskiej-kole,nId,23594549",
+   "opublikowano": "2027-01-01T14:11:54Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:11:54 GMT",
+   "streszczenie": "Brioszki, specjalne poduszki i chusteczki odświeżające to tylko wycinek atrakcji w pierwszej klasy Pendolino. Za tę przyjemność zapłaciłem mniej niż... za gorszy standard. A skoro już wsiadłem, opiszę państwu, co zastałem na pokładzie flagowego składu PKP Intercity."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Hakerzy zaatakowali największą sieć prywatnych szpitali w Wielkiej Brytanii",
-   "url": "https://wiadomosci.onet.pl/hakerzy-zaatakowali-najwieksza-siec-prywatnych-szpitali-w-wielkiej-brytanii/z76czyg",
-   "opublikowano": "2027-01-01T10:44:18Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:44:18 GMT",
-   "streszczenie": "Pacjenci i lekarze stracili dostęp do dokumentacji medycznej i systemu rezerwacji. Do ataku przyznaje się grupa przestępcza Wasp (ang. \"Osa\")."
+   "tytul": "Alert RCB na południu Polski. \"Możliwe przerwy w dostawie prądu\"",
+   "url": "https://wydarzenia.interia.pl/kraj/news-alert-rcb-na-poludniu-polski-mozliwe-przerwy-w-dostawie-prad,nId,23595127",
+   "opublikowano": "2027-01-01T13:40:50Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:40:50 GMT",
+   "streszczenie": "Rządowe Centrum Bezpieczeństwa wydało alert o zagrożeniu silnym wiatrem. \"Możliwe przerwy w dostawie prądu. Zachowaj ostrożność podczas aktywności na zewnątrz\" - czytamy w komunikacie. Ostrzeżenie rozesłano wśród mieszkańców południowych części Polski."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Eksplozja noworocznego ogniska we Francji. Jest wielu rannych [WIDEO]",
-   "url": "https://wiadomosci.onet.pl/swiat/eksplozja-podczas-sylwestra-we-francji-szesc-osob-w-stanie-krytycznym/rve1yc6",
-   "opublikowano": "2027-01-01T10:08:06Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:08:06 GMT",
-   "streszczenie": "23 osoby zostały ranne w wyniku eksplozji ogniska podczas obchodów Nowego Roku w Montataire na północy Francji. Sześć z nich trafiło do szpitali w stanie krytycznym, ale według lokalnych władz życie żadnej z tych osób nie jest zagrożone."
+   "tytul": "Wybuch w budynku wielorodzinnym. Pięć osób zostało rannych",
+   "url": "https://wydarzenia.interia.pl/wielkopolskie/news-wybuch-w-budynku-wielorodzinnym-piec-osob-zostalo-rannych,nId,23595122",
+   "opublikowano": "2027-01-01T12:52:26Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:52:26 GMT",
+   "streszczenie": "Pięć osób zostało rannych w pożarze, jaki wybuchł po eksplozji butli z gazem w Kaźmierzu w Wielkopolsce. Jak przekazał Interii mł. kpt. Piotr Zabiszak z PSP w Szamotułach, poszkodowani, wśród których jest ratownik Ochotniczej Straży Pożarnej, trafili z poparzeniami do szpitala. Konieczna była ewakuacja budynku wielorodzinnego, trwa dogaszanie."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wstrząsające nagranie z Charkowa. Uwagę zwraca zachowanie dziewczynki",
-   "url": "https://wiadomosci.onet.pl/swiat/dramatyczne-nagranie-z-charkowa-tak-dziewczynka-zareagowala-na-huk/1x8npxj",
-   "opublikowano": "2027-01-01T10:01:20Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:01:20 GMT",
-   "streszczenie": "Do sieci trafiło nagranie, które pokazuje, jakie piętno wojna w Ukrainie odciska na dzieciach. Dźwięk, który miał być elementem radosnego świętowania, wywołał u dziewczynki odruch obronny. A chodzi o serpentyny."
+   "tytul": "Moje proroctwo na 2027. To będzie ponury rok",
+   "url": "https://wydarzenia.interia.pl/felietony/news-moje-proroctwo-na-2027-to-bedzie-ponury-rok,nId,23594258",
+   "opublikowano": "2027-01-01T12:40:39Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:40:39 GMT",
+   "streszczenie": "W nowym roku spodziewam się przemocy prawnej, rozmaitych incydentów angażujących zmobilizowany po stronie obecnej władzy wymiar sprawiedliwości. Ten rząd nauczył się ją już stosować."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Tusk wygrywa, ale traci władzę. Dziennikarze Onetu kreślą scenariusze na 2027 r. [GŁOS REDAKCJI]",
-   "url": "https://wiadomosci.onet.pl/kraj/europa-moze-stac-sie-polityczna-beczka-prochu-dziennikarze-onetu-o-2027-r/2mefe5t",
-   "opublikowano": "2027-01-01T09:42:54Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:42:54 GMT",
-   "streszczenie": "— W 2027 r. Polska będzie mniej bezpiecznym krajem niż w roku mijającym — prognozuje Marcin Wyrwał. Wśród scenariuszy na najbliższe miesiące pojawiają się także paraliż polityczny po jesiennych wyborach parlamentarnych, a nawet konieczność ponownego pójścia do urn. Zagrożenia dla Polski mogą jednak nadejść nie tylko ze Wschodu. — Europa może stać się polityczną beczką prochu, którą łatwiej będzie Kremlowi manipulować — ostrzega Kamil Turecki. W najnowszym wydaniu \"Głosu redakcji\" kreślimy scenariusze na 2027 r."
+   "tytul": "Dyktafon AI miał ułatwiać życie. Hakerzy skradli zapisy tajnych rozmów",
+   "url": "https://wydarzenia.interia.pl/zagranica/news-dyktafon-ai-mial-ulatwiac-zycie-hakerzy-skradli-nagrania-taj,nId,23595102",
+   "opublikowano": "2027-01-01T12:25:07Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:25:07 GMT",
+   "streszczenie": "Producent dyktafonów z funkcjami AI, firma Plaud, poinformował o włamaniu hakerskim. W komunikacie rozesłanym wśród klientów spółka ogłosiła, że skradziono m.in. nagrania rozmów i ich transkrypcje. Jak podał Niebezpiecznik, wykradzione materiały zawierają m.in. tajemnice przedsiębiorstw czy informacje objęte tajemnicą lekarską i adwokacką."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Strategia szoku i trwogi zawiodła na Kubie. Trump ma już tylko dwa wyjścia",
-   "url": "https://wiadomosci.onet.pl/swiat/strategia-szoku-i-trwogi-zawiodla-na-kubie-trump-ma-juz-tylko-dwa-wyjscia/04evmct",
-   "opublikowano": "2027-01-01T09:25:42Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:25:42 GMT",
-   "streszczenie": "Prezydent USA chciał szybkich i radykalnych zmian, ale teraz — w obliczu oporu Hawany — stoi przed wyborem: ustąpić albo przeprowadzić kolejną serię ataków."
+   "tytul": "Tysiące naruszeń zawieszenia broni. Strony przerzucają się oskarżeniami",
+   "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-moskwa-i-kijow-przerzucaja-sie-oskarzeniami-stosuja-ten-sam,nId,23595108",
+   "opublikowano": "2027-01-01T12:14:20Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:14:20 GMT",
+   "streszczenie": "Noworoczne zawieszenie broni między Rosją a Ukrainą nie powstrzymało walk. Obie strony oskarżają się o łamanie ustaleń, podając tysiące przypadków naruszeń. Ukraiński sztab informuje o ofiarach cywilnych i rannych, a Moskwa zapewnia, że jej wojska przestrzegają rozejmu."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Choinka w Nowej Hucie stanęła w płomieniach. Straż mówi o możliwej przyczynie [ZDJĘCIA]",
-   "url": "https://wiadomosci.onet.pl/krakow/splonela-choinka-w-nowej-hucie-straz-mowi-o-mozliwej-przyczynie-zdjecia/bhtgbtk",
-   "opublikowano": "2027-01-01T09:23:40Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:23:40 GMT",
-   "streszczenie": "Noc sylwestrowa w Krakowie przyniosła pożar świątecznego drzewka ustawionego na Placu Centralnym imienia Ronalda Reagana w Nowej Hucie. Sytuacja została szybko opanowana. Drzewko prawdopodobnie zapaliło się od fajerwerków."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Nowa stawka świadczenia pielęgnacyjnego. Zmiany od 1 stycznia 2027 r.",
-   "url": "https://wiadomosci.onet.pl/kraj/wyplaca-3488-zl-od-1-stycznia-oto-komu-przysluguje-swiadczenie/ynmglyl",
-   "opublikowano": "2027-01-01T09:00:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:00:00 GMT",
-   "streszczenie": "Od stycznia 2027 r. opiekunowie osób z niepełnosprawnościami otrzymają wyższe świadczenie pielęgnacyjne. Wyjaśniamy, ile wyniesie nowa stawka dodatku i kto może się o niego ubiegać."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Policja podsumowała sylwestra. Tysiące interwencji w ostatnim dniu roku",
-   "url": "https://wiadomosci.onet.pl/kraj/sylwester-podsumowany-przez-policje-sluzby-pokazaly-statystyki/9tbjrk9",
-   "opublikowano": "2027-01-01T08:51:38Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:51:38 GMT",
-   "streszczenie": "Policjanci poinformowali, że w czasie sylwestra przeprowadzili niemal 18 tys. interwencji. W ostatnim dniu 2026 r. doszło do 46 wypadków na drogach, w których zginęło siedem osób. 159 osób zostało zatrzymanych po jeździe pod wpływem alkoholu."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Psychoterapeuta miał molestować nieletnie. Pilny apel policji",
-   "url": "https://wiadomosci.onet.pl/poznan/psychoterapeuta-z-wielkopolski-mial-molestowac-nieletnie-policja-szuka-pokrzywdzonych/qh9fhyd",
-   "opublikowano": "2027-01-01T08:45:35Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:45:35 GMT",
-   "streszczenie": "Psychoterapeuta z Wielkopolski, Maksym Sz., usłyszał zarzuty molestowania nieletnich. Policja podkreśla, że ofiar może być więcej i apeluje o zgłaszanie się do niej pokrzywdzonych kobiet."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Pożar w Małopolsce w noworoczny poranek. Płomienie objęły budynek suszarni",
-   "url": "https://wiadomosci.onet.pl/krakow/pozar-w-miejscowosci-dobrociesz-strazacy-gasza-budynek-kotlowni/ss74176",
-   "opublikowano": "2027-01-01T08:20:28Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:20:28 GMT",
-   "streszczenie": "W noworoczny poranek doszło do pożaru w budynku suszarni drewna w miejscowości Dobrociesz (woj. małopolskie). Na miejsce zostały wysłane cztery jednostki straży pożarnej. Ich działania wciąż trwają."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Karol Nawrocki zwycięzcą sondażu. W 2026 roku pokonał Igę Świątek i Jerzego Owsiaka",
-   "url": "https://wiadomosci.onet.pl/kraj/karol-nawrocki-zwyciezca-sondazu-w-2026-roku-pokonal-ige-swiatek-i-jerzego-owsiaka/ggrc0vb",
-   "opublikowano": "2027-01-01T08:15:06Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:15:06 GMT",
-   "streszczenie": "Karol Nawrocki jest człowiekiem roku 2026 w Polsce — wynika z sondażu United Surveys by IBRiS dla Wirtualnej Polski. Ciekawie prezentują się kolejne miejsca w rankingu."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Tragiczna noc sylwestrowa. Dwie osoby zginęły w płomieniach",
-   "url": "https://wiadomosci.onet.pl/slask/tragiczna-noc-sylwestrowa-dwie-osoby-zginely-w-pozarze-w-katowicach/vpkz2nv",
-   "opublikowano": "2027-01-01T07:35:57Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:35:57 GMT",
-   "streszczenie": "Dwie osoby zginęły w Katowicach wskutek pożaru w pustostanie w dzielnicy Józefowiec. Pożar wybuchł około północy, nieco ponad kilometr od miejsca zabawy noworocznej przy Spodku."
+   "tytul": "Iran podliczył rok wojny z USA. \"Waszyngton znalazł się w ślepym zaułku\"",
+   "url": "https://wydarzenia.interia.pl/bliski-wschod/news-iran-podliczyl-rok-wojny-z-usa-waszyngton-znalazl-sie-w-slep,nId,23595088",
+   "opublikowano": "2027-01-01T11:15:11Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:15:11 GMT",
+   "streszczenie": "Waszyngton znalazł się w ślepym zaułku w wojnie z Iranem i napotyka poważne przeszkody w kontynuowaniu konfrontacji zbrojnej - stwierdził rzecznik Korpusu Strażników Rewolucji Islamskiej generał Hossein Mohebbi. Prezydent Iranu dodał, że Iran jest w stanie \"totalnej wojny gospodarczej\", jest gotowy do jej kontynuowania, a groźby ze strony USA jedynie wzmocnią opór Teheranu."
   },
   {
    "zrodlo": "Interia Fakty",
@@ -2380,74 +2301,144 @@
    "streszczenie": "Dwie osoby zginęły w noc sylwestrową w Katowicach wskutek pożaru w dzielnicy Józefowiec. Pożar wybuchł około północy w pustostanie znajdującym się niespełna kilometr od miejsca dużej zabawy noworocznej przy Spodku."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "\"The New York Times\": Inkwizycja ruszyła po J.K. Rowling, w tle nowy serial",
-   "url": "https://wydarzenia.interia.pl/interia-blizej-swiata/news-the-new-york-times-inkwizycja-ruszyla-po-j-k-rowling-w-tle-n,nId,23594109",
-   "opublikowano": "2027-01-01T07:00:03Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:00:03 GMT",
-   "streszczenie": "Dla części fandomu Harry'ego Pottera jego stworzycielka - brytyjska autorka J.K. Rowling - stała się postacią równie mroczną co Lord Voldemort. Czy kontrowersje wywołane zarzutami o transfobię pisarki położą się cieniem na nowo powstałym serialu, którego premiera stała się wielkim świętem wielbicieli młodego czarodzieja na całym świecie?"
+   "tytul": "Nocne ataki Izraela w Strefie Gazy. Zginęło co najmniej 14 osób, w tym dzieci",
+   "url": "https://www.rp.pl/konflikty-zbrojne/art45706331-nocne-ataki-izraela-w-strefie-gazy-zginelo-co-najmniej-14-osob-w-tym-dzieci",
+   "opublikowano": "2027-01-01T14:09:09Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 15:09:09 +0100",
+   "streszczenie": "Co najmniej 14 osób, w tym dzieci, zginęło w nocy z czwartku na piątek w ataku izraelskiego wojska na cele na zarządzanym przez palestyński Hamas obszarze Strefy Gazy - przekazała agencja AP, powołując się na lokalny resort zdrowia."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "\"Financial Times\": Moje osobiste słowo roku 2027",
-   "url": "https://wydarzenia.interia.pl/interia-blizej-swiata/news-financial-times-moje-osobiste-slowo-roku-2027,nId,23593899",
-   "opublikowano": "2027-01-01T07:00:03Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:00:03 GMT",
-   "streszczenie": "Jak być szczęśliwym w czasach galopującego postępu technologicznego, który przyprawia o zawrót głowy? Publicystka \"Financial Times\" uważa, że jej \"słowo roku 2027\" może w tym wydatnie pomóc."
+   "tytul": "Religijność ukryta w niebanalnych metaforach",
+   "url": "https://www.rp.pl/plus-minus/art45702671-religijnosc-ukryta-w-niebanalnych-metaforach",
+   "opublikowano": "2027-01-01T14:00:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 15:00:00 +0100",
+   "streszczenie": "W 2027 r. Irlandczycy wracają na stadiony świata z trasą koncertową „The Greatest Show on Earth”. Możliwe jednak, że bardziej adekwatne byłoby określenie… „największe nabożeństwo na Ziemi”. Czy U2 jest najważniejszym chrześcijańskim zespołem w historii?"
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Katastrofa Viktora Orbána, Fidesz w rozsypce",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-katastrofa-viktora-orbana-fidesz-w-rozsypce,nId,23593487",
-   "opublikowano": "2027-01-01T07:00:02Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:00:02 GMT",
-   "streszczenie": "Węgierski Fidesz notuje najgorsze wyniki od 1997 r. Wyborcy masowo odchodzą od partii, ale Viktor Orbán zdaje się tym zupełnie nie przejmować. Jego zdaniem Fidesz jest na najlepszej drodze do zwycięstwa. Problem w tym, że wierzy w to chyba tylko on sam."
+   "tytul": "Od 1 stycznia wyższe stawki i nowe zasady pobierania opłaty miejscowej i uzdrowiskowej",
+   "url": "https://turystyka.rp.pl/hotele/art45706311-od-1-stycznia-wyzsze-stawki-i-nowe-zasady-pobierania-oplaty-miejscowej-i-uzdrowiskowej",
+   "opublikowano": "2027-01-01T13:38:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:38:00 +0100",
+   "streszczenie": "Od 1 stycznia 2027 r. obowiązują nowe zasady poboru opłaty miejscowej i uzdrowiskowej. Dotychczasowy system poboru opłat przez inkasentów został zastąpiony instytucją płatnika – przypomina resort finansów."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Brutalne zachowanie Rosjan wobec swoich żołnierzy. Ujawniają okoliczności",
-   "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-brutalne-zachowanie-rosjan-wobec-swoich-zolnierzy-ujawniaja,nId,23594915",
-   "opublikowano": "2027-01-01T06:54:07Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 06:54:07 GMT",
-   "streszczenie": "Rosjanie zabili dwóch swoich żołnierzy, którzy próbowali poddać się Ukrainie - poinformował ukraiński oficer Nazar Wojtenkow, powołując się na jednego z pojmanych. Według jego słów poborowi w rosyjskiej armii czują się jak \"mięso\". - Jeśli mimo wszystko zdecydują się zdezerterować, są niszczeni - powiedział ukraiński wojskowy."
+   "tytul": "Putin zapowiada zwycięstwo. Rosja zdobyła w 2026 r. obszar o wielkości dzielnicy Kijowa",
+   "url": "https://www.rp.pl/konflikty-zbrojne/art45706261-putin-zapowiada-zwyciestwo-rosja-zdobyla-w-2026-r-obszar-o-wielkosci-dzielnicy-kijowa",
+   "opublikowano": "2027-01-01T13:18:58Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:18:58 +0100",
+   "streszczenie": "W 2026 r. rosyjska armia powiększyła kontrolowany przez siebie obszar Ukrainy o niespełna 74 km². To mniej więcej tyle, ile zajmuje przeciętna dzielnica Kijowa. W tym samym czasie ponad 500 tys. rosyjskich żołnierzy zginęło lub zostało rannych – wynika z danych amerykańskiego Instytutu Badań nad Wojną (ISW)."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Dni ustawowo wolne od pracy w 2027 r. Można uzyskać nawet 16 dni odpoczynku",
-   "url": "https://wydarzenia.interia.pl/kraj/news-dni-ustawowo-wolne-od-pracy-w-2027-r-mozna-uzyskac-nawet-16,nId,23594935",
-   "opublikowano": "2027-01-01T06:43:10Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 06:43:10 GMT",
-   "streszczenie": "W 2027 roku czeka nas 14 dni ustawowo wolnych od pracy, z czego sześć w weekendy, za które odbieramy dzień wolny. Majówka będzie co prawda krótka, ale pod koniec roku nadarzy się okazja, by wykorzystując cztery lub osiem dni urlopu i uzyskać kolejno dziewięć oraz 16 dni wolnego."
+   "tytul": "Planowane jest przesłuchanie Leszka Czarneckiego ws. GetBack. Wiemy, w którym kraju się odbędzie",
+   "url": "https://www.rp.pl/przestepczosc/art45705431-planowane-jest-przesluchanie-leszka-czarneckiego-ws-getback-wiemy-w-ktorym-kraju-sie-odbedzie",
+   "opublikowano": "2027-01-01T13:08:50Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:08:50 +0100",
+   "streszczenie": "Nowatorski plan prokuratury, aby za granicą ogłosić Leszkowi Czarneckiemu zarzuty w sprawie GetBack, zaczyna się materializować. Wniosek trafił do sędziego śledczego w Monako – ustaliła „Rz”."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "USA wracają do przepisów z czasów zimnej wojny. Trump wydał rozkaz",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-usa-wracaja-do-przepisow-z-czasow-zimnej-wojny-trump-wydal-r,nId,23594919",
-   "opublikowano": "2027-01-01T05:56:05Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 05:56:05 GMT",
-   "streszczenie": "Donald Trump sięga po ustawę z czasów zimnej wojny, która przez dekady pozostawała praktycznie martwa. Prezydent nakazał służbom sprawdzić, czy osoby i organizacje powiązane z komunistyczną Kubą nie łamią amerykańskiego prawa. Decyzja wywołała już zarzuty."
+   "tytul": "Niemcy i Czesi zapłacili za polską drogę. Ma zaledwie 3,8 km i rozcina Worek Turoszowski",
+   "url": "https://www.rp.pl/transport/art45706241-niemcy-i-czesi-zaplacili-za-polska-droge-ma-zaledwie-3-8-km-i-rozcina-worek-turoszowski",
+   "opublikowano": "2027-01-01T12:51:51Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:51:51 +0100",
+   "streszczenie": "Na południowo-zachodnim krańcu Polski znajduje się droga, której budowę w dużej mierze sfinansowali nasi sąsiedzi. Niemcy przekazali na ten cel 13 mln euro, a Czesi kolejne 2,5 mln euro. Trasa ma tylko 3,8 km, a jej przygotowanie i budowa zajęły ponad dziewięć lat."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "\"Zagrywka dla Trumpa\". Zełenski ocenił strategię Putina w kluczowych dniach",
-   "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-zagrywka-dla-trumpa-zelenski-ocenil-strategie-putina-w-klucz,nId,23594917",
-   "opublikowano": "2027-01-01T05:32:06Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 05:32:06 GMT",
-   "streszczenie": "Dla Władimira Putina świąteczne zawieszenia broni nie są przygotowaniem do pokoju, lecz zagrywką, by nie zrazić do siebie prezydenta Donalda Trumpa i jego wysłannika Jareda Kushnera - ocenił Wołodymyr Zełenski w rozmowie z Anne Applebaum. Podczas noworocznego rozejmu Rosja uderzyła w ukraińskich cywilów. Zginęło dziecko."
+   "tytul": "Wyglądają jak brudny śnieg, miliardami wychodzą na powierzchnię. Pchły śnieżne skaczą na kilka cm",
+   "url": "https://www.rp.pl/nauka/art45705971-wygladaja-jak-brudny-snieg-miliardami-wychodza-na-powierzchnie-pchly-sniezne-skacza-na-kilka-cm",
+   "opublikowano": "2027-01-01T12:17:40Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:17:40 +0100",
+   "streszczenie": "Drobne czarne – a do tego poruszające się – plamy na śniegu to zjawisko, na które zimą można natknąć się m.in. w Karkonoszach. Chociaż widok ten może zdziwić niejednego turystę, to okazuje się, że w przyrodzie jest zjawiskiem zupełnie naturalnym. Mowa o skoczogonkach, nazywanych popularnie pchłami śnieżnymi."
+  },
+  {
+   "zrodlo": "Rzeczpospolita",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "„Godzilla” odcisnęła piętno na 2026 roku. Naukowcy ostrzegają w niepokojącym raporcie",
+   "url": "https://klimat.rp.pl/planeta/art45700741-godzilla-odcisnela-pietno-na-2026-roku-naukowcy-ostrzegaja-w-niepokojacym-raporcie",
+   "opublikowano": "2027-01-01T12:12:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 13:12:00 +0100",
+   "streszczenie": "W 2026 roku wiele regionów świata zostało dotkniętych powodziami, rozległymi pożarami i dotkliwymi suszami. Do nasilenia części tych zjawisk przyczyniło się wyjątkowo silne El Niño, określane przez naukowców mianem „Godzilli”. Badacze ostrzegają jednak przed jeszcze większym zagrożeniem."
+  },
+  {
+   "zrodlo": "Rzeczpospolita",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Chiński gigant nieruchomości upada. Sąd przypieczętował los spółki Evergrande",
+   "url": "https://www.rp.pl/rynek-nieruchomosci/art45706101-chinski-gigant-nieruchomosci-upada-sad-przypieczetowal-los-spolki-evergrande",
+   "opublikowano": "2027-01-01T11:54:34Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:54:34 +0100",
+   "streszczenie": "Sąd w Chinach formalnie ogłosił upadłość głównej spółki zależnej dawnego giganta rynku nieruchomości Evergrande – poinformowała w piątek agencja dpa. Upadek koncernu stał się jednym z symboli kryzysu w sektorze nieruchomości w drugiej co do wielkości gospodarce świata."
+  },
+  {
+   "zrodlo": "Rzeczpospolita",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Oko, które często mruga. W Miami państwo inwigilacyjne okazało się niekompletne",
+   "url": "https://www.rp.pl/plus-minus/art45700571-oko-ktore-czesto-mruga-w-miami-panstwo-inwigilacyjne-okazalo-sie-niekompletne",
+   "opublikowano": "2027-01-01T11:41:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:41:00 +0100",
+   "streszczenie": "Jeśli w zakresie zbierania danych policjanci będą polegali na komputerach, a następnie pozwolą maszynie podejmować za nich decyzje, działania wdrażając tylko wtedy, gdy każe im to zrobić jakiś alert, wówczas zaczną przegapiać rzeczy, które może zauważyć i zrobić tylko człowiek."
+  },
+  {
+   "zrodlo": "Rzeczpospolita",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Estera Flieger: Podczas koncertu noworocznego w Wiedniu wybrzmiały fałszywe nuty. Ale rosyjskiej kultury nie anulujemy",
+   "url": "https://www.rp.pl/opinie-polityczno-spoleczne/art45704321-estera-flieger-podczas-koncertu-noworocznego-w-wiedniu-wybrzmialy-falszywe-nuty-ale-rosyjskiej-kultury-nie-anulujemy",
+   "opublikowano": "2027-01-01T11:39:08Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:39:08 +0100",
+   "streszczenie": "Rosyjski dyrygent, który w 2022 r. zadeklarował, że nie opowie się po żadnej ze stron, poprowadził noworoczny koncert. Kiedy filharmonicy wiedeńscy mówią, że „muzyka nas łączy”, niestety fałszują."
+  },
+  {
+   "zrodlo": "Rzeczpospolita",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Urodzeni od 2009 roku nie kupią papierosów nawet jako dorośli. Przełomowe zmiany w Wielkiej Brytanii",
+   "url": "https://www.rp.pl/prawo-na-swiecie/art45706021-urodzeni-od-2009-roku-nie-kupia-papierosow-nawet-jako-dorosli-przelomowe-zmiany-w-wielkiej-brytanii",
+   "opublikowano": "2027-01-01T11:26:55Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:26:55 +0100",
+   "streszczenie": "Od 1 stycznia w Wielkiej Brytanii nie można sprzedawać wyrobów tytoniowych osobom urodzonym 1 stycznia 2009 roku lub później. Kraj jako pierwszy w Europie wprowadził w życie przepisy, które mają uniemożliwić kolejnym pokoleniom legalny zakup papierosów."
+  },
+  {
+   "zrodlo": "Rzeczpospolita",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Ważne zmiany nie tylko dla podatników. Te przepisy weszły w życie 1 stycznia",
+   "url": "https://www.rp.pl/prawo-w-polsce/art45704711-wazne-zmiany-nie-tylko-dla-podatnikow-te-przepisy-weszly-w-zycie-1-stycznia",
+   "opublikowano": "2027-01-01T11:15:47Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:15:47 +0100",
+   "streszczenie": "Jak zawsze najwięcej nowości w podatkach, ale obowiązujące od 1 stycznia rygory i ułatwienia zainteresują też małżonków, ubezpieczonych, pracodawców, spółdzielców czy prowadzących biznes. Oto zestawienie najważniejszych zmian w prawie."
+  },
+  {
+   "zrodlo": "Rzeczpospolita",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Po 48 latach ONZ wycofuje żołnierzy z Libanu. Wśród nich są Polacy",
+   "url": "https://www.rp.pl/konflikty-zbrojne/art45705991-po-48-latach-onz-wycofuje-zolnierzy-z-libanu-wsrod-nich-sa-polacy",
+   "opublikowano": "2027-01-01T11:14:10Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:14:10 +0100",
+   "streszczenie": "Siły pokojowe ONZ w Libanie (UNIFIL), w których służą m.in. polscy żołnierze, w piątek rozpoczną wycofywanie się z tego kraju. Choć blisko pół wieku obecności misji nie przyniosło trwałego pokoju, jej zakończenie rodzi obawy o dalszą destabilizację sytuacji na izraelsko-libańskim pograniczu."
   },
   {
    "zrodlo": "Rzeczpospolita",
@@ -2458,296 +2449,6 @@
    "opublikowano": "2027-01-01T11:00:00Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 12:00:00 +0100",
    "streszczenie": "Cyberzagrożenia to specyficzny rodzaj ryzyka: bardzo dobrze rozpoznany na poziomie korporacyjnym (mikro), ale wciąż niedostatecznie zrozumiany na poziomie całej gospodarki (makro)."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Człowiek roku 2026 r. wybrany. Nawrocki z ogromną przewagą nad Tuskiem, Świątek i Owsiakiem",
-   "url": "https://www.rp.pl/spoleczenstwo/art45705681-czlowiek-roku-2026-r-wybrany-nawrocki-z-ogromna-przewaga-nad-tuskiem-swiatek-i-owsiakiem",
-   "opublikowano": "2027-01-01T10:58:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 11:58:00 +0100",
-   "streszczenie": "Karola Nawrockiego za człowieka roku 2026 w Polsce uznało 20,2 proc. uczestników sondażu United Surveys dla Wirtualnej Polski. Na kolejnych miejscach znaleźli się Iga Świątek i Jerzy Owsiak. Blisko co piąty respondent nie potrafił wskazać żadnej osoby."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "„Nie pierwszy raz stoimy u progu apokalipsy”. W 2013 r. miał ją wywołać Polak, Michał Zalewski",
-   "url": "https://www.rp.pl/plus-minus/art45674991-nie-pierwszy-raz-stoimy-u-progu-apokalipsy-w-2013-r-mial-ja-wywolac-polak-michal-zalewski",
-   "opublikowano": "2027-01-01T10:41:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 11:41:00 +0100",
-   "streszczenie": "Pogodziłem się z tym, że moje dane są gdzieś dostępne. Nawet gdyby ktoś poznał historię moich recept – trudno. Żartuję, że jak ktoś chce mi ukraść dane, to może po prostu zadzwonić, będzie szybciej. Rozmowa z Adamem Haertle, specjalistą ds. bezpieczeństwa informatycznego."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ukraińscy komandosi w Sudanie. „WSJ”: pomagali rebeliantom oskarżanym o ludobójstwo",
-   "url": "https://www.rp.pl/konflikty-zbrojne/art45705891-ukrainscy-komandosi-w-sudanie-wsj-pomagali-rebeliantom-oskarzanym-o-ludobojstwo",
-   "opublikowano": "2027-01-01T10:34:23Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 11:34:23 +0100",
-   "streszczenie": "Ukraińskie siły specjalne wspierały oskarżane o ludobójstwo sudańskie paramilitarne Siły Szybkiego Wsparcia (RSF), odgrywając kluczową rolę w zdobyciu przez nie w październiku 2025 r. miasta El-Faszir — wynika ze śledztwa dziennikarskiego przeprowadzonego przez „Wall Street Journal”."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Wybuch podczas sylwestrowego spotkania we Francji. Ranne 23 osoby, sześć ciężko",
-   "url": "https://www.rp.pl/wypadki/art45705921-wybuch-podczas-sylwestrowego-spotkania-we-francji-ranne-23-osoby-szesc-ciezko",
-   "opublikowano": "2027-01-01T10:29:22Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 11:29:22 +0100",
-   "streszczenie": "W Montataire na północy Francji doszło do eksplozji, podczas sylwestrowego spotkania. Według wstępnego bilansu ranne zostały 23 osoby, w tym sześć ciężko. Siła wybuchu wybiła okna w pobliskich budynkach."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Wyciek danych klientów hoteli Accor. Oszuści już wykorzystują je do wyłudzania pieniędzy",
-   "url": "https://www.rp.pl/bezpieczenstwo/art45705911-wyciek-danych-klientow-hoteli-accor-oszusci-juz-wykorzystuja-je-do-wyludzania-pieniedzy",
-   "opublikowano": "2027-01-01T10:28:56Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 11:28:56 +0100",
-   "streszczenie": "Goście hoteli należących do grupy Accor padli ofiarą kradzieży danych. Wśród przejętych informacji znalazły się szczegóły rezerwacji, dane kontaktowe i zamaskowane numery kart płatniczych. Cyberprzestępcy wykorzystują już te informacje do wysyłania Polakom fałszywych wiadomości z żądaniem potwierdzenia noclegu i wnoszenia dodatkowych opłat."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ernest Pytlarczyk, główny ekonomista Banku Pekao: Kryzys fiskalny nam nie grozi",
-   "url": "https://www.rp.pl/banki/art45673611-ernest-pytlarczyk-glowny-ekonomista-banku-pekao-kryzys-fiskalny-nam-nie-grozi",
-   "opublikowano": "2027-01-01T10:04:04Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 11:04:04 +0100",
-   "streszczenie": "- Największy deficyt budżetowy prawdopodobnie mamy za sobą - mówi Ernest Pytlarczyk. Główny ekonomista Banku Pekao w rozmowie z „Rzeczpospolitą” prognozuje, że w 2027 r. za euro zapłacimy 4,60–4,70 zł, a RPP może podnieść stopy już w pierwszym kwartale."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Lawina zasypała wioskę w Kaszmirze. Ratownicy znaleźli ciała 31 mieszkańców",
-   "url": "https://www.rp.pl/kleski-zywiolowe/art45705851-lawina-zasypala-wioske-w-kaszmirze-ratownicy-znalezli-ciala-31-mieszkancow",
-   "opublikowano": "2027-01-01T09:47:50Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:47:50 +0100",
-   "streszczenie": "Ratownicy, którzy po wielogodzinnym przedzieraniu się przez śnieg dotarli do zasypanej lawiną wioski Gund Gul Sheikh w indyjskim Kaszmirze, znaleźli dotąd ciała 31 mieszkańców - podała w piątek agencja AP."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Sylwester TV Republika w Janowie Lubelskim. Występ głównej gwiazdy podzielił internautów",
-   "url": "https://www.rp.pl/telewizja/art45705811-sylwester-tv-republika-w-janowie-lubelskim-wystep-glownej-gwiazdy-podzielil-internautow",
-   "opublikowano": "2027-01-01T09:42:23Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:42:23 +0100",
-   "streszczenie": "Na sylwestrze Telewizji Republika w Janowie Lubelskim wystąpił brytyjski piosenkarz Limahl. Obecność gwiazdy muzyki pop lat 80. wywołała skrajne opinie wśród widzów i internautów. Część osób była zachwycona występem, a inne wyrażały swoje niezadowolenie."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Jacek Dubois: Żebyśmy odzyskali szacunek do instytucji państwa",
-   "url": "https://www.rp.pl/rzecz-o-prawie/art45691901-jacek-dubois-zebysmy-odzyskali-szacunek-do-instytucji-panstwa",
-   "opublikowano": "2027-01-01T09:33:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:33:00 +0100",
-   "streszczenie": "Życzę nam wszystkim, żebyśmy jako społeczeństwo dojrzali na tyle, by mowa nienawiści stała się czymś nieakceptowalnym społecznie, a w konsekwencji nieopłacalnym politycznie."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ukrainiec i Białorusin wydaleni z Polski w ostatnim dniu 2026 r. Dostali zakazy wjazdu",
-   "url": "https://www.rp.pl/przestepczosc/art45705821-ukrainiec-i-bialorusin-wydaleni-z-polski-w-ostatnim-dniu-2026-r-dostali-zakazy-wjazdu",
-   "opublikowano": "2027-01-01T09:22:41Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:22:41 +0100",
-   "streszczenie": "Dwóch cudzoziemców zostało przymusowo doprowadzonych do granicy przez funkcjonariuszy Nadbużańskiego Oddziału Straży Granicznej. 37-letni obywatel Ukrainy prowadził samochód, mając ponad 2 promile alkoholu. 36-letni Białorusin próbował natomiast ominąć zakaz wjazdu, posługując się zmienionymi danymi osobowymi."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Nie żyje Marcin „Różal” Różalski. Były mistrz KSW miał 48 lat",
-   "url": "https://sport.rp.pl/sporty-walki/art45705791-nie-zyje-marcin-rozal-rozalski-byly-mistrz-ksw-mial-48-lat",
-   "opublikowano": "2027-01-01T09:08:38Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:08:38 +0100",
-   "streszczenie": "Marcin Różalski przez lata należał do najbardziej rozpoznawalnych zawodników polskich sportów walki. Informację o jego śmierci potwierdziła Prokuratura Okręgowa w Płocku."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Robert Gwiazdowski: Wymiar sprawiedliwości zrujnowano w Polsce do reszty",
-   "url": "https://www.rp.pl/publicystyka/art45703991-robert-gwiazdowski-wymiar-sprawiedliwosci-zrujnowano-w-polsce-do-reszty",
-   "opublikowano": "2027-01-01T09:03:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:03:00 +0100",
-   "streszczenie": "Wybitni dziennikarze wypowiedzieli się na Twitterze (obecnie platforma X) o tym, czyje teksty o TK „Rzeczpospolita” może drukować, a czyje nie. Niektórzy mnie też chętnie umieściliby na takiej liście proskrypcyjnej, więc szybko coś napiszę."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Zmiany w obowiązkowym wyposażeniu auta od 2027 r. Jest dokładna data",
-   "url": "https://www.rp.pl/prawo-drogowe/art45705651-zmiany-w-obowiazkowym-wyposazeniu-auta-od-2027-r-jest-dokladna-data",
-   "opublikowano": "2027-01-01T08:58:07Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:58:07 +0100",
-   "streszczenie": "Apteczka samochodowa już wkrótce stanie się obowiązkowym elementem wyposażenia części aut osobowych w Polsce. Obecnie trwają prace nad projektem nowelizacji przepisów. Ministerstwo Infrastruktury podało już datę wprowadzenia zmian."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Oto politycy, od których będzie zależało, kto będzie rządził w 2027 roku",
-   "url": "https://www.rp.pl/polityka/art45693271-oto-politycy-od-ktorych-bedzie-zalezalo-kto-bedzie-rzadzil-w-2027-roku",
-   "opublikowano": "2027-01-01T08:58:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:58:00 +0100",
-   "streszczenie": "Mijający rok pokazał, że to Pałac Prezydencki stał się głównym konkurentem koalicji rządzącej pod przewodnictwem Donalda Tuska. PiS przestało być hegemonem na prawicy, a ugrupowania prawicowe mogą okazać się zbyt skonfliktowane, by wspólnie sprawować władzę pod patronatem Karola Nawrockiego."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Uderzył w ogrodzenie i dachował. Zginęła 17-letnia pasażerka",
-   "url": "https://tvn24.pl/tvnwarszawa/okolice/dabrowka-samochod-uderzyl-w-ogrodzenie-i-dachowal-zginela-17-letnia-pasazerka-st9413123",
-   "opublikowano": "2027-01-01T10:04:31Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 10:04:31 GMT",
-   "streszczenie": "Tragiczny wypadek w powiecie otwockim. W noworoczny poranek zginęła 17-letnia pasażerka BMW. Prowadzony przez 18-letniego kierowcę pojazd dachował."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Wybuch w mieszkaniu, spalone pawilony. Strażacy podsumowali sylwestrową noc",
-   "url": "https://tvn24.pl/tvnwarszawa/praga-poludnie/warszawa-wybuch-w-mieszkaniu-spalone-pawilony-strazacy-podsumowali-sylwestrowa-noc-st9413008",
-   "opublikowano": "2027-01-01T09:55:57Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:55:57 GMT",
-   "streszczenie": "W sylwestrową noc w Warszawie doszło do ponad 60 pożarów. Jedna osoba została ranna w wyniku wybuchu paliwa do biokominka. Na Pradze-Południe spłonęły pawilony handlowe, na Białołęce pożar śmietników doprowadził do zniszczenia elewacji marketu."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Więcej mandatów za wjazd do Strefy Czystego Transportu",
-   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-wiecej-mandatow-za-wjazd-do-strefy-czystego-transportu-st9412198",
-   "opublikowano": "2027-01-01T08:17:22Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:17:22 GMT",
-   "streszczenie": "W 2026 roku straż miejska przyłapała 166 kierowców łamiących zakaz wjazdu do Strefy Czystego Transportu. Ponad 60 z nich zostało ukaranych mandatami. Niewykluczone, że bilans ten jeszcze wzrośnie, gdy zakończą się wszystkie postępowania o wykroczenie."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Uciekał, był pijany, nie ma prawa jazdy. 48 godzin i wyrok",
-   "url": "https://tvn24.pl/tvnwarszawa/okolice/nowy-dwor-mazowiecki-jechal-pijany-i-bez-uprawnien-jest-wyrok-st9412755",
-   "opublikowano": "2026-12-31T18:39:23Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 18:39:23 GMT",
-   "streszczenie": "Wyrok w sprawie 23-latka zapadł w ciągu 48 godzin od zatrzymania."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Tysiące karty SIM na fikcyjne dane i zarzut oszustwa",
-   "url": "https://tvn24.pl/tvnwarszawa/okolice/garwolin-oszustwo-z-rejestracja-kart-sim-na-fikcyjne-dane-st9412733",
-   "opublikowano": "2026-12-31T16:59:52Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 16:59:52 GMT",
-   "streszczenie": "Wykorzystywał nieistniejące numery PESEL."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Podczas spaceru zauważył karton. W środku były szczenięta",
-   "url": "https://tvn24.pl/tvnwarszawa/wawer/warszawa-podczas-spaceru-zauwazyl-karton-w-srodku-byly-porzucone-szczenieta-st9412672",
-   "opublikowano": "2026-12-31T15:36:10Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 15:36:10 GMT",
-   "streszczenie": "Młode psy trafiły do schroniska na Paluchu."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Ścigali się w upalny dzień, dwóch kolarzy zmarło. Śledczy prześwietlili organizację zawodów",
-   "url": "https://tvn24.pl/tvnwarszawa/okolice/marki-scigali-sie-w-upalny-dzien-dwoch-kolarzy-zmarlo-sledczy-przeswietlili-organizacje-zawodow-st9412429",
-   "opublikowano": "2026-12-31T14:54:37Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 14:54:37 GMT",
-   "streszczenie": "Prokuratura umorzyła dochodzenie dotyczące organizacji czerwcowego maratonu kolarskiego w podwarszawskich Markach. W trakcie zawodów zmarło dwóch kolarzy. Według śledczych, nie doszło do narażenia pozostałych uczestników zawodów na niebezpieczeństwo utraty życia lub zdrowia. Śmierć dwóch mężczyzn wyjaśniana jest w ramach odrębnych śledztw."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Zderzenie auta z dzikiem. Kierowca ranny, zwierzę nie przeżyło",
-   "url": "https://tvn24.pl/tvnwarszawa/wawer/warszawa-zderzenie-z-dzikiem-w-wawrze-kierowca-ranny-st9412307",
-   "opublikowano": "2026-12-31T14:29:39Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 14:29:39 GMT",
-   "streszczenie": "Zwierzę nie przeżyło wypadku."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Stracił panowanie nad autem, zjechał do rowu, dachował. Kierowca nie żyje",
-   "url": "https://tvn24.pl/tvnwarszawa/okolice/szydlowiec-stracil-panowanie-nad-pojazdem-zjechal-do-rowu-i-dachowal-kierowca-nie-zyje-st9412560",
-   "opublikowano": "2026-12-31T14:20:11Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 14:20:11 GMT",
-   "streszczenie": "Na miejscu lądował śmigłowiec LPR."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Dokonał Rzezi Pragi, został świętym. Jest reakcja radnych z Warszawy",
-   "url": "https://tvn24.pl/tvnwarszawa/praga-polnoc/dokonal-rzezi-pragi-suworow-zostal-swietym-st9412232",
-   "opublikowano": "2026-12-31T14:01:58Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 14:01:58 GMT",
-   "streszczenie": "Radni Pragi Północ jednomyślnie krytykują uznanie za świętego przez rosyjską cerkiew prawosławną Aleksandra Suworowa, odpowiedzialnego za Rzeź Pragi. Dzieli ich natomiast wizja upamiętnienia ofiar tego zdarzenia - jedni chcą pomnika, drudzy łąki lub skweru."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Sensacyjny zakup muzeum. Jedyne kolorowe zdjęcia z Powstania Warszawskiego",
-   "url": "https://tvn24.pl/tvnwarszawa/wola/warszawa-zdjecia-z-powstania-warszawskiego-w-kolorze-st9412163",
-   "opublikowano": "2026-12-31T12:14:13Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 12:14:13 GMT",
-   "streszczenie": "Muzeum Powstania Warszawskiego kupiło 21 barwnych odbitek wykonanych w 1944 roku przez niemieckiego żołnierza. - To jedyne oryginalnie kolorowe zdjęcia z Powstania Warszawskiego, które byliśmy w stanie zidentyfikować - poinformował dyrektor muzeum. W maju przyszłego roku opracowane fotografie trafią na wystawę."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Zbierają pozwolenia na użytkowanie nowych stacji metra. Jest termin otwarcia",
-   "url": "https://tvn24.pl/tvnwarszawa/bemowo/warszawa-zbieraja-pozwolenia-na-uzytkowanie-nowych-stacji-metra-jest-termin-otwarcia-st9411985",
-   "opublikowano": "2026-12-31T11:43:54Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 11:43:54 GMT",
-   "streszczenie": "Na ostatnim odcinku drugiej linii metra na Bemowie trwają odbiory i kontrole nadzoru budowlanego. \"Jeśli wszystko pójdzie zgodnie z planem, pod koniec stycznia pojedziemy już metrem do stacji Karolin\" - poinformował prezydent Warszawy Rafał Trzaskowski."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Udawali, że dzwonią z banku. Mieszkaniec Otwocka stracił 440 tysięcy",
-   "url": "https://tvn24.pl/tvnwarszawa/okolice/warszawa-udawali-ze-dzwonia-z-banku-mieszkaniec-otwocka-stracil-440-tysiecy-st9411838",
-   "opublikowano": "2026-12-31T10:30:23Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 10:30:23 GMT",
-   "streszczenie": "Para z Warszawy miała podszywać się pod pracowników banku, by wyłudzać pieniądze. Śledczy trafili na jej trop poprzez sprawę mieszkańca Otwocka, który stracił 440 tysięcy złotych. Ich zdaniem, ofiarami oszustwa padło co najmniej osiem osób, a szkody mogą sięgać łącznie dwóch milionów złotych."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Pijany kierowca uderzył w drzewo. Twierdził, że nie prowadził auta",
-   "url": "https://tvn24.pl/tvnwarszawa/bialoleka/warszawa-pijany-kierowca-uderzyl-w-drzewo-twierdzil-ze-nie-prowadzil-auta-st9411734",
-   "opublikowano": "2026-12-31T09:47:13Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 09:47:13 GMT",
-   "streszczenie": "W drugi dzień świąt Bożego Narodzenia nietrzeźwy kierowca wjechał w drzewo na warszawskiej Białołęce. Później próbował przekonać policjantów, że to nie on prowadził auto. Został zatrzymany i usłyszał zarzut. Grozi mu deportacja."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "\"Najstraszniejsza noc w roku\". Specjalny patrol będzie pomagał zwierzętom",
-   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-w-sylwestra-specjalny-patrol-bedzie-pomagal-wystraszonym-zwierzetom-st9411624",
-   "opublikowano": "2026-12-31T07:57:34Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 07:57:34 GMT",
-   "streszczenie": "W sylwestrową noc wolontariusze patroli Animalsów będą pomagać wystraszonym przez fajerwerki i petardy zwierzętom. Pojawią się między innymi na ulicach Warszawy i Trójmiasta. Głośna zabawa ludzi dla psów, kotów czy ptaków może oznaczać wielogodzinny stres i zagrożenie życia."
   },
   {
    "zrodlo": "RMF24 Warszawa",
@@ -2903,6 +2604,16 @@
    "zrodlo": "Gazeta Stołeczna",
    "kategoria": "NEWS",
    "region": "warsaw",
+   "tytul": "Protest pod TK potrwa aż do 30 listopada 2027 r. Dlaczego warszawski ratusz się na to zgodził?",
+   "url": "https://warszawa.wyborcza.pl/warszawa/7,54420,33200718,protest-pod-tk-potrwa-az-do-30-listopada-2027-r-dlaczego-warszawski.html",
+   "opublikowano": "2027-01-01T12:45:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 12:45:00 GMT",
+   "streszczenie": "Najpierw była scena Telewizji Republika, później namiot sanitarny, a teraz doszedł jeszcze namiot imprezowy. Choć uczestników protestu przed Trybunałem Konstytucyjnym ubywa, miasteczko na środku Al. Szucha się rozrasta. I może zostać tam niemal do końca 2027 roku."
+  },
+  {
+   "zrodlo": "Gazeta Stołeczna",
+   "kategoria": "NEWS",
+   "region": "warsaw",
    "tytul": "Małe, a cieszy. Lista życzeń dla Warszawy na 2027 rok, które mogą bardzo ułatwić nam życie w mieście",
    "url": "https://warszawa.wyborcza.pl/warszawa/7,54420,33196771,czego-zyczymy-warszawie-i-jednoczesnie-sobie-w-nowym-2027-roku.html",
    "opublikowano": "2027-01-01T09:19:00Z",
@@ -3038,16 +2749,6 @@
    "opublikowano": "2026-12-30T12:41:00Z",
    "opublikowano_surowe": "Wed, 30 Dec 2026 12:41:00 GMT",
    "streszczenie": "Drogowcy podsumowują inwestycje na trasach krajowych i zapowiadają oddanie 226 km w 2027 roku. Przybywa jednak odcinków, które wywołują protesty i gdzie przeciąga się wydawanie pozwoleń. Utknęły przygotowania do budowy m.in. drogi S11 koło Poznania i S12 koło Radomia."
-  },
-  {
-   "zrodlo": "Gazeta Stołeczna",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Rowerowa niespodzianka w środku zimy w Warszawie. Wreszcie zmiany po prawej stronie Wisły!",
-   "url": "https://warszawa.wyborcza.pl/warszawa/7,54420,33197564,rowerowa-niespodzianka-w-srodku-zimy-od-warszawskich-drogowcow.html",
-   "opublikowano": "2026-12-30T10:14:00Z",
-   "opublikowano_surowe": "Wed, 30 Dec 2026 10:14:00 GMT",
-   "streszczenie": "Entuzjastyczne reakcje wśród warszawskich rowerzystów wywołała informacja Zarządu Dróg Miejskich, który ogłosił przetarg na budowę nowego szlaku w Alei Waszyngtona. Będzie jednym z najszerszych w Warszawie. Gdzie jeszcze pojedziemy wygodniej na dwóch kółkach w 2027 r.?"
   },
   {
    "zrodlo": "TechCrunch",
@@ -3203,6 +2904,16 @@
    "zrodlo": "The Verge",
    "kategoria": "Tech",
    "region": "world",
+   "tytul": "What to expect at CES 2027",
+   "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+   "opublikowano": "2027-01-01T13:25:37Z",
+   "opublikowano_surowe": "2027-01-01T08:25:37-05:00",
+   "streszczenie": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]"
+  },
+  {
+   "zrodlo": "The Verge",
+   "kategoria": "Tech",
+   "region": "world",
    "tytul": "2026’s biggest power play",
    "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
    "opublikowano": "2026-12-31T22:50:12Z",
@@ -3243,6 +2954,16 @@
    "zrodlo": "The Verge",
    "kategoria": "Tech",
    "region": "world",
+   "tytul": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+   "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+   "opublikowano": "2026-12-30T17:29:23Z",
+   "opublikowano_surowe": "2026-12-30T12:29:23-05:00",
+   "streszczenie": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]"
+  },
+  {
+   "zrodlo": "The Verge",
+   "kategoria": "Tech",
+   "region": "world",
    "tytul": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
    "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
    "opublikowano": "2026-12-30T17:04:09Z",
@@ -3263,16 +2984,6 @@
    "zrodlo": "The Verge",
    "kategoria": "Tech",
    "region": "world",
-   "tytul": "Google’s Gemini AI code breach is being investigated by the FBI",
-   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-   "opublikowano": "2026-12-30T14:28:47Z",
-   "opublikowano_surowe": "2026-12-30T09:28:47-05:00",
-   "streszczenie": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]"
-  },
-  {
-   "zrodlo": "The Verge",
-   "kategoria": "Tech",
-   "region": "world",
    "tytul": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
    "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
    "opublikowano": "2026-12-29T00:55:27Z",
@@ -3283,21 +2994,11 @@
    "zrodlo": "The Verge",
    "kategoria": "Tech",
    "region": "world",
-   "tytul": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-   "opublikowano": "2026-12-28T19:59:20Z",
-   "opublikowano_surowe": "2026-12-28T14:59:20-05:00",
-   "streszczenie": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]"
-  },
-  {
-   "zrodlo": "The Verge",
-   "kategoria": "Tech",
-   "region": "world",
-   "tytul": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-   "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-   "opublikowano": "2026-12-23T22:52:10Z",
-   "opublikowano_surowe": "2026-12-23T17:52:10-05:00",
-   "streszczenie": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I struck by how much some of the […]"
+   "tytul": "Meet the new tech laws of 2027",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "opublikowano": "2026-12-23T22:19:03Z",
+   "opublikowano_surowe": "2026-12-23T17:19:03-05:00",
+   "streszczenie": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]"
   },
   {
    "zrodlo": "BBC Technology",
@@ -3903,6 +3604,16 @@
    "zrodlo": "CyberDefence24",
    "kategoria": "Tech",
    "region": "poland",
+   "tytul": "Korzystasz z dyktafonu AI od Plaud? Wykradziono tajemnice lekarskie, próbki głosu i inne wrażliwe dane",
+   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/korzystasz-z-dyktafonu-ai-od-plaud-wykradziono-tajemnice-lekarskie-probki-glosu-i-inne-wrazliwe-dane",
+   "opublikowano": "2027-01-01T13:43:23Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 14:43:23 +0100",
+   "streszczenie": "Tajemnice lekarskie, dane osobowe, próbki głosu i znacznie więcej wrażliwych informacji – to wszystko zostało wykradzione z chmury AWS należącej do producenta dyktafonów AI. Narzędzia Plaud służą do np. robienia notatek podczas spotkań."
+  },
+  {
+   "zrodlo": "CyberDefence24",
+   "kategoria": "Tech",
+   "region": "poland",
    "tytul": "Niemiecka policja szuka 23-letniej Rosjanki. Pomagała grupie atakującej Polskę",
    "url": "https://cyberdefence24.pl/armia-i-sluzby/niemiecka-policja-szuka-23-letniej-rosjanki-pomagala-grupie-atakujacej-polske",
    "opublikowano": "2027-01-01T10:37:23Z",
@@ -4040,16 +3751,6 @@
    "streszczenie": "W wyniku cyberataku na platformę randkową dla dorosłych mogło dojść do wycieku wrażliwych danych na temat użytkowników. Mowa o np. orientacji seksualnej oraz hasłach."
   },
   {
-   "zrodlo": "CyberDefence24",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Dezinformacja w 2026 roku: podzielić społeczeństwo, zdestabilizować kraj",
-   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/dezinformacja/dezinformacja-w-2026-roku-podzielic-spoleczenstwo-zdestabilizowac-kraj",
-   "opublikowano": "2026-12-31T08:08:46Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 09:08:46 +0100",
-   "streszczenie": "Dezinformacja nie tylko ma wprowadzać w błąd, ale też ma osłabiać zaufanie do państwa, instytucji publicznych oraz pogłębiać podziały społeczne – stwierdziło Centrum Walki z Dezinformacją. W podsumowaniu roku 2026 organ wskazał, że autorzy przekazów uczynili ze sztucznej inteligencji, strachu i niepewności podstawowe narzędzia mających wpływ na skalę fałszywych narracji."
-  },
-  {
    "zrodlo": "Dental Tribune",
    "kategoria": "Stomatologia",
    "region": "world",
@@ -4148,6 +3849,156 @@
    "opublikowano": "2026-12-21T11:48:49Z",
    "opublikowano_surowe": "Mon, 21 Dec 2026 11:48:49 +0000",
    "streszczenie": "Richard Ollive presents a guide to putting together your retirement plan as a private dentist, including incorporating previous NHS employment. Moving from NHS dentistry to private practice can offer more control over both your working life and earning potential. But it also means thinking differently about how you save for retirement. For many dentists, the…"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Czym jest „uśmiech prosecco”? Wino szkodliwe dla szkliwa",
+   "url": "https://dentonet.pl/asysta/czym-jest-usmiech-prosecco/",
+   "opublikowano": "2026-12-31T06:10:19Z",
+   "opublikowano_surowe": "Thu, 31 Dec 2026 06:10:19 +0000",
+   "streszczenie": "Sylwester wiąże się nierozerwalnie z toastem za pomyślność w nowym roku, który wznosimy o północy najczęściej lampką szampana lub innego wina musującego. Przy tej okazji warto wspomnieć o zależności pomiędzy zdrowiem jamy ustnej a spożywaniem prosecco – pochodzącego z północnych Włoch orzeźwiającego wina musującego lub lekko musującego (frizzante). Prosecco to biały lub różowy napój chętnie […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Szczęśliwego nowego roku życzy redakcja Dentonetu!",
+   "url": "https://dentonet.pl/pozostale/szczesliwego-nowego-roku-zyczy-redakcja-dentonetu/",
+   "opublikowano": "2026-12-31T06:03:27Z",
+   "opublikowano_surowe": "Thu, 31 Dec 2026 06:03:27 +0000",
+   "streszczenie": "Drodzy Czytelnicy! U progu nowego roku życzymy Wam przede wszystkim zdrowia, pomyślności i nieustającej energii do realizowania planów – zarówno tych zawodowych, jak i osobistych. Niech nadchodzące miesiące przyniosą wiele inspirujących wyzwań, satysfakcję z codziennej pracy, odwagę do podejmowania nowych inicjatyw i sukcesy, które będą powodem do dumy. Życzymy Wam także życzliwych ludzi wokół, dobrych […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Szwecja: Higienistki i asystentki często pracują pomimo dolegliwości zdrowotnych",
+   "url": "https://dentonet.pl/asysta/szwecja-higienistki-i-asystentki-czesto-pracuja-pomimo-dolegliwosci-zdrowotnych/",
+   "opublikowano": "2026-12-30T07:01:09Z",
+   "opublikowano_surowe": "Wed, 30 Dec 2026 07:01:09 +0000",
+   "streszczenie": "Praca w gabinecie stomatologicznym wiąże się nie tylko z obciążeniem fizycznym, ale również z presją czasu i koniecznością utrzymywania wysokiej koncentracji. Badanie przeprowadzone w Szwecji wśród 649 pracowników zespołów stomatologicznych wykazało, że problemy zdrowotne i dolegliwości mięśniowo-szkieletowe są częste we wszystkich analizowanych grupach zawodowych. Szczególnie wyraźnie zaznaczyły się jednak wśród higienistek stomatologicznych. Badanie przeprowadzone przez […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Niemcy: Dentyści pod lupą – już wkrótce kontrole przepisywania antybiotyków",
+   "url": "https://dentonet.pl/lekarz/niemcy-dentysci-pod-lupa-juz-wkrotce-kontrole-przepisywania-antybiotykow/",
+   "opublikowano": "2026-12-30T06:55:41Z",
+   "opublikowano_surowe": "Wed, 30 Dec 2026 06:55:41 +0000",
+   "streszczenie": "W Niemczech Federalny Komitet Wspólny (niem. Gemeinsamer Bundesausschuss, G-BA) zdecydował o wprowadzeniu systemu monitorowania antybiotykoterapii w gabinetach stomatologicznych. Od kwietnia 2027 r. analizowane będą dane dotyczące przepisywanych leków, ze szczególnym uwzględnieniem klindamycyny. Celem tych działań jest ograniczenie nieuzasadnionego stosowania antybiotyków i poprawa zgodności praktyki klinicznej z zaleceniami medycznymi. 17 grudnia 2026 r. G-BA przyjął podstawy […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "„AI nie może zastąpić myślenia i zdrowego rozsądku”",
+   "url": "https://dentonet.pl/wideo/ai-nie-moze-zastapic-myslenia-i-zdrowego-rozsadku/",
+   "opublikowano": "2026-12-30T06:48:00Z",
+   "opublikowano_surowe": "Wed, 30 Dec 2026 06:48:00 +0000",
+   "streszczenie": "Czy rozwój sztucznej inteligencji i nowoczesnych technik obrazowania może zmienić pojęcie mistrzostwa w stomatologii? Mówi o tym prof. dr hab. n. med. Kazimierz Szopiński – kierownik Zakładu Radiologii Stomatologicznej i Szczękowo-Twarzowej WUM, specjalista radiologii i diagnostyki obrazowej oraz medycyny nuklearnej, prezes Polskiego Towarzystwa Radiologii Stomatologicznej i Szczękowo-Twarzowej. – Wszystkie te techniki należy traktować jako narzędzia, […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Nowe zasady L4 od 2027 r. Kiedy będzie można pracować podczas zwolnienia?",
+   "url": "https://dentonet.pl/lekarz/nowe-zasady-l4-od-2027-r-kiedy-bedzie-mozna-pracowac-podczas-zwolnienia/",
+   "opublikowano": "2026-12-30T06:46:14Z",
+   "opublikowano_surowe": "Wed, 30 Dec 2026 06:46:14 +0000",
+   "streszczenie": "Czy lekarz dentysta, który np. z powodu urazu dłoni nie może przyjmować pacjentów, będzie mógł w tym czasie prowadzić wykłady lub szkolenia? Od 1 stycznia 2027 r. będzie to możliwe – pod pewnymi warunkami. Nowe przepisy pozwolą osobom posiadającym kilka tytułów do ubezpieczenia społecznego korzystać ze zwolnienia lekarskiego w jednym miejscu pracy, a jednocześnie kontynuować […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Fajerwerki a urazy twarzoczaszki. Niepokojące wyniki 10-letniego badania",
+   "url": "https://dentonet.pl/lekarz/fajerwerki-a-urazy-twarzoczaszki-niepokojace-wyniki-10-letniego-badania/",
+   "opublikowano": "2026-12-30T06:40:40Z",
+   "opublikowano_surowe": "Wed, 30 Dec 2026 06:40:40 +0000",
+   "streszczenie": "Sylwestrowe fajerwerki mogą powodować nie tylko oparzenia i poważne uszkodzenia dłoni, ale również urazy głowy i twarzy. W badaniu opublikowanym w 2025 r. w czasopiśmie „European Journal of Trauma and Emergency Surgery” obrażenia głowy stwierdzono u 29% pacjentów poszkodowanych w związku z używaniem materiałów pirotechnicznych podczas sylwestrowej zabawy. Niemal połowa badanych doznała trwałego upośledzenia funkcji […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Mikrobiom jamy ustnej a HPV. Niektóre bakterie mogą wpływać na ryzyko zakażenia",
+   "url": "https://dentonet.pl/lekarz/mikrobiom-jamy-ustnej-a-hpv-niektore-bakterie-moga-wplywac-na-ryzyko-zakazenia/",
+   "opublikowano": "2026-12-30T06:32:42Z",
+   "opublikowano_surowe": "Wed, 30 Dec 2026 06:32:42 +0000",
+   "streszczenie": "Skład mikrobiomu jamy ustnej może wiązać się z podatnością na zakażenie wirusem brodawczaka ludzkiego (HPV). W dużej analizie populacyjnej bakterie z rodzaju Neisseria częściej występowały u osób bez aktywnego zakażenia, natomiast Rothia była bardziej rozpowszechniona u osób HPV-dodatnich. Wyniki badań laboratoryjnych sugerują, że mikroorganizmy te mogą odmiennie wpływać na zdolność wirusa do zakażania komórek. Mikrobiom […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Anglia: Czy przybywa osób dorosłych bez dostępu dentysty?",
+   "url": "https://dentonet.pl/lekarz/anglia-czy-przybywa-osob-doroslych-bez-dostepu-dentysty/",
+   "opublikowano": "2026-12-29T06:13:35Z",
+   "opublikowano_surowe": "Tue, 29 Dec 2026 06:13:35 +0000",
+   "streszczenie": "Według najnowszej analizy danych brytyjskiego urzędu statystycznego (Office for National Statistics, ONS) około 6,3 mln dorosłych mieszkańców Anglii nie ma obecnie swojego dentysty ani w ramach publicznej służby zdrowia (NHS), ani prywatnie. Szczególnie trudna sytuacja ma dotyczyć młodych dorosłych. Jednocześnie oficjalne statystyki pokazują, że rośnie liczba cykli leczenia stomatologicznego realizowanych w ramach NHS. Z analizy […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Tańsze leki i szybszy dostęp do terapii. Duże zmiany w refundacji od 1 stycznia 2027 r.",
+   "url": "https://dentonet.pl/lekarz/tansze-leki-i-szybszy-dostep-do-terapii-duze-zmiany-w-refundacji-od-1-stycznia-2027-r/",
+   "opublikowano": "2026-12-29T06:11:26Z",
+   "opublikowano_surowe": "Tue, 29 Dec 2026 06:11:26 +0000",
+   "streszczenie": "Większe dopłaty do refundowanych leków produkowanych w Polsce, szybsze udostępnianie nowoczesnych terapii i uproszczone procedury refundacyjne – to najważniejsze zmiany, które przyniesie nowelizacja ustawy refundacyjnej. Reforma obejmuje blisko 175 rozwiązań i ma wzmocnić zarówno dostępność leczenia, jak i bezpieczeństwo lekowe kraju. Większość nowych przepisów zacznie obowiązywać 1 stycznia 2027 r. W nowym roku pacjenci mają […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Najczęstsze błędy w planowaniu uzupełnień protetycznych",
+   "url": "https://dentonet.pl/wideo/najczestsze-bledy-w-planowaniu-uzupelnien-protetycznych/",
+   "opublikowano": "2026-12-29T06:08:49Z",
+   "opublikowano_surowe": "Tue, 29 Dec 2026 06:08:49 +0000",
+   "streszczenie": "We współczesnym leczeniu protetycznym bardzo często istnieje możliwość zaproponowania pacjentowi kilku alternatywnych planów terapeutycznych. – Problemem czy błędem nie jest sporządzenie kilku takich planów, ale wybór takiego, który jest najlepszy dla pacjenta i może być zrealizowany od początku do końca – mówi prof. dr hab. n. med. Teresa Sierpińska, kierownik Zakładu Protetyki na Uniwersytecie Medycznym […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Czy lęk przed dentystą jest dziedziczny? Naukowcy badają genetyczne podłoże dentofobii",
+   "url": "https://dentonet.pl/lekarz/czy-lek-przed-dentysta-jest-dziedziczny-naukowcy-badaja-genetyczne-podloze-dentofobii/",
+   "opublikowano": "2026-12-29T06:06:36Z",
+   "opublikowano_surowe": "Tue, 29 Dec 2026 06:06:36 +0000",
+   "streszczenie": "Obawa przed leczeniem stomatologicznym najczęściej kojarzona jest z przykrymi doświadczeniami z przeszłości, bólem lub negatywnymi wyobrażeniami na temat wizyty w gabinecie. Badania naukowe wskazują jednak, że na jej nasilenie mogą wpływać również czynniki genetyczne. W jednym z badań dziedziczność lęku stomatologicznego oszacowano na 30%, a analizy obejmujące cały genom pozwoliły wskazać potencjalne obszary DNA związane […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Leczenie zapalenia dziąseł – nowe wytyczne EFP. Kluczowa rola codziennej higieny",
+   "url": "https://dentonet.pl/lekarz/leczenie-zapalenia-dziasel-nowe-wytyczne-efp-kluczowa-rola-codziennej-higieny/",
+   "opublikowano": "2026-12-29T06:05:07Z",
+   "opublikowano_surowe": "Tue, 29 Dec 2026 06:05:07 +0000",
+   "streszczenie": "Europejska Federacja Periodontologii (EFP) opublikowała nowe wytyczne kliniczne dotyczące leczenia zapalenia dziąseł wywołanego przez biofilm nazębny. Eksperci podkreślają w nich znaczenie profesjonalnego usuwania płytki bakteryjnej, indywidualnego instruktażu higieny jamy ustnej oraz motywowania pacjentów do regularnej kontroli biofilmu. Wśród zaleceń znalazły się również wskazówki dotyczące szczoteczek elektrycznych, past do zębów i higieny przestrzeni międzyzębowych. Zaczerwienienie, obrzęk […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Implantologia. Czy zachowanie wyrostka zębodołowego po ekstrakcji ogranicza potrzebę augmentacji?",
+   "url": "https://dentonet.pl/lekarz/implantologia-czy-zachowanie-wyrostka-zebodolowego-po-ekstrakcji-ogranicza-potrzebe-augmentacji/",
+   "opublikowano": "2026-12-29T06:03:10Z",
+   "opublikowano_surowe": "Tue, 29 Dec 2026 06:03:10 +0000",
+   "streszczenie": "Zachowanie wyrostka zębodołowego po ekstrakcji ma ograniczać utratę objętości kości i ułatwiać późniejsze leczenie implantologiczne. Skuteczność tej procedury po usunięciu kilku sąsiadujących zębów jest jednak zagadnieniem wymagającym dalszych badań. W nowej analizie sprawdzono, czy korzyści z tej procedury dotyczą również przypadków, w których usunięto kilka sąsiadujących zębów. Uzyskane wyniki wskazują na niższe szanse konieczności późniejszej […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "UE potrzebuje lepszej opieki zdrowotnej nad seniorami",
+   "url": "https://dentonet.pl/lekarz/ue-potrzebuje-lepszej-opieki-zdrowotnej-nad-seniorami/",
+   "opublikowano": "2026-12-28T06:58:20Z",
+   "opublikowano_surowe": "Mon, 28 Dec 2026 06:58:20 +0000",
+   "streszczenie": "Mieszkańcy UE żyją coraz dłużej, ale nie wszędzie mają równe szanse na zachowanie zdrowia i samodzielności w starszym wieku. Wyrównać te dysproporcje mają programy walki z rakiem i chorobami układu krążenia oraz planowana strategia zdrowia neurologicznego. Samo wyznaczenie standardów jednak nie wystarczy – potrzebne są fundusze na profilaktykę, leczenie i opiekę długoterminową, szczególnie w Europie […]"
   },
   {
    "zrodlo": "Reasons to be Cheerful",
@@ -4253,6 +4104,16 @@
    "zrodlo": "Nauka w Polsce",
    "kategoria": "Dobre",
    "region": "poland",
+   "tytul": "Naukowcy: noworoczne postanowienia mają większe szanse powodzenia, niż sądzimy",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116653%2Cnaukowcy-noworoczne-postanowienia-maja-wieksze-szanse-powodzenia-niz",
+   "opublikowano": "2027-01-01T11:45:00Z",
+   "opublikowano_surowe": "Fri, 01 Jan 2027 11:45:00 +0000",
+   "streszczenie": "Naukowcy: noworoczne postanowienia mają większe szanse powodzenia, niż sądzimy tryton pt., 01/01/2027 - 12:45 3 minuty"
+  },
+  {
+   "zrodlo": "Nauka w Polsce",
+   "kategoria": "Dobre",
+   "region": "poland",
    "tytul": "Rok 2027 - Rokiem Polskiej Nauki dla upamiętnienia 160. rocznicy urodzin Marii Skłodowskiej-Curie",
    "url": "https://naukawpolsce.pl/aktualnosci/news%2C116643%2Crok-2027-rokiem-polskiej-nauki-dla-upamietnienia-160-rocznicy-urodzin-marii",
    "opublikowano": "2027-01-01T08:08:00Z",
@@ -4328,16 +4189,6 @@
    "opublikowano": "2026-12-31T10:50:00Z",
    "opublikowano_surowe": "Thu, 31 Dec 2026 10:50:00 +0000",
    "streszczenie": "Eksperci: na początku roku jest więcej zachowań samobójczych; zwracajmy uwagę na sygnały ostrzegawcze tryton czw., 12/31/2026 - 11:50 4 minuty"
-  },
-  {
-   "zrodlo": "Nauka w Polsce",
-   "kategoria": "Dobre",
-   "region": "poland",
-   "tytul": "Media: w sieci krążą nagrania z testów rzekomo niezwykłych zdolności GPT-6.3 Astra",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116630%2Cmedia-w-sieci-kraza-nagrania-z-testow-rzekomo-niezwyklych-zdolnosci-gpt-63",
-   "opublikowano": "2026-12-31T10:50:00Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 10:50:00 +0000",
-   "streszczenie": "Media: w sieci krążą nagrania z testów rzekomo niezwykłych zdolności GPT-6.3 Astra tryton czw., 12/31/2026 - 11:50 4 minuty"
   },
   {
    "zrodlo": "Nauka w Polsce",

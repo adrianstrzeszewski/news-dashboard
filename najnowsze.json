@@ -1,9 +1,9 @@
 {
- "zebrano": "2027-01-02T05:11:40Z",
- "kanalow_ok": 31,
- "kanalow_bledy": 3,
+ "zebrano": "2027-01-02T08:21:45Z",
+ "kanalow_ok": 30,
+ "kanalow_bledy": 4,
  "niepelny": false,
- "wpisow": 425,
+ "wpisow": 410,
  "kanaly": [
   {
    "zrodlo": "BBC News",
@@ -101,8 +101,9 @@
    "zrodlo": "Polsat News",
    "kategoria": "NEWS",
    "url": "https://www.polsatnews.pl/rss/wszystkie.xml",
-   "status": "ok",
-   "wpisow": 15
+   "status": "blad",
+   "wpisow": 0,
+   "komunikat": "URLError: <urlopen error timed out>"
   },
   {
    "zrodlo": "Onet Wiadomości",
@@ -252,11 +253,61 @@
    "zrodlo": "BBC News",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2027-01-01T23:42:46Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 23:42:46 GMT",
-   "streszczenie": "BBC News has been told British bases were not used in the US strikes on Friday evening."
+   "tytul": "What we know about US and Israel's latest strikes on Iran",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-02T07:48:16Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:48:16 GMT",
+   "streszczenie": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-02T06:53:12Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:53:12 GMT",
+   "streszczenie": "The US and Israel launched missile and drone strikes on Friday night against Iran."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-02T06:01:22Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:01:22 GMT",
+   "streszczenie": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-02T03:28:53Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 03:28:53 GMT",
+   "streszczenie": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-02T02:33:52Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 02:33:52 GMT",
+   "streszczenie": "The performance has stirred controversy because Myanmar's government has been largely shunned for years."
+  },
+  {
+   "zrodlo": "BBC News",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "'Elbows up': How Carney's Canada is pushing back against Trump",
+   "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+   "opublikowano": "2027-01-02T01:47:25Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 01:47:25 GMT",
+   "streszczenie": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet."
   },
   {
    "zrodlo": "BBC News",
@@ -277,16 +328,6 @@
    "opublikowano": "2027-01-01T21:48:47Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 21:48:47 GMT",
    "streszczenie": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Truck explosion in New York City injures eight people",
-   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2027-01-01T20:38:39Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:38:39 GMT",
-   "streszczenie": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday."
   },
   {
    "zrodlo": "BBC News",
@@ -357,46 +398,6 @@
    "opublikowano": "2027-01-01T12:16:53Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 12:16:53 GMT",
    "streszczenie": "Survivors and bereaved families gather in Crans-Montana, a year after a blaze which killed 41 people during new year celebrations."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "In pictures: World rings in new year with spectacular celebrations",
-   "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2027-01-01T11:47:07Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 11:47:07 GMT",
-   "streszczenie": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2027-01-01T04:10:27Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 04:10:27 GMT",
-   "streszczenie": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "California's Rose Parade postponed for first time ever over relentless storm",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2027-01-01T02:43:08Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 02:43:08 GMT",
-   "streszczenie": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning."
-  },
-  {
-   "zrodlo": "BBC News",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "opublikowano": "2027-01-01T01:08:55Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 01:08:55 GMT",
-   "streszczenie": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident."
   },
   {
    "zrodlo": "BBC Europe",
@@ -552,6 +553,26 @@
    "zrodlo": "Guardian Europe",
    "kategoria": "NEWS",
    "region": "europe",
+   "tytul": "‘There’s no going back’: how Paris transformed itself into a walking wonderland",
+   "url": "https://www.theguardian.com/world/2027/jan/02/how-paris-transformed-into-top-walking-city",
+   "opublikowano": "2027-01-02T08:00:43Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:00:43 GMT",
+   "streszczenie": "Where once fumes filled the air, most journeys in French capital are now on foot. What’s the secret of its success? In 1971 France’s then president, Georges Pompidou, declared that Paris “must adapt to the car”. Boulevards became snarling traffic jams, the right bank of the Seine was turned into a roaring urban expressway, and the city was condemned to choke on its own exhaust. Just over half a century later, it has quietly transformed itself into the walking capital of the world’s major metropolises. According to a comparative study of seven world cities , published in September by the Paris "
+  },
+  {
+   "zrodlo": "Guardian Europe",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "‘Exactly what Putin hopes for’: Ukraine fears loss of key allies as far right ascends in Europe",
+   "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-fears-loss-key-allies-far-right-ascends-europe",
+   "opublikowano": "2027-01-02T05:00:39Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 05:00:39 GMT",
+   "streszczenie": "With France, Germany, Spain and others on rightward paths, prospect of a markedly less friendly continent feels existential for Kyiv Looming over Kyiv and the Dnipro River, the Ukrainian Motherland monument stands 102 metres (335ft) tall. The stainless steel figure once held aloft Soviet symbols until they were replaced in 2023 with the Ukrainian trident after Russia’s full-scale invasion. On this year’s Europe Day in May, the statue was briefly overwritten once again with another layer of political meaning when, to the sounds of the Anthem of Europe, Beethoven’s Ode to Joy, it was illuminated"
+  },
+  {
+   "zrodlo": "Guardian Europe",
+   "kategoria": "NEWS",
+   "region": "europe",
    "tytul": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
    "url": "https://www.theguardian.com/world/2027/jan/02/ukraine-war-briefing-kyiv-and-moscow-accuse-each-other-of-multiple-ceasefire-violations-as-new-years-truce-ends",
    "opublikowano": "2027-01-02T00:12:06Z",
@@ -632,16 +653,6 @@
    "zrodlo": "Guardian Europe",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
-   "url": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
-   "opublikowano": "2027-01-01T01:10:10Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 01:10:10 GMT",
-   "streszczenie": "Both sides made modest territorial gains at different points during the year, ending with a virtually static frontline. What we know on day 1,773 Russia made almost no advances in Ukraine in 2026, as Ukrainian forces retook substantial territory , an Agence France-Presse analysis of data from the Institute for the Study of War (ISW) has found. Russian forces gained less than 70 sq km (27 sq miles) in Ukraine over the year, roughly equivalent to the average area of a district in Kyiv, according to ISW data up to 30 December. This was their smallest annual advance since the start of the war in 2"
-  },
-  {
-   "zrodlo": "Guardian Europe",
-   "kategoria": "NEWS",
-   "region": "europe",
    "tytul": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
    "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends",
    "opublikowano": "2026-12-31T22:45:18Z",
@@ -689,34 +700,64 @@
    "streszczenie": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at Russia’s slide into a more brutal totalitarian rule and what it reveals about a president who is running out of options One accomplishment that Vladimir Putin can claim from 2026 – perhaps the only one – is to have sustained the myth that he is a master strategist in the minds of Donald Trump and his credulous emissaries. The facts about the war in Ukraine demonstrate the opposite. Mr Putin led his country into a bloody quagmire, expecting a swift victory. He claims it is an existential"
   },
   {
-   "zrodlo": "Guardian Europe",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Europe needs cohesion and courage to tackle China’s economic threat and avoid further tilt to right | George Magnus",
-   "url": "https://www.theguardian.com/business/2026/dec/29/europe-needs-cohesion-and-courage-to-tackle-chinas-economic-threat-and-avoid-further-tilt-to-right",
-   "opublikowano": "2026-12-29T15:00:02Z",
-   "opublikowano_surowe": "Tue, 29 Dec 2026 15:00:02 GMT",
-   "streszczenie": "Unfair Chinese import competition is undermining European businesses and jobs – and creating malaise in communities The consequences of cheap and often unfair Chinese import competition are undermining European businesses, jobs and communities and contributing to a malaise that has brought the right into local or national government in Germany, France and most recently Spain. Research has identified links between cheap Chinese imports and rightward voting patterns in several countries, including France, Germany, Italy and the UK. Continue reading..."
-  },
-  {
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+   "tytul": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
    "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-   "opublikowano": "2027-01-02T05:09:38Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 05:09:38 GMT",
-   "streszczenie": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The "
+   "opublikowano": "2027-01-02T08:07:25Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:07:25 GMT",
+   "streszczenie": "The US also said it had dropped the ‘mother of all bombs’ on an island in the strait of Hormuz US and Israel launch airstrikes against Iran as Trump issues new threat What we know so far about the latest strikes Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our dispos"
   },
   {
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Perth hits 43C as extreme heatwave grips WA and northern Australia",
+   "tytul": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+   "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+   "opublikowano": "2027-01-02T08:00:45Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:00:45 GMT",
+   "streszczenie": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken by the impacts of extreme weather out of the profits of the oil and gas industri"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+   "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+   "opublikowano": "2027-01-02T06:48:47Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:48:47 GMT",
+   "streszczenie": "In a call with the US president, the prime minister reiterated the need for ‘meaningful diplomacy’, a Downing Street spokesperson said Middle East crisis live Full report: US and Israel launch airstrikes against Iran as Trump reignites conflict Andy Burnham urged Donald Trump to consider “all alternatives to military action” in a call on Friday night, as the US president and his allies in Israel renewed airstrikes on Iran . Giving a readout of the prime minister’s call with Trump, a Downing Street spokesperson said: “The Prime Minister pressed for all alternatives to military action in the reg"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Police must talk to people labelled ‘extremist’, says West Midlands chief constable",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
+   "opublikowano": "2027-01-02T06:42:20Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:42:20 GMT",
+   "streszczenie": "In increasingly polarised world, Scott Green argues ‘policing without fear’ involves deeper understanding of communities One of Britain’s most senior chief constables has said officers must talk to people labelled “extremists” as they try to police an increasingly polarised society. Scott Green, of the West Midlands force, replaced Craig Guildford who was ousted in January after Israeli fans were banned from a football game in Birmingham. Some claimed authorities caved to pressure from anti-Gaza and predominantly Muslim groups who opposed the presence of Maccabi Tel Aviv fans at a Europa Cup g"
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Trump’s fresh attempt to wipe out Iran’s leadership appears to be a second stab at the same goal",
+   "url": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+   "opublikowano": "2027-01-02T06:02:31Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:02:31 GMT",
+   "streszczenie": "US president has not articulated a specific objective for the strikes, but repeated the litany of complaints recited after Operation Epic Fury last year It bears the hallmarks of regime change revisited – and for Iran’s revamped leadership, an attempted New Year’s Day massacre. Ten months after launching a war that he believed would herald the downfall of Tehran’s Islamic theocracy by killing off its leaders, Donald Trump is apparently taking a second stab at the same goal. Continue reading..."
+  },
+  {
+   "zrodlo": "The Guardian",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Perth temperature exceeds 44C as extreme heatwave grips WA and northern Australia",
    "url": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
    "opublikowano": "2027-01-02T04:42:53Z",
    "opublikowano_surowe": "Sat, 02 Jan 2027 04:42:53 GMT",
-   "streszczenie": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 43C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland. The Bureau of Meteorology (BoM) has issued an extreme heatwave warning extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland. Conti"
+   "streszczenie": "Weather bureau warns of possible flash flooding as tropical lows develop off Queensland coast Get our breaking news email , free app or daily news podcast Perth is sweltering through its hottest day of the summer so far, with temperatures exceeding 44C and heatwave warnings in place across western and northern Australia, while tropical lows develop off Queensland. The Bureau of Meteorology (BoM) has issued an extreme heatwave warning extending into Monday for the Kimberley in northern WA, and a severe warning for the Pilbara, where temperatures were forecast to reach the high 40s inland. Conti"
   },
   {
    "zrodlo": "The Guardian",
@@ -772,16 +813,6 @@
    "zrodlo": "The Guardian",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Trump reportedly meets with aides to discuss options for new strikes on Iran",
-   "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
-   "opublikowano": "2027-01-01T22:48:52Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 22:48:52 GMT",
-   "streszczenie": "Britain withdraws staff from Tehran and Israeli military on high alert amid flurry of diplomatic activity Donald Trump reportedly met with top national security advisers on Friday to discuss options for new military strikes on Iran, the Wall Street Journal reported , as a flurry of diplomatic moves unfurled amid rising fears about renewed military action by the US. Axios reported earlier on Friday on Trump’s plans to convene another meeting on Iran, two days after he met with advisers to discuss potential strikes. Continue reading..."
-  },
-  {
-   "zrodlo": "The Guardian",
-   "kategoria": "NEWS",
-   "region": "world",
    "tytul": "Man in custody after woman dies and another hospitalised following alleged attack in WA",
    "url": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
    "opublikowano": "2027-01-01T21:59:00Z",
@@ -819,34 +850,124 @@
    "streszczenie": "NYPD says ‘no evidence of nefarious intent’ after apparently accidental blast in East Village, New York Five people were rushed to the hospital after a box truck exploded due to an apparent accident involving a cooking stove on a street in the East Village neighborhood of Manhattan in New York city. The New York police department confirmed that police responded to a 911 call regarding an explosion that took place at approximately 11.31am EST outside 210 East 10th Street, between First and Second Avenues. Continue reading..."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "California starts new year drenched by powerful winter storm",
-   "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-   "opublikowano": "2027-01-01T19:29:08Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:29:08 GMT",
-   "streszczenie": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches. Thunder roared across Los Angeles, and meteorologists predicted rainfall of up to 2in (5cm) an hour for some areas. Cars were submerged in rising water, power lines were down, and mudslides closed canyon routes near Malibu. The sidewalk"
+   "tytul": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+   "opublikowano": "2027-01-02T08:03:20Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:03:20 +0000",
+   "streszczenie": "Belarusian world number three Sabalenka is preparing to defend her title at the WTA 500 Brisbane International."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
-   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
-   "opublikowano": "2027-01-01T18:28:40Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 18:28:40 GMT",
-   "streszczenie": "At least 72 people killed by avalanches including one that ​buried Gund Gul Sheikh village, with at least 10 missing Deep snow and freezing temperatures are hampering rescue efforts in ⁠a remote avalanche-hit region in Indian-administered Kashmir, officials said as the number of casualties increased on Friday. At least 72 people have been ⁠killed by avalanches in the Gurez valley in the Himalayas, police said on Friday, with at least 10 people missing. Continue reading..."
+   "tytul": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+   "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+   "opublikowano": "2027-01-02T08:01:11Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:01:11 +0000",
+   "streszczenie": "Jalili was considered one of the most rigid representatives of conservative politics in Iran."
   },
   {
-   "zrodlo": "The Guardian",
+   "zrodlo": "Al Jazeera",
    "kategoria": "NEWS",
    "region": "world",
-   "tytul": "Reform UK rapidly increases online ads and goes on hiring spree after £72m donation",
-   "url": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
-   "opublikowano": "2027-01-01T17:06:05Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 17:06:05 GMT",
-   "streszczenie": "Party has ‘bulked up beyond belief’ according to one insider as Farage tries to reverse decline in polling figures How £72m from crypto billionaires is transforming Reform’s gameplan Reform UK has sharply increased its spending on online advertising and gone on a hiring spree since receiving £72m from two crypto billionaires, as the party seeks to reboot its flagging drive for power, Guardian analysis has found. Nigel Farage’s party appears to have rapidly raised its spending in the months since Christopher Harborne and Ben Delo each gave £36m in July , as it battles to reverse its plunge in t"
+   "tytul": "Children among the dead as US-Israeli strikes hit Iranian homes",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+   "opublikowano": "2027-01-02T07:57:35Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:57:35 +0000",
+   "streszczenie": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+   "opublikowano": "2027-01-02T07:40:24Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:40:24 +0000",
+   "streszczenie": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+   "opublikowano": "2027-01-02T07:13:47Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:13:47 +0000",
+   "streszczenie": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+   "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
+   "opublikowano": "2027-01-02T07:00:26Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:00:26 +0000",
+   "streszczenie": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+   "opublikowano": "2027-01-02T07:00:06Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:00:06 +0000",
+   "streszczenie": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Trump wants all of Latin America to do as he says",
+   "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+   "opublikowano": "2027-01-02T06:55:13Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:55:13 +0000",
+   "streszczenie": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
+   "opublikowano": "2027-01-02T06:01:19Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:01:19 +0000",
+   "streszczenie": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+   "opublikowano": "2027-01-02T05:59:33Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 05:59:33 +0000",
+   "streszczenie": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar."
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Why did Trump attack Iran now?",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+   "opublikowano": "2027-01-02T05:47:36Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 05:47:36 +0000",
+   "streszczenie": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran"
+  },
+  {
+   "zrodlo": "Al Jazeera",
+   "kategoria": "NEWS",
+   "region": "world",
+   "tytul": "Lamine Yamal available for Barcelona derby after month out with injury",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss",
+   "opublikowano": "2027-01-02T05:37:43Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 05:37:43 +0000",
+   "streszczenie": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season."
   },
   {
    "zrodlo": "Al Jazeera",
@@ -877,126 +998,6 @@
    "opublikowano": "2027-01-02T03:52:07Z",
    "opublikowano_surowe": "Sat, 02 Jan 2027 03:52:07 +0000",
    "streszczenie": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
-   "opublikowano": "2027-01-02T02:47:19Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 02:47:19 +0000",
-   "streszczenie": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone"
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
-   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
-   "opublikowano": "2027-01-02T02:43:38Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 02:43:38 +0000",
-   "streszczenie": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-   "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-   "opublikowano": "2027-01-02T02:06:00Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 02:06:00 +0000",
-   "streszczenie": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-   "opublikowano": "2027-01-02T01:30:16Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 01:30:16 +0000",
-   "streszczenie": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-   "opublikowano": "2027-01-02T01:29:08Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 01:29:08 +0000",
-   "streszczenie": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "California hit by flash floods on New Year’s Day",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-   "opublikowano": "2027-01-02T01:07:09Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 01:07:09 +0000",
-   "streszczenie": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Uganda’s Mount Elgon families fight to keep their land",
-   "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-   "opublikowano": "2027-01-02T00:55:24Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 00:55:24 +0000",
-   "streszczenie": "Residents facing eviction over landslide risks say government payouts are too little to start anew."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Explosions reported in Tel Aviv and Jerusalem",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss",
-   "opublikowano": "2027-01-02T00:24:43Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 00:24:43 +0000",
-   "streszczenie": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Iran war live: Trump says Iran’s supreme leader may be dead after US strike",
-   "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
-   "opublikowano": "2027-01-02T00:00:00Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 00:00:00 +0000",
-   "streszczenie": "Trump says there is a \"50-50\" chance Iran's supreme leader and IRGC chief were killed in a US strike, ruling out talks."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Trump says US and Israel have resumed strikes on Iran",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-   "opublikowano": "2027-01-01T23:42:40Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 23:42:40 +0000",
-   "streszczenie": "US President Donald Trump says the US and Israel have resumed strikes on Iran."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-   "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-   "opublikowano": "2027-01-01T23:37:25Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 23:37:25 +0000",
-   "streszczenie": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire."
-  },
-  {
-   "zrodlo": "Al Jazeera",
-   "kategoria": "NEWS",
-   "region": "world",
-   "tytul": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-   "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
-   "opublikowano": "2027-01-01T23:32:57Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 23:32:57 +0000",
-   "streszczenie": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks."
   },
   {
    "zrodlo": "NPR",
@@ -1097,6 +1098,16 @@
    "opublikowano": "2027-01-01T09:03:42Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 04:03:42 -0500",
    "streszczenie": "Trump is weighing new attacks on Iran, Taiwan pushes back against Trump's remarks suggesting the island as a part of China, Federal planning commission votes to approve several of Trump's DC projects."
+  },
+  {
+   "zrodlo": "Deutsche Welle",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "India news: Modi calls for de-escalation amid renewed Iran war",
+   "url": "https://www.dw.com/en/india-news-modi-calls-for-de-escalation-amid-renewed-iran-war/live-80334337?maca=en-rss-en-all-1573-rdf",
+   "opublikowano": "2027-01-02T08:00:00Z",
+   "opublikowano_surowe": "2027-01-02T08:00:00Z",
+   "streszczenie": "PM Narendra Modi called for restrain as a conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more."
   },
   {
    "zrodlo": "Deutsche Welle",
@@ -1239,24 +1250,24 @@
    "streszczenie": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement."
   },
   {
-   "zrodlo": "Deutsche Welle",
+   "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Trump revives anti-communist Cold War law",
-   "url": "https://www.dw.com/en/trump-revives-anti-communist-cold-war-law/a-80329581?maca=en-rss-en-all-1573-rdf",
-   "opublikowano": "2027-01-01T06:10:00Z",
-   "opublikowano_surowe": "2027-01-01T06:10:00Z",
-   "streszczenie": "US President Trump's revival of a rarely used anti-communist law has raised concerns over potential curbs on US political dissent. What critics called an attack on free speech, he said is a national security issue."
+   "tytul": "🔴 Saudi Arabia, Bahrain, Iraq, Oman… Iran hits back after US-Israeli strikes. Follow our live coverage",
+   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+   "opublikowano": "2027-01-02T08:06:55Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:06:55 GMT",
+   "streszczenie": ""
   },
   {
    "zrodlo": "France 24",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+   "tytul": "Live: US embassy in Riyadh hit by drones as Iran launches counterattack on US and Israel",
    "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
    "opublikowano": "2027-01-02T04:41:36Z",
    "opublikowano_surowe": "Sat, 02 Jan 2027 04:41:36 GMT",
-   "streszczenie": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also said that the United States had targeted Iranian Supreme Leader Mojtaba Khamenei and the leader of Iran's Revolutionary Guard. Follow our liveblog for the latest updates."
+   "streszczenie": "The US embassy in Riyadh was hit by drones on Saturday, diplomatic sources said, as Tehran launched regional counterattacks in the wake of renewed US-Israeli strikes in Iran. US President Donald Trump said the return to major military operations against Iran was due to Tehran's rapid development of chemical weapons. Follow our liveblog for the latest updates."
   },
   {
    "zrodlo": "France 24",
@@ -1389,14 +1400,34 @@
    "streszczenie": "Health officials in Gaza said Israeli forces killed at least 18 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of Israeli Prime Minister Gadi Eisenkot was sworn in last month."
   },
   {
-   "zrodlo": "France 24",
+   "zrodlo": "Euronews",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Powerful storm batters California",
-   "url": "https://www.france24.com/en/powerful-storm-batters-california",
-   "opublikowano": "2027-01-01T13:06:55Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 13:06:55 GMT",
-   "streszczenie": "The New Year has begun in California with heavy rain and blizzard conditions in the mountains, as another powerful winter storm batters the state. Torrential downpours have flooded streets and triggered mudslides across southern California, with Los Angeles residents bracing for up to 25 centimetres of rain, rising to 41 centimetres in higher elevations. The National Weather Service also confirmed that tornado-strength winds touched down in Altadena, northeast of Los Angeles, on Thursday. Caitlin Brown reports."
+   "tytul": "31 killed in Colombian military strike on drug-trafficking group",
+   "url": "https://www.euronews.com/2027/01/02/31-killed-in-colombian-military-strike-on-drug-trafficking-group",
+   "opublikowano": "2027-01-02T07:02:46Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:02:46 +0100",
+   "streszczenie": "Colombian President Abelardo De La Espriella has pledged to crack down on drug traffickers since taking office in August and has received the backing of US President Donald Trump."
+  },
+  {
+   "zrodlo": "Euronews",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "Latest news bulletin | January 2nd, 2027 – Morning",
+   "url": "https://www.euronews.com/video/2027/01/02/latest-news-bulletin-january-2nd-2027-morning",
+   "opublikowano": "2027-01-02T06:00:32Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:00:32 +0100",
+   "streszczenie": "Catch up with the most important stories from around Europe and beyond this January 2nd, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
+  },
+  {
+   "zrodlo": "Euronews",
+   "kategoria": "NEWS",
+   "region": "europe",
+   "tytul": "US, Israel launch new major combat operations against Iran as war spreads across region",
+   "url": "https://www.euronews.com/2027/01/02/us-and-israel-launch-massive-strikes-across-iran-trump-warns-tehran-against-retaliation",
+   "opublikowano": "2027-01-01T23:43:42Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 00:43:42 +0100",
+   "streszczenie": "Iran reports explosions across the country as US and Israel launch Operation True Alliance, also targeting senior Iranian leadership. Iran fires missiles at Israel, while Saudi Arabia, Kuwait, Jordan and Iraq report Iranian attacks. Air raid alerts issued in Dubai, UAE, as booms heard above city."
   },
   {
    "zrodlo": "Euronews",
@@ -1519,34 +1550,24 @@
    "streszczenie": "More than 2,400 swimmers in colourful costumes plunged into Denmark’s icy North Sea at Søndervig for a festive New Year dip watched by 3,000 spectators."
   },
   {
-   "zrodlo": "Euronews",
+   "zrodlo": "Euractiv",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "US planning commission approves Trump's DC golf course project despite public opposition",
-   "url": "https://www.euronews.com/2027/01/01/us-planning-commission-approves-trumps-dc-golf-course-project-despite-public-opposition",
-   "opublikowano": "2027-01-01T07:13:41Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:13:41 +0100",
-   "streszczenie": "Trump's efforts to put his personal stamp on Washington have been met with multiple legal challenges, and groundbreaking for the 76-metre triumphal arch has been temporarily put on hold by two federal judges."
+   "tytul": "The borders between rare disease patients and their treatment",
+   "url": "https://www.rapporteur.com/news/the-borders-between-rare-disease-patients-and-their-treatment/",
+   "opublikowano": "2027-01-02T06:00:11Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:00:11 +0000",
+   "streszczenie": "Patients still face upfront costs of tens of thousands of euros and lengthy approval procedures"
   },
   {
-   "zrodlo": "Euronews",
+   "zrodlo": "Euractiv",
    "kategoria": "NEWS",
    "region": "europe",
-   "tytul": "Lower bills and less waste: How to make your New Year’s resolutions more sustainable",
-   "url": "https://www.euronews.com/2027/01/01/spend-less-eat-healthier-declutter-simple-new-years-resolutions-that-are-also-kind-to-the-",
-   "opublikowano": "2027-01-01T06:02:32Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:02:32 +0100",
-   "streszczenie": "From washing clothes at lower temperatures to making meals from leftovers, small changes can have big environmental and financial benefits."
-  },
-  {
-   "zrodlo": "Euronews",
-   "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Latest news bulletin | January 1st, 2027 – Morning",
-   "url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-morning",
-   "opublikowano": "2027-01-01T06:00:32Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:00:32 +0100",
-   "streszczenie": "Catch up with the most important stories from around Europe and beyond this January 1st, 2027 - latest news, breaking news, World, Business, Entertainment, Politics, Culture, Travel."
+   "tytul": "US, Israel launch heavy bombardment of Iran",
+   "url": "https://www.rapporteur.com/news/us-israel-launch-heavy-bombardment-of-iran/",
+   "opublikowano": "2027-01-02T05:34:09Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 05:34:09 +0000",
+   "streszczenie": "Tehran's military leadership warns of 'heavy consequences'"
   },
   {
    "zrodlo": "Euractiv",
@@ -1679,24 +1700,84 @@
    "streszczenie": "Praise for work on Ukraine, enlargement and agriculture but criticism for EU budget proposal"
   },
   {
-   "zrodlo": "Euractiv",
+   "zrodlo": "RMF24",
    "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "In 2026, the electric car went mainstream. Can it stay there?",
-   "url": "https://www.rapporteur.com/news/in-2026-the-electric-car-went-mainstream-can-it-stay-there/",
-   "opublikowano": "2026-12-31T03:00:56Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 03:00:56 +0000",
-   "streszczenie": "EU policy may have jump-started the electric car revolution, but not everyone is onboard"
+   "region": "poland",
+   "tytul": "Natychmiastowe uderzenie po końcu rozejmu. W ukraińskich Sumach rannych zostało kilkanaście osób",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-natychmiastowe-uderzenie-po-koncu-rozejmu-w-ukrainskich-suma,nIdn,1032469",
+   "opublikowano": "2027-01-02T07:55:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:55:00 +0100",
+   "streszczenie": "Natychmiastowe uderzenie po końcu rozejmu. W ukraińskich Sumach rannych zostało kilkanaście osób"
   },
   {
-   "zrodlo": "Euractiv",
+   "zrodlo": "RMF24",
    "kategoria": "NEWS",
-   "region": "europe",
-   "tytul": "Europe’s 2027 deadline",
-   "url": "https://www.rapporteur.com/opinion/europes-2027-deadline/",
-   "opublikowano": "2026-12-31T03:00:47Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 03:00:47 +0000",
-   "streszczenie": "The military and economic threats to Europe exceed what its current institutional set-up can handle"
+   "region": "poland",
+   "tytul": "Orszaki Trzech Króli przejdą ulicami ponad 900 miast",
+   "url": "https://www.rmf24.pl/fakty/polska/news-orszaki-trzech-kroli-przejda-ulicami-ponad-900-miast,nIdn,1032054",
+   "opublikowano": "2027-01-02T07:53:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:53:00 +0100",
+   "streszczenie": "Orszaki Trzech Króli przejdą ulicami ponad 900 miast"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Biały Dom odtajnił dokumenty. Tak tłumaczy wznowienie ataków na Iran",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-bialy-dom-odtajnil-dokumenty-tak-tlumaczy-wznowienie-atakow-,nIdn,1032470",
+   "opublikowano": "2027-01-02T07:39:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:39:00 +0100",
+   "streszczenie": "Biały Dom odtajnił dokumenty. Tak tłumaczy wznowienie ataków na Iran"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Bije na głowę szpinak i jarmuż. To najzdrowsze warzywo świata",
+   "url": "https://www.rmf24.pl/fakty/nauka/news-bije-na-glowe-szpinak-i-jarmuz-to-najzdrowsze-warzywo-swiata,nIdn,1032082",
+   "opublikowano": "2027-01-02T07:19:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:19:00 +0100",
+   "streszczenie": "Bije na głowę szpinak i jarmuż. To najzdrowsze warzywo świata"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "6 stycznia w Hiszpanii rozdadzą ponad 700 mln euro. W tej loterii może zagrać każdy",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-6-stycznia-w-hiszpanii-rozdadza-ponad-700-mln-euro-w-tej-lot,nIdn,1032011",
+   "opublikowano": "2027-01-02T06:56:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:56:00 +0100",
+   "streszczenie": "6 stycznia w Hiszpanii rozdadzą ponad 700 mln euro. W tej loterii może zagrać każdy"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "USA uderzyły w irański obiekt jądrowy. Kolejny zakład wzbogacania uranu na liście celów",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-usa-uderzyly-w-iranski-obiekt-jadrowy-kolejny-zaklad-wzbogac,nIdn,1032467",
+   "opublikowano": "2027-01-02T06:37:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:37:00 +0100",
+   "streszczenie": "USA uderzyły w irański obiekt jądrowy. Kolejny zakład wzbogacania uranu na liście celów"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Huraganowy wiatr na Podhalu, kilkaset interwencji. Nad Morskim Okiem wiało 243 km/h",
+   "url": "https://www.rmf24.pl/regiony/zakopane/news-huraganowy-wiatr-na-podhalu-kilkaset-interwencji-nad-morskim,nIdn,1032466",
+   "opublikowano": "2027-01-02T05:43:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:43:00 +0100",
+   "streszczenie": "Huraganowy wiatr na Podhalu, kilkaset interwencji. Nad Morskim Okiem wiało 243 km/h"
+  },
+  {
+   "zrodlo": "RMF24",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Zmasowany atak USA i Izraela na Iran. Użyto „matki wszystkich bomb”",
+   "url": "https://www.rmf24.pl/fakty/swiat/news-zmasowany-atak-usa-i-izraela-na-iran-uzyto-matki-wszystkich-,nIdn,1032465",
+   "opublikowano": "2027-01-02T05:07:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:07:00 +0100",
+   "streszczenie": "Zmasowany atak USA i Izraela na Iran. Użyto „matki wszystkich bomb”"
   },
   {
    "zrodlo": "RMF24",
@@ -1769,384 +1850,264 @@
    "streszczenie": "Marsze ku czci Bandery w Kijowie i Lwowie. Świętowali rocznicę urodzin przywódcy OUN"
   },
   {
-   "zrodlo": "RMF24",
+   "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Ogromny pożar dwóch hal w Rynie w gminie Ostróda. Z ogniem walczyło 16 zastępów",
-   "url": "https://www.rmf24.pl/regiony/olsztyn/news-ogromny-pozar-dwoch-hal-w-rynie-w-gminie-ostroda-z-ogniem-wa,nIdn,1032455",
-   "opublikowano": "2027-01-01T19:14:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:14:00 +0100",
-   "streszczenie": "Ogromny pożar dwóch hal w Rynie w gminie Ostróda. Z ogniem walczyło 16 zastępów"
-  },
-  {
-   "zrodlo": "RMF24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Horror lepszy od „Odysei” i Marvela. Najpopularniejsze filmy 2026 według IMDb",
-   "url": "https://www.rmf24.pl/filmy/news-horror-lepszy-od-odysei-i-marvela-najpopularniejsze-filmy-20,nIdn,1032252",
-   "opublikowano": "2027-01-01T19:13:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:13:00 +0100",
-   "streszczenie": "Horror lepszy od „Odysei” i Marvela. Najpopularniejsze filmy 2026 według IMDb"
-  },
-  {
-   "zrodlo": "RMF24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Premier Tusk w noworocznym orędziu: To będzie krytyczny czas. Pierwszy taki od roku 1989",
-   "url": "https://www.rmf24.pl/fakty/polska/news-premier-tusk-w-noworocznym-oredziu-to-bedzie-krytyczny-czas-,nIdn,1032454",
-   "opublikowano": "2027-01-01T19:09:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:09:00 +0100",
-   "streszczenie": "Premier Tusk w noworocznym orędziu: To będzie krytyczny czas. Pierwszy taki od roku 1989"
-  },
-  {
-   "zrodlo": "RMF24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Trump do Amerykanów: 2027 rok będzie najlepszym w historii USA",
-   "url": "https://www.rmf24.pl/fakty/swiat/news-trump-do-amerykanow-2027-rok-bedzie-najlepszym-w-historii-us,nIdn,1032453",
-   "opublikowano": "2027-01-01T18:50:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:50:00 +0100",
-   "streszczenie": "Trump do Amerykanów: 2027 rok będzie najlepszym w historii USA"
-  },
-  {
-   "zrodlo": "RMF24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Tragiczny finał sylwestra w Lublinie. 32-latek nie żyje, pokłócił się ze znajomym",
-   "url": "https://www.rmf24.pl/regiony/lublin/news-tragiczny-final-sylwestra-w-lublinie-32-latek-nie-zyje-poklo,nIdn,1032452",
-   "opublikowano": "2027-01-01T18:42:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:42:00 +0100",
-   "streszczenie": "Tragiczny finał sylwestra w Lublinie. 32-latek nie żyje, pokłócił się ze znajomym"
-  },
-  {
-   "zrodlo": "RMF24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ważne informacje ws. 800 plus. Tak będą wyglądały przelewy w 2027 roku",
-   "url": "https://www.rmf24.pl/fakty/ekonomia/news-wazne-informacje-ws-800-plus-tak-beda-wygladaly-przelewy-w-2,nIdn,1032115",
-   "opublikowano": "2027-01-01T18:34:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:34:00 +0100",
-   "streszczenie": "Ważne informacje ws. 800 plus. Tak będą wyglądały przelewy w 2027 roku"
-  },
-  {
-   "zrodlo": "RMF24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Padł „swoisty rekord” na SOR-ze w Krakowie. Takiego sylwestra dawno nie było",
-   "url": "https://www.rmf24.pl/regiony/krakow/news-padl-swoisty-rekord-na-sor-ze-w-krakowie-takiego-sylwestra-d,nIdn,1032450",
-   "opublikowano": "2027-01-01T18:16:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:16:00 +0100",
-   "streszczenie": "Padł „swoisty rekord” na SOR-ze w Krakowie. Takiego sylwestra dawno nie było"
-  },
-  {
-   "zrodlo": "RMF24",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Zapomnij na chwilę o Włoszech! Oto najciekawsze kierunki podróży na 2027 rok",
-   "url": "https://www.rmf24.pl/ciekawostki-rmf24/news-zapomnij-na-chwile-o-wloszech-oto-najciekawsze-kierunki-podr,nIdn,1031988",
-   "opublikowano": "2027-01-01T18:12:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:12:00 +0100",
-   "streszczenie": "Zapomnij na chwilę o Włoszech! Oto najciekawsze kierunki podróży na 2027 rok"
+   "tytul": "Nie miał prawa jazdy, uciekł po wypadku. Jest już w areszcie",
+   "url": "https://tvn24.pl/tvnwarszawa/praga-poludnie/warszawa-po-wypadku-na-grochowie-uciekl-pozniej-chcial-wymknac-sie-policjantom-trafil-do-aresztu-st9413948",
+   "opublikowano": "2027-01-02T08:11:31Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:11:31 GMT",
+   "streszczenie": "Policja odnalazła kierowcę podejrzanego o spowodowanie wypadku na Grochowie i ucieczkę z miejsca zdarzenia. Okazało się, że 18-latek nie posiadał prawa jazdy. Trafił do tymczasowego aresztu."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Uderzenia na Iran. Trump nie wyklucza ataku na Pickaxe Mountain",
-   "url": "https://tvn24.pl/swiat/usa-i-izrael-wznowily-ataki-na-iran-relacja-na-zywo-st9413865",
-   "opublikowano": "2027-01-02T00:24:06Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 00:24:06 GMT",
-   "streszczenie": "W piątek Stany Zjednoczone i Izrael przeprowadziły uderzenia w cele na terenie Iranu, co oznacza poważne wznowienie działań wojennych po miesiącach impasu w negocjacjach dotyczących Cieśniny Ormuz oraz irańskiego programu nuklearnego. Iran odpowiedział atakami rakietowymi na Tel Awiw. W tvn24.pl prowadzimy relację z wydarzeń na Bliskim Wschodzie."
+   "tytul": "Ceny paliw w sobotę",
+   "url": "https://tvn24.pl/biznes/moto/ceny-paliw-w-sobote-2-stycznia-2027-nowe-stawki-na-stacjach-benzyna-i-olej-napedowy-pb95-pb98-on-st9413934",
+   "opublikowano": "2027-01-02T08:07:30Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:07:30 GMT",
+   "streszczenie": "W sobotę, 2 stycznia na stacjach paliw benzyna i olej napędowy są droższe niż w czwartek. W nowym roku program Ceny Paliwa Niżej (CPN) będzie obowiązywał w ograniczonej formie i stawki mogą wzrosnąć już od 5 stycznia."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Donald Trump: Iran \"planował zamachy\" i chciał \"rozpylać fentanyl\"",
-   "url": "https://tvn24.pl/swiat/usa-i-izrael-przeprowadzily-nowe-uderzenia-na-cele-w-iranie-wczesniej-brytyjczycy-wycofali-personel-ambasady-st9413847",
-   "opublikowano": "2027-01-01T23:14:10Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 23:14:10 GMT",
-   "streszczenie": "Stany Zjednoczone i Izrael przeprowadziły uderzenia na cele w Iranie. Donald Trump mówi o \"operację, jakiej rzadko można było doświadczyć w nowożytnej historii wojskowości\". Atak poprzedziła rozmow Trumpa z premierem Izraela Gadim Ajzenkotem."
+   "tytul": "Historyczny nokaut w United Cup",
+   "url": "https://eurosport.tvn24.pl/tenis/united-cup-2027/2027/arthur-fery-wygral-bez-straty-gema-z-geoffreyem-blancaneaux-w-meczu-wielkiej-brytanii-z-francja-w-grupie-d-united-cup-2027_sto23368949/story.shtml",
+   "opublikowano": "2027-01-02T08:07:29Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:07:29 GMT",
+   "streszczenie": "Geoffrey Blancaneaux będzie chciał jak najszybciej zapomnieć o debiucie w United Cup. Francuz w słabym stylu przegrał w sobotę w Sydney z Brytyjczykiem Arthurem Ferym 0:6, 0:6. Spotkanie, pierwsze takie w dziejach tej imprezy, trwało zaledwie 51 minut."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Szybki transfer do Innsbrucku. Kiedy i o której godzinie kwalifikacje?",
-   "url": "https://eurosport.tvn24.pl/skoki-narciarskie/turniej-czterech-skoczni/2026-2027/kiedy-i-o-ktorej-godzinie-kwalifikacje-do-konkursu-w-innsbrucku_sto23368930/story.shtml",
-   "opublikowano": "2027-01-01T21:30:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 21:30:00 GMT",
-   "streszczenie": "Dobiegła końca niemiecka część Turnieju Czterech Skoczni, czas na przeprowadzkę do Austrii. W tym roku organizatorzy nie zaplanowali dnia przerwy między skokami w Garmisch-Partenkirchen a zawodami w Innsbrucku. Skoczkowie na słynnej Bergisel pojawią się już po kilkunastu godzinach. Kiedy i o której kwalifikacje do niedzielnego konkursu? Gdzie oglądać?"
+   "tytul": "Warszawa pozbywa się kopciuchów. Ratusz podał liczby",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-ostatni-rok-na-wymiane-piecow-na-wegiel-ile-kopciuchow-pozostalo-w-stolicy-st9413342",
+   "opublikowano": "2027-01-02T07:51:54Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:51:54 GMT",
+   "streszczenie": "W zasobie komunalnym pozostało jeszcze do wymiany 48 pieców niespełniających norm. Ich liczba spadła już o 97 procent. Stołeczny ratusz podsumowuje, że dotychczasowe działania przyniosły oczekiwany efekt: w ciągu dziewięciu lat zmniejszyły się średnioroczne stężenia niebezpiecznych pyłów w powietrzu."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Napastnik klubu Premier League zniknął bez śladu",
-   "url": "https://eurosport.tvn24.pl/pilka-nozna/premier-league/2026-2027/robinio-vaz-zniknal.-trener-hull-nie-widzial-francuskiego-pilkarza-od-dwoch-tygodni_sto23368933/story.shtml",
-   "opublikowano": "2027-01-01T20:57:11Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:57:11 GMT",
-   "streszczenie": "Niepokojące wieści z Anglii. Menedżer Hull Sergej Jakirović poinformował, że jego napastnik, 19-letni Francuz wypożyczony z AS Roma, Robinio Vaz, od niemal dwóch tygodni nie pojawił się w klubie. - To bardzo dziwna sytuacja - podkreślił Bośniak."
+   "tytul": "Drugie życie domków fińskich. Wiadomo, kto zajmie się ich prowadzeniem",
+   "url": "https://tvn24.pl/tvnwarszawa/mokotow/warszawa-drugie-zycie-domkow-finskich-wiadomo-kto-zajmie-sie-ich-prowadzeniem-st9413634",
+   "opublikowano": "2027-01-02T07:48:49Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:48:49 GMT",
+   "streszczenie": "Domki fińskie na Polu Mokotowskim przez lata czekały na modernizację. Pół roku temu udało się w końcu je odtworzyć, by mogły służyć mieszkańcom. Od tamtej pory nic się w nich jednak nie dzieje. Stołeczny ratusz wybrał instytucję, której powierzy opiekę nad tym miejscem."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "\"Trumienne\" kontra \"kapitał macierzyński\". Tak Władimir Putin \"ustawia priorytety\" w kraju",
-   "url": "https://tvn24.pl/swiat/trumienne-i-kapital-macierzynski-tak-wladimir-putin-ustawia-priorytety-w-rosji-st9413826",
-   "opublikowano": "2027-01-01T20:53:01Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:53:01 GMT",
-   "streszczenie": "W Rosji bardziej opłaca się zginąć niż urodzić dziecko - powiedział wieloletni korespondent w tym kraju Wacław Radziwinowicz w \"Faktach po Faktach\" w TVN24. Komentował orędzie Władimira Putina i jego życzenia, aby rodziło się więcej dzieci. Analizował także rolę rosyjskiej cerkwi w propagandzie Kremla."
+   "tytul": "Chwile grozy trenera norweskich skoczków. \"Bałem się o swoje życie\"",
+   "url": "https://eurosport.tvn24.pl/skoki-narciarskie/turniej-czterech-skoczni/2026-2027/skoki-narciarskie-garmisch-partenkirchen-2027.-wiatr-zerwal-siatke-ochronna.-trener-norwegow-rune-velta-przezyl-chwile-grozy_sto23368951/story.shtml",
+   "opublikowano": "2027-01-02T07:40:42Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:40:42 GMT",
+   "streszczenie": "Noworoczny konkurs skoków narciarskich w Garmisch-Partenkirchen mógł mieć fatalny finał dla Rune Velty. Silny wiatr zerwał na skoczni wielką siatkę ochronną i mocno wystraszył trenera Norwegów."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Holenderski mistrz błyszczy w błocie",
-   "url": "https://eurosport.tvn24.pl/kolarstwo-przelajowe/mathieu-van-der-poel-zdominowal-wyscig-przelajowy-w-belgijskim-baal_sto23368900/story.shtml",
-   "opublikowano": "2027-01-01T20:15:30Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:15:30 GMT",
-   "streszczenie": "Nowy rok, stary Mathieu van der Poel. Holenderski mistrz świata po raz kolejny pokazał, że w kolarstwie przełajowym nie ma sobie równych. W piątek zdominował toczony na wyjątkowo błotnistej trasie wyścig w belgijskim Baal."
+   "tytul": "480 milionów do wygrania",
+   "url": "https://tvn24.pl/biznes/pieniadze/eurojackpot-wyniki-losowania-i-wygrane-z-2-stycznia-2027-roku-jakie-liczby-padly-st9413943",
+   "opublikowano": "2027-01-02T07:38:40Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:38:40 GMT",
+   "streszczenie": "W piątek w Eurojackpot żaden z graczy nie wytypował poprawnie wszystkich liczb. Kumulacja rośnie do 480 milionów złotych. W Polsce najwyższe były wygrane czwartego stopnia. Oto wyniki losowania Eurojackpot z 2 stycznia 2027 roku."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Pożar dwóch hal magazynowych. Konstrukcje zawaliły się do środka",
-   "url": "https://tvn24.pl/olsztyn/ryn-pozar-dwoch-hal-magazynowych-konstrukcje-zawalily-sie-do-srodka-st9413835",
-   "opublikowano": "2027-01-01T20:05:02Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:05:02 GMT",
-   "streszczenie": "Około 60 strażaków gasi pożar hali magazynowej w Rynie w gminie Ostróda. Wewnątrz obiektów przechowywane były płody rolne i maszyny rolnicze."
+   "tytul": "Ponad 240 km/h przy Morskim Oku. Niszczycielski wiatr i setki interwencji",
+   "url": "https://tvn24.pl/tvnmeteo/polska/zniszczenia-po-nocnych-wichurach-w-gorach-ponad-240-km-h-przy-morskim-oku-st9413924",
+   "opublikowano": "2027-01-02T07:26:15Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:26:15 GMT",
+   "streszczenie": "W nocy południowa Polska zmagała się z bardzo silnym wiatrem, a ponad 600 razy musieli interweniować strażacy. - Najwięcej zdarzeń jest w powiatach górskich, które graniczą z Czechami i Słowacją - wskazał rzecznik Państwowej Straży Pożarnej Wojciech Gralec. Jedna osoba została ranna. Synoptyk tvnmeteo.pl Tomasz Wasilewski zwrócił uwagę na bardzo wysoką prędkość wiatru w Tatrach."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wielkie wyróżnienie. Bednarek piłkarzem roku w Portugalii",
-   "url": "https://eurosport.tvn24.pl/pilka-nozna/liga-portugal-betclic/2026-2027/jan-bednarek-pilkarzem-roku-ligi-portugalskiej-w-plebiscycie-o-jogo_sto23368918/story.shtml",
-   "opublikowano": "2027-01-01T19:24:49Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:24:49 GMT",
-   "streszczenie": "Kolejne, ogromne wyróżnienie dla Jana Bednarka. Obrońca FC Porto został wybrany najlepszym piłkarzem 2026 roku w lidze portugalskiej w plebiscycie dziennika \"O Jogo\". W najlepszej \"jedenastce\" roku znalazł się także drugi polski obrońca Smoków Jakub Kiwior."
+   "tytul": "Odermatt zmienił zdanie. Nie odpuści walki o Kryształową Kulę",
+   "url": "https://eurosport.tvn24.pl/narciarstwo-alpejskie/kranjska-gora/2027/marco-odermatt-zmienil-zdanie-i-wystartuje-w-kranjskiej-gorze.-nie-odpusci-walki-o-punkty-w-klasyfikacji-generalnej-pucharu-swiata_sto23368927/story.shtml",
+   "opublikowano": "2027-01-02T07:03:07Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:03:07 GMT",
+   "streszczenie": "Tylko 112 punktów w klasyfikacji generalnej alpejskiego Pucharu Świata dzieli Marco Odermatta od lidera Lucasa Pinheiro Braathena. Mimo że końca sezonu jeszcze nie widać, walka o Kryształową Kulę nabrała takich rumieńców, że Szwajcar postanowił zmienić zdanie i mimo wcześniejszych zapowiedzi o nieobecności w Kranjskiej Gorze, w sobotę pojawi się na stoku."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Orędzie",
-   "url": "https://tvn24.pl/polska/premier-donald-tusk-wyglosil-noworoczne-oredzie-mowil-o-rosji-prezydenckich-wetach-i-polskim-cudzie-st9413811",
-   "opublikowano": "2027-01-01T19:12:52Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:12:52 GMT",
-   "streszczenie": "To był rok udany, ale niełatwy - powiedział premier Donald Tusk w noworocznym orędziu. Mówił między innymi o wojnie w Ukrainie i aktach sabotażu w Polsce. W ocenie szefa rządu w nowym roku \"presja Rosji może znacząco wzrosnąć\". Przekonywał też, że 2027 \"będzie rokiem kolejnego polskiego cudu\". Podsumował również dotychczasowe działania rządu."
+   "tytul": "Rośnie antyrosyjska koalicja. Mistrzostwom świata grozi paraliż",
+   "url": "https://eurosport.tvn24.pl/hokej-na-lodzie/mistrzostwa-swiata/2027/bojkot-rosji-na-ms-w-hokeju-na-lodzie.-11-krajow-odmawia-gry-zmagania-w-niemczech-zagrozone_sto23368934/story.shtml",
+   "opublikowano": "2027-01-02T06:57:09Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:57:09 GMT",
+   "streszczenie": "Coraz więcej krajowych federacji zapowiada bojkot meczów z Rosją podczas mistrzostw świata w hokeju na lodzie. Taką deklarację złożyło już 11 z 16 państw, o czym poinformował niemiecki minister sportu Ronald Rauhe w rozmowie z portalem rbb24."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Sensacyjne przenosiny. Z Sopotu do najsilniejszej ligi Europy",
-   "url": "https://eurosport.tvn24.pl/koszykowka/liga-endesa/2026-2027/jakub-schenk-zagra-w-monbus-obradoiro-santiago-de-compostela-w-lidze-hiszpanskiej_sto23368921/story.shtml",
-   "opublikowano": "2027-01-01T18:54:59Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 18:54:59 GMT",
-   "streszczenie": "Jakub Schenk po trzech sezonach żegna się z Energą Treflem Sopot. Kapitan drużyny przenosi się do hiszpańskiej ACB, uznawanej za najsilniejszą ligę koszykarską w Europie. Jego nowym klubem ma zostać Monbus Obradoiro Santiago de Compostela."
+   "tytul": "Opóźnione loty, alerty o zagrożeniu. \"Praktyczny wymiar wielkiej geopolityki\"",
+   "url": "https://tvn24.pl/swiat/atak-usa-na-iran-jaka-jest-sytuacja-na-lotnisku-w-doha-st9413901",
+   "opublikowano": "2027-01-02T06:49:39Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:49:39 GMT",
+   "streszczenie": "Pojawiła się informacja, że należy oddalić się od okien, od witryn i unikać miejsc odsłoniętych - relacjonował z lotniska w Dosze dziennikarz TVN24 Michał Sznajder, który czeka na lot powrotny do kraju. Opisał sytuację podróżnych, którym kazano schronić się na jednym z korytarzy."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wypadek na treningu. Nie żyje brazylijski piłkarz",
-   "url": "https://eurosport.tvn24.pl/pilka-nozna/arthur-sales-nie-zyje.-brazylijski-pilkarz-mamelodi-sundowns-mial-24-lata_sto23368912/story.shtml",
-   "opublikowano": "2027-01-01T18:19:16Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 18:19:16 GMT",
-   "streszczenie": "Tragiczne wieści przekazał w Nowy Rok czołowy południowoafrykański klub piłkarski Mamelodi Sundowns. Nie żyje brazylijski piłkarz tego zespołu Arthur Sales. 24-latek zmarł wskutek poważnych obrażeń odniesionych podczas wypadku na treningu."
+   "tytul": "Szwajcar autorem pierwszego gola w 2027 roku w Premier League",
+   "url": "https://eurosport.tvn24.pl/pilka-nozna/premier-league/2026-2027/pilkarze-leeds-united-pokonali-everton-w-pierwszym-meczu-premier-league-w-2027-roku_sto23368945/story.shtml",
+   "opublikowano": "2027-01-02T06:26:46Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:26:46 GMT",
+   "streszczenie": "Bez niespodzianki na otwarcie 19. kolejki Premier League. Piłkarze Leeds United pokonali u siebie Everton 3:1. Pierwszą bramkę w nowym roku w rozgrywkach zdobył szwajcarski skrzydłowy gospodarzy Noah Okafor."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Radar i mapa opadów. Tu spadnie mokry śnieg i deszcz ze śniegiem",
-   "url": "https://tvn24.pl/tvnmeteo/prognoza/radar-i-mapa-opadow-tu-spadnie-mokry-snieg-i-deszcz-ze-sniegiem-st9413706",
-   "opublikowano": "2027-01-01T18:05:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 18:05:00 GMT",
-   "streszczenie": "Nadchodząca noc przyniesie mokry śnieg i deszcz ze śniegiem. Kolejna porcja opadów prognozowana jest na sobotę. W górach będzie obficie sypać, powieje także silny wiatr."
+   "tytul": "Wywiad USA o zagrożeniu ze strony Kuby. Media: wojsko szykuje się do drugiej serii ataków",
+   "url": "https://tvn24.pl/swiat/wywiad-usa-o-zagrozeniu-ze-strony-kuby-media-wojsko-szykuje-sie-do-drugiej-serii-atakow-st9413856",
+   "opublikowano": "2027-01-02T06:23:13Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:23:13 GMT",
+   "streszczenie": "Przedstawiciele władz USA, cytowani przez \"Wall Street Journal\", stwierdzili, że Stany Zjednoczone rozmieszczają ofensywny sprzęt wojskowy na wypadek, gdyby prezydent Donald Trump wydał rozkaz przeprowadzenia kolejnych uderzeń na Kubę. Szefowie służb wywiadowczych w liście do komisji Kongresu napisali, że Kuba jest przeciwnikiem zdolnym do zagrożenia interesom USA, w tym za pomocą systemów bezzałogowych."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Konsternacja po skoku Tomasiaka",
-   "url": "https://eurosport.tvn24.pl/skoki-narciarskie/turniej-czterech-skoczni/2026-2027/skoki-narciarskie-turniej-czterech-skoczni.-maciej-maciusiak-skomentowal-przerwany-po-1.-serii-konkurs-w-ga-pa_sto23368906/story.shtml",
-   "opublikowano": "2027-01-01T17:54:41Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 17:54:41 GMT",
-   "streszczenie": "Dobry skok na 135 metrów i ósme miejsce Kacpra Tomasiaka w Garmisch-Partenkirchen, a na twarzy trenera Macieja Maciusiaka konsternacja. O jej powody zapytał reporter Eurosportu Mateusz Kędzierski. Selekcjoner polskiej kadry opowiedział, co działo się podczas skoku najlepszego z Biało-Czerwonych i zaraz po tym, jak 19-latek wylądował."
+   "tytul": "Ostrzeżenie polskiego MSZ. \"Możliwe zakłócenia\"",
+   "url": "https://tvn24.pl/polska/ostrzezenie-polskiego-msz-w-zwiazku-z-atakiem-na-iran-mozliwe-zaklocenia-st9413908",
+   "opublikowano": "2027-01-02T06:00:27Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:00:27 GMT",
+   "streszczenie": "Polskie Ministerstwo Spraw Zagranicznych za pomocą systemu Odyseusz ostrzega podróżnych przed \"możliwymi zakłóceniami w ruchu lotniczym w całym regionie\"."
   },
   {
    "zrodlo": "TVN24",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "List do premiera Węgier po zabójstwie 9-letniej Romki. \"Czasami nie potrzeba wielkich słów\"",
-   "url": "https://tvn24.pl/swiat/list-do-premiera-wegier-po-zabojstwie-9-letniej-romki-podziekowano-za-wazny-gest-st9413776",
-   "opublikowano": "2027-01-01T17:51:16Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 17:51:16 GMT",
-   "streszczenie": "Dziękuję za empatię i za przypomnienie, że życie każdego dziecka, niezależnie od jego pochodzenia, ma taką samą wartość - napisał prezes Stowarzyszenia Romów w Polsce w liście do premiera Węgier. Podziękował mu za jego postawę po brutalnym zabójstwie 9-letniej Romki na Węgrzech."
+   "tytul": "\"Kulawa kaczka\", kompromis i paraliż. 2027 rok będzie trudny",
+   "url": "https://tvn24.pl/swiat/donald-trump-traci-moc-prognoza-polityczna-na-2027-rok-w-usa-st9400611",
+   "opublikowano": "2027-01-02T05:51:33Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 05:51:33 GMT",
+   "streszczenie": "Z czym Donald Trump nie będzie umiał się pogodzić?"
   },
   {
-   "zrodlo": "TVN24",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Sabalenka wzmacnia sztab byłym trenerem legendy",
-   "url": "https://eurosport.tvn24.pl/tenis/aryna-sabalenka-dolaczyla-do-sztabu-severina-luthiego-bylego-trenera-rogera-federera_sto23368874/story.shtml",
-   "opublikowano": "2027-01-01T17:11:42Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 17:11:42 GMT",
-   "streszczenie": "Do sztabu Aryny Sabalenki dołączył Severin Luthi, były wieloletni trener i współtwórca sukcesów Rogera Federera. 50-letni Szwajcar będzie współpracował z Antonem Dubrovem, szkoleniowcem czterokrotnej mistrzyni wielkoszlemowej."
+   "tytul": "Radosław Sikorski zabrał głos po ataku USA na Iran. \"Przypominam o stanowczym apelu\"",
+   "url": "https://wiadomosci.onet.pl/swiat/radoslaw-sikorski-zabral-glos-po-ataku-usa-na-iran-przypominam-o-apelu/kl0z10l",
+   "opublikowano": "2027-01-02T08:19:43Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:19:43 GMT",
+   "streszczenie": "Radosław Sikorski przekazał, że polscy dyplomaci przebywający w Iranie są \"cali i zdrowi\". Wcześniej, w nocy z piątku na sobotę, USA rozpoczęły kolejną odsłonę wojny z Iranem."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Kolejne państwa Zatoki Perskiej pod ostrzałem. Iran odpowiada na ataki",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/kolejne-panstwa-zatoki-perskiej-pod-ostrzalem-iran-odpowiada-na-ataki/",
-   "opublikowano": "2027-01-02T03:31:00Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:31:00 +0100",
-   "streszczenie": "Władze Arabii Saudyjskiej, Zjednoczonych Emiratów Arabskich, Kuwejtu i Jordanii poinformowały w sobotę o atakach rakietowych na terytorium ich krajów. Wcześniej irański Korpus Strażników Rewolucji Islamskiej poinformował, że w ramach odwetu przystępuje do uderzeń na Izrael oraz amerykańskie bazy w regionie."
+   "tytul": "\"Ten rak musi zostać wyeliminowany\". Trump stawia na ryzykowny scenariusz. Nie ma już nic do stracenia",
+   "url": "https://wiadomosci.onet.pl/swiat/ten-rak-musi-zostac-wyeliminowany-trump-stawia-na-ryzykowny-scenariusz-nie-ma-juz-nic/g65j81e",
+   "opublikowano": "2027-01-02T08:04:03Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:04:03 GMT",
+   "streszczenie": "Donald Trump traci wprawdzie kontrolę nad Waszyngtonem, ale jest zdeterminowany, by pokazać światu, że nie stracił apetytu na wojnę. Nie ulega wątpliwości, że prezydent USA postrzega obecnie obalenie irańskiego reżimu jako swoją spuściznę."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Nowy premier Izraela wezwał sojuszników. \"Stworzenie nowej rzeczywistości na Bliskim Wschodzie\"",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/nowy-premier-izraela-wezwal-sojusznikow-stworzenie-nowej-rzeczywistosci-na-bliskim-wschodzie/",
-   "opublikowano": "2027-01-02T02:03:00Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 03:03:00 +0100",
-   "streszczenie": "Premier Izraela Gadi Ajzenkot poinformował, że celem wznowionych ataków na Iran jest długofalowe osłabienie zdolności nuklearnych i wojskowych reżimu w Teheranie. Stwierdził, że Iran w ostatnim czasie przyspieszył pracę nad pozyskaniem broni jądrowej i innej broni masowego rażenia. Wezwał przy tym sojuszników do stworzenia nowej rzeczywistości na Bliskim Wschodzie."
+   "tytul": "Polityczne podsumowanie roku ze \"Stanem Wyjątkowym\". Obie części",
+   "url": "https://wiadomosci.onet.pl/kraj/podsumowanie-roku-ze-stanem-wyjatkowym-pierwsza-czesc-juz-w-drugi-dzien-swiat/e9zb6q5",
+   "opublikowano": "2027-01-02T08:00:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:00:00 GMT",
+   "streszczenie": "Twórcy podcastu \"Stan Wyjątkowy\" w pełnym, konstytucyjnym składzie przyglądają się temu, co czeka nas na polskiej scenie politycznej w 2027 r. W części pierwszej opowiadali o kulisach koalicji i przygotowaniach Donalda Tuska do tegorocznych wyborów. W drugiej części skupili się na opozycji. Obie części specjalnego wydania \"Stanu Wyjątkowego\" są już dostępne."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "\"Operacja na dużą skalę\". Trwają działania przeciwko Iranowi. Media: Użyto \"matki wszystkich bomb\"",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/wznowienie-operacji-na-duza-skale-bombowce-b1-wyruszyly-z-usa/",
-   "opublikowano": "2027-01-02T00:59:00Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 01:59:00 +0100",
-   "streszczenie": "Bombardowania Iranu stanowią wznowienie Operacji Epicka Furia na dużą skalę - podała telewizja Fox News, powołując się na urzędnika administracji Trumpa. Z kolei stacja CNN przekazała, że w trakcie uderzeń użyto matki wszystkich bomb. Tymczasem Dowództwo Centralne USA poinformowało o rozpoczęciu dużych operacji bojowych przeciwko Korpusowi Strażników Rewolucji Islamskiej."
+   "tytul": "Podsumowanie roku ze \"Stanem Wyjątkowym\". Część druga: Braun niszczy Kaczyńskiego",
+   "url": "https://wiadomosci.onet.pl/tylko-w-onecie/podsumowanie-roku-ze-stanem-wyjatkowym-czesc-druga-braun-niszczy-kaczynskiego/9e71leq",
+   "opublikowano": "2027-01-02T07:59:08Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:59:08 GMT",
+   "streszczenie": "To jest specjalne wydanie słuchowiska politycznego \"Stan Wyjątkowy\". Wszyscy prowadzący — Andrzej Stankiewicz, Dominika Długosz, Kamil Dziubka i Jacek Gądek — spotykają się razem w studiu, by politycznie podsumować mijający rok. W części pierwszej twórcy \"Stanu Wyjątkowego\" opowiadali o kulisach koalicji i przygotowaniach Donalda Tuska do tegorocznych wyborów, które znów będą grą o wszystko. To jest część druga, poświęcona opozycji. Bo prawica także ma swój plan na wybory: trochę razem, ale bardziej oddzielnie."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Irańskie ataki odwetowe na Izrael. \"Silne eksplozje w centrum Tel Awiwu\"",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/trwaja-iranskie-ataki-na-izrael-media-slychac-eksplozje-i-syreny/",
-   "opublikowano": "2027-01-01T23:46:00Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 00:46:00 +0100",
-   "streszczenie": "W odpowiedzi na nowe ataki sił Izraela i USA na cele w Iranie, armia irańska rozpoczęła uderzenia rakietowe przeciwko Izraelowi - poinformowały w nocy z piątku na sobotę irańskie media. Jak podała AFP, w Jerozolimie i Tel Awiwie słuchać było eksplozje, a wcześniej syreny alarmowe. Irańska agencja Nour, cytowana przez Ansę przekazała, że trwają też ataki na bazy sił USA na Bliskim Wschodzie."
+   "tytul": "Iran miał planować zamachy? USA ujawniają nowe dokumenty",
+   "url": "https://wiadomosci.onet.pl/swiat/iran-mial-planowac-zamachy-usa-ujawniaja-nowe-dokumenty/9jbmzdx",
+   "opublikowano": "2027-01-02T07:47:29Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:47:29 GMT",
+   "streszczenie": "Biały Dom opublikował pierwsze odtajnione dokumenty wywiadu USA na temat planów irańskich zamachów. Wynika z nich, że Iran w ciągu kilku tygodni może mieć dość materiału, by uzbroić w broń chemiczną lub biologiczną co najmniej jedną rakietę."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Trump potwierdza ataki na Iran. Opublikował oświadczenie",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-02/trump-potwierdza-ataki-na-iran-opublikowal-oswiadczenie/",
-   "opublikowano": "2027-01-01T23:35:00Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 00:35:00 +0100",
-   "streszczenie": "Donald Trump opublikował oświadczenie, w którym potwierdził, że w piątek wieczorem Stany Zjednoczone przeprowadziły atak na Iran z użyciem rakiet, lotnictwa i dronów. Ostrzegł, że jeśli Iran zaatakuje energetykę w regionie, jego energetyka i infrastruktura zostaną jednocześnie unicestwione."
+   "tytul": "Izrael i USA zaatakowały Iran. Teheran odpowiada [RELACJA NA ŻYWO]",
+   "url": "https://wiadomosci.onet.pl/swiat/izrael-i-usa-znow-zaatakowaly-iran-relacja-na-zywo/bjew9d9",
+   "opublikowano": "2027-01-02T07:31:56Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:31:56 GMT",
+   "streszczenie": "Seria eksplozji w kilku irańskich miastach, w tym w Teheranie — Stany Zjednoczone i Izrael dokonały nowego uderzenia na Iran. Jak donosi portal Axios jednym z celów miał być przywódca Iranu Modżtaba Chamenei. Teheran prowadzi uderzenia odwetowe m.in. na Izrael, Katar, Bahrajn, Oman i Zjednoczone Emiraty Arabskie. Zapraszamy do śledzenia relacji na żywo."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Wyniki Lotto na 1 stycznia 2027. Sprawdź szczęśliwe liczby",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/wyniki-lotto-na-1-stycznia-2027-sprawdz-szczesliwe-liczby/",
-   "opublikowano": "2027-01-01T22:21:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 23:21:00 +0100",
-   "streszczenie": "W piątek, 1 stycznia 2027 roku, odbyły się losowania gier liczbowych prowadzonych przez Totalizator Sportowy. Które liczby okazały się szczęśliwe? Podajemy wyniki losowania: Ekstra Pensja, Ekstra Premia, EuroJackpot, Kaskada, Mini Lotto, Multi Multi."
+   "tytul": "Uderzenie ostatniej szansy. To dlatego Trump zaatakował Iran",
+   "url": "https://wiadomosci.onet.pl/tylko-w-onecie/uderzenie-ostatniej-szansy-to-dlatego-trump-zaatakowal-iran/wpr5q4z",
+   "opublikowano": "2027-01-02T07:15:26Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:15:26 GMT",
+   "streszczenie": "Donald Trump zadeklarował, że nie chce rozmów, tylko zwycięstwa. Ale mimo demonstracji siły i zrzucenia bomb na dziesiątki celów w Iranie długofalowego zwycięstwa nie osiągnie, a do rozmów i tak w końcu będzie musiał ponownie zasiąść."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "\"Chrzanisz od rzeczy\". Spięcie polityków w studiu \"Debaty Gozdyry\"",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/chrzanisz-od-rzeczy-spiecie-w-polsat-news-w-tle-dzialania-nato/",
-   "opublikowano": "2027-01-01T21:04:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 22:04:00 +0100",
-   "streszczenie": "- Jak mogłeś być wiceministrem spraw zagranicznych, nie rozumiejąc takiej podstawowej sprawy? - pytał w Debacie Gozdyry Adam Szejnfeld (KO) posła Jana Dziedziczaka (PiS). Spięcie dotyczyło działań w zakresie polityki bezpieczeństwa UE i stanowiska Polski w kwestiach związanych z zagrożeniem rosyjskim. - Chrzanisz od rzeczy - zarzucił swojemu oponentowi senator."
+   "tytul": "Od stycznia 2027 r. abonament RTV droższy. Rząd opóźnia likwidację opłat",
+   "url": "https://wiadomosci.onet.pl/kraj/abonament-rtv-mial-zniknac-a-zdrozeje-tyle-bedzie-kosztowal-w-2027-r/zckk9ff",
+   "opublikowano": "2027-01-02T07:00:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:00:00 GMT",
+   "streszczenie": "Abonament RTV w 2027 r. będzie droższy. Mimo zapowiedzi likwidacji abonamentu radiowo-telewizyjnego od 1 stycznia wzrosną opłaty zarówno za radio, jak i telewizor. Więcej zapłacą również osoby korzystające z niezarejestrowanych odbiorników. Nadal jednak nie wszyscy muszą płacić abonament RTV."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Potężny pożar na Mazurach. W akcji udział bierze kilkudziesięciu strażaków",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/potezny-pozar-w-warminsko-mazurskim-w-akcji-udzial-bierze-60-strazakow/",
-   "opublikowano": "2027-01-01T20:11:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 21:11:00 +0100",
-   "streszczenie": "Pożar hali magazynowej w Rynie wybuchł w piątek wieczorem. Z ogniem walczy około 60 strażaków. - Nie ma osób poszkodowanych ani zagrożenia innych obiektów - przekazał Szymon Pawłowski z warmińsko-mazurskiej straży pożarnej."
+   "tytul": "Kto jest liderem prawicy? Polacy nie mają wątpliwości",
+   "url": "https://wiadomosci.onet.pl/kraj/kto-jest-liderem-prawicy-polacy-zabrali-glos-sondaz/l43lxrd",
+   "opublikowano": "2027-01-02T06:54:51Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:54:51 GMT",
+   "streszczenie": "Zdaniem największej grupy Polaków to prezes PiS Jarosław Kaczyński jest głównym liderem polskiej prawicy — tak wynika z nowego sondażu Instytutu Badań Pollster przeprowadzonego na zlecenie \"Super Expressu\"."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Marsze w rocznicę urodzin Stepana Bandery. Demonstracje w Kijowie i we Lwowie",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/marsze-w-rocznice-urodzin-bandery-demonstracje-w-kijowie-i-lwowie/",
-   "opublikowano": "2027-01-01T19:38:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:38:00 +0100",
-   "streszczenie": "W Kijowie i we Lwowie odbyły się marsze poświęcone Stepanowi Banderze, przywódcy ukraińskich nacjonalistów odpowiedzialnych za czystki etniczne na ludności polskiej na Wołyniu i w Galicji Wschodniej. 1 stycznia przypada 118. rocznica urodzin Bandery."
+   "tytul": "Iran odpowiada na ataki USA. Uderzył w Dubaj. Jedna osoba nie żyje",
+   "url": "https://wiadomosci.onet.pl/swiat/iran-odpowiada-na-ataki-usa-uderzyl-w-dubaj-jedna-osoba-nie-zyje/120x4b7",
+   "opublikowano": "2027-01-02T06:11:30Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:11:30 GMT",
+   "streszczenie": "Jedna osoba zginęła, a dwie zostały ranne po tym, jak w Dubaju odłamki rakiet uderzyły w budynek. Informacje te przekazały miejscowe władze."
   },
   {
-   "zrodlo": "Polsat News",
+   "zrodlo": "Onet Wiadomości",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Noworoczne orędzie premiera Tuska. \"Rok 2027 ekstremalnie wymagający\"",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/noworoczne-oredzie-premiera-donalda-tuska/",
-   "opublikowano": "2027-01-01T19:00:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:00:00 +0100",
-   "streszczenie": "- Wiem, że ten rok będzie rokiem kolejnego polskiego cudu. Pracujemy nad tym od rana do nocy - zadeklarował premier Donald Tusk w noworocznym orędziu. - Musimy też być bardzo skupieni, odporni na kłamstwa i robić swoje. To będzie krytyczny czas - dodał. Szef polskiego rządu wymienił też zagrożenia, z jakimi przyjdzie się zmierzyć w 2027 roku."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "\"Wiele punktów stycznych\". Rzeczniczka KO o rozmowach PSL z partią Mentzena",
-   "url": "https://www.polsatnews.pl/gosc-wydarzen/2027-01-01/rzeczniczka-ko-o-deklaracjach-wyborczych-szanujemy-prawo-koalicjantow/",
-   "opublikowano": "2027-01-01T18:58:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:58:00 +0100",
-   "streszczenie": "- Polskie Stronnictwo Ludowe jest partią konserwatywną. Na pewno ma wiele punktów stycznych z Nową Nadzieją - mówiła w Gościu Wydarzeń Dorota Łoboda. Rzeczniczka KO wskazała też okoliczności, po spełnieniu których Donald Tusk będzie zachęcał PSL i Nową Lewicę do startu ze wspólnej listy."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ujawniono notatkę wywiadu USA ws. Kuby. Wskazano na Chiny i Rosję",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/amerykanski-wywiad-o-powiazaniach-kuby-wskazano-dwa-mocarstwa/",
-   "opublikowano": "2027-01-01T17:36:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 18:36:00 +0100",
-   "streszczenie": "Kuba i Nikaragua opierają rozwój swoich programów dotyczących dronów na wsparciu z Chin, a także z Rosji - informuje agencja Reutera, powołując się na odtajnione dane wywiadu USA. Według ocen amerykańskich służb, Pekin traktuje dostarczanie komponentów jako wsparcie swoich partnerów o niskim ryzyku."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Noworoczne plany i postanowienia polityków. Często przewija się jeden temat",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/noworoczne-plany-i-postanowienia-politykow-wiele-z-nich-dotyczy-wyborow/",
-   "opublikowano": "2027-01-01T17:08:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 18:08:00 +0100",
-   "streszczenie": "Politycy podzielili się noworocznymi postanowieniami i planami. Premier Donald Tusk przekazał, że chce wygrać w nadciągających wyborach parlamentarnych. Sławomir Mentzen z Konfederacji również odwołał się do wyborów. Czeka nas bardzo ciężka kampania wyborcza, a po niej być może, jeszcze cięższe rozmowy koalicyjne - napisał polityk."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "\"Środki w celu ochrony suwerenności\". Chiny zapowiedziały działania odwetowe po decyzji USA",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/srodki-w-celu-ochrony-suwerennosci-chiny-zapowiedzialy-dzialania-odwetowe-po-decyzji-usa/",
-   "opublikowano": "2027-01-01T17:00:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 18:00:00 +0100",
-   "streszczenie": "Chińskie ministerstwo handlu zapowiedziało działania odwetowe po podpisaniu przez prezydenta USA Donalda Trumpa ustawy zakazującej wprowadzania chińskich samochodów na amerykański rynek. Amerykańscy ustawodawcy uzasadniają nowe regulacje obawami o miejsca pracy i bezpieczeństwo narodowe."
-  },
-  {
-   "zrodlo": "Polsat News",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Deklaracja Zełenskiego ws. ewentualnego ataku Rosji. \"Będziemy gotowi ich wesprzeć\"",
-   "url": "https://www.polsatnews.pl/wiadomosc/2027-01-01/deklaracja-prezydenta-ukrainy-ws-ataku-rosji-bedziemy-gotowi-ich-wesprzec/",
-   "opublikowano": "2027-01-01T15:01:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 16:01:00 +0100",
-   "streszczenie": "- Będziemy gotowi ich wesprzeć. Wspierali nas podczas tej wojny - zadeklarował Wołodymyr Zełenski zapytany o to, czy udzieli pomocy europejskim państwom w przypadku rosyjskiego ataku. Prezydent Ukrainy zapewnił, że Kijów jest za wprowadzeniem prawdziwego zawieszenia broni, a nawet trwałego zakończenia walk, wzdłuż obecnej linii frontu. - Ale Putin nie jest gotowy - dodał."
+   "tytul": "USA zrzuciły na irańską wyspę \"matkę wszystkich bomb\". Taki miały cel",
+   "url": "https://wiadomosci.onet.pl/swiat/media-w-usa-na-iranska-wyspe-farsi-zrzucono-matke-wszystkich-bomb/y7h25wb",
+   "opublikowano": "2027-01-02T05:40:55Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 05:40:55 GMT",
+   "streszczenie": "Jak informują amerykańskie media, w tym \"Wall Street Journal\", amerykańskie siły zrzuciły GBU-43, nazywaną \"matką wszystkich bomb\", na irańską wyspę Farsi. Leży ona w Zatoce Perskiej, na której znajduje się baza marynarki wojennej Korpusu Strażników Rewolucji Islamskiej (IRGC)."
   },
   {
    "zrodlo": "Onet Wiadomości",
@@ -2189,114 +2150,84 @@
    "streszczenie": "Lekki wiatr, wysoka temperatura odczuwalna i nieznaczne zachmurzenie? Warszawa 02.01.2027 - czy możemy liczyć na świetną pogodę? Czy powinniśmy oczekiwać opadów deszczu? Oto pogoda na dziś - sprawdź, czy warto wziąć parasol. Oto pogoda w mieście Warszawa!"
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Toruń: Jaka pogoda na dziś? Prognoza w dniu 02.01.2027",
-   "url": "https://wiadomosci.onet.pl/kujawsko-pomorskie/torun-prognoza-pogody-w-dniu-02012027/gre6yt5",
-   "opublikowano": "2027-01-02T04:03:31Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:31 GMT",
-   "streszczenie": "Lekki wiatr, wysoka temperatura odczuwalna i nieznaczne zachmurzenie? Toruń 02.01.2027 - czy możemy liczyć na świetną pogodę? Czy powinniśmy oczekiwać opadów deszczu? Oto pogoda na dziś - sprawdź, czy warto wziąć parasol. Oto pogoda w mieście Toruń!"
+   "tytul": "Eksplozje w Dubaju, odwołane loty. MSZ ostrzega podróżnych",
+   "url": "https://wydarzenia.interia.pl/bliski-wschod/news-eksplozje-w-dubaju-odwolane-loty-msz-ostrzega-podroznych,nId,23595344",
+   "opublikowano": "2027-01-02T08:04:38Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:04:38 GMT",
+   "streszczenie": "W Dubaju ponownie słychać eksplozje - informuje agencja AFP. Wcześniej podawano, że po uderzeniu w budynek odłamków rakiety w mieście zginęła jedna osoba - obywatel Indii, a dwie zostały ranne. Niektóre linie lotnicze odwołują loty do Abu Zabi czy Dubaju. \"Możliwe zakłócenia w ruchu lotniczym w całym regionie\" - apeluje do podróżnych polski MSZ. Tymczasem występują problemy ze stroną systemu ostrzegania Odyseusz."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Szczecin - 02.01.2027. Pogoda na dziś",
-   "url": "https://wiadomosci.onet.pl/szczecin/szczecin-prognoza-pogody-w-dniu-02012027/vqw98x8",
-   "opublikowano": "2027-01-02T04:03:30Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:30 GMT",
-   "streszczenie": "Szczecin. Prognoza pogody w twoim mieście. Jak będzie pogoda na zewnątrz w dniu 02.01.2027? Przedstawiamy najnowsze przewidywania meteorologów. Województwo zachodniopomorskie - jaka jest aktualna prognoza pogody?"
+   "tytul": "ZUS wydał komunikat. Od stycznia istotne zmiany w zasiłkach",
+   "url": "https://wydarzenia.interia.pl/kraj/news-zus-wydal-komunikat-od-stycznia-istotne-zmiany-w-zasilkach,nId,23594425",
+   "opublikowano": "2027-01-02T07:30:02Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:30:02 GMT",
+   "streszczenie": "Zakład Ubezpieczeń Społecznych opublikował komunikat, w którym przypomina o wchodzących w życie od stycznia zmianach w zasiłkach. Chodzi przede wszystkim o przepisy, które pod pewnymi warunkami pozwolą na pracę zarobkową podczas zwolnienia lekarskiego z powodu własnej choroby bez utraty prawa do zasiłku."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Rzeszów - jakiej pogody możemy się spodziewać 02.01.2027?",
-   "url": "https://wiadomosci.onet.pl/rzeszow/rzeszow-prognoza-pogody-w-dniu-02012027/420s4ry",
-   "opublikowano": "2027-01-02T04:03:29Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:29 GMT",
-   "streszczenie": "Lekki wiatr, wysoka temperatura odczuwalna i nieznaczne zachmurzenie? Rzeszów 02.01.2027 - czy możemy liczyć na świetną pogodę? Czy powinniśmy oczekiwać opadów deszczu? Oto pogoda na dziś - sprawdź, czy warto wziąć parasol. Oto pogoda w mieście Rzeszów!"
+   "tytul": "Iran odgraża się USA. \"Mocne uderzenie\", \"historyczna lekcja\"",
+   "url": "https://wydarzenia.interia.pl/bliski-wschod/news-iran-odgraza-sie-usa-mocne-uderzenie-historyczna-lekcja,nId,23595335",
+   "opublikowano": "2027-01-02T06:59:58Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:59:58 GMT",
+   "streszczenie": "\"Mocnym uderzeniem\", \"historyczną lekcją\" oraz \"wojną wykraczającej poza granice\" grozi USA i Izraelowi Mohsen Rezaji, sekretarz Najwyższej Rady Bezpieczeństwa Narodowego Iranu. W piątek amerykańskie i izraelskie siły wznowiły uderzenia przeciwko Teheranowi. Celem ataku miał być najwyższy irański przywódca Modżtaba Chamenei."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Poznań - prognoza pogody w dniu 02.01.2027",
-   "url": "https://wiadomosci.onet.pl/poznan/poznan-prognoza-pogody-w-dniu-02012027/pjd3e6z",
-   "opublikowano": "2027-01-02T04:03:27Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:27 GMT",
-   "streszczenie": "Poznań. Prognoza pogody w twoim mieście. Jak będzie pogoda na zewnątrz w dniu 02.01.2027? Przedstawiamy najnowsze przewidywania meteorologów. Województwo wielkopolskie - jaka jest aktualna prognoza pogody?"
+   "tytul": "Iran pod ostrzałem USA i Izraela. Są nowe informacje o ofiarach",
+   "url": "https://wydarzenia.interia.pl/bliski-wschod/news-iran-pod-ostrzalem-usa-i-izraela-sa-nowe-informacje-o-ofiara,nId,23595337",
+   "opublikowano": "2027-01-02T06:31:38Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:31:38 GMT",
+   "streszczenie": "W amerykańsko-izraelskim ataku na południu Iranu zginęło co najmniej 13 osób, a 20 zostało rannych - poinformowały w sobotę władze prowincji Fars. Irańskie media donoszą również o ofiarach w portowym mieście Bandar-Abbas, położonym w pobliżu strategicznej cieśniny Ormuz."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Opole - jakiej pogody możemy się spodziewać 02.01.2027?",
-   "url": "https://wiadomosci.onet.pl/opole/opole-prognoza-pogody-w-dniu-02012027/mv04jdv",
-   "opublikowano": "2027-01-02T04:03:26Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:26 GMT",
-   "streszczenie": "Prognoza pogody dla miasta Opole. Co przyniesie aura w dniu 02.01.2027? Prezentujemy najnowsze przewidywania meteorologów. Prognoza pogody - województwo opolskie. Czy warunki dziś pozwolą na spokojny spacer? Sprawdzamy."
+   "tytul": "USA i Izrael wznowiły ataki na Iran. Śledź relację na żywo",
+   "url": "https://wydarzenia.interia.pl/kraj/na-zywo-usa-i-izrael-wznowily-ataki-na-iran-sledz-relacje-na-zywo,nzId,9591",
+   "opublikowano": "2027-01-02T06:27:58Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:27:58 GMT",
+   "streszczenie": "Siły zbrojne USA i Izraela przeprowadziły w piątek uderzenia na wiele celów w Iranie. Prezydent Stanów Zjednoczonych Donald Trump poinformował, że w piątek wieczorem siły jego kraju przeprowadziły atak na Iran z użyciem rakiet, lotnictwa i dronów. Teheran odpowiedział uderzeniami odwetowymi. Sytuacja jest dynamiczna. Śledź w Interii relację na żywo!"
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Olsztyn. Prognoza pogody w dniu 02.01.2027",
-   "url": "https://wiadomosci.onet.pl/olsztyn/olsztyn-prognoza-pogody-w-dniu-02012027/mckqys4",
-   "opublikowano": "2027-01-02T04:03:22Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:22 GMT",
-   "streszczenie": "Olsztyn - jaka będzie pogoda w twoim mieście? Czy aura w dniu 02.01.2027 sprzyjać będzie przebywaniu na świeżym powietrzu? Sprawdź, jaka pogoda czeka nas dziś. Prezentujemy najnowsze informacje meteorologiczne. Prognoza pogody - województwo warmińsko-mazurskie."
+   "tytul": "Co się wydarzy w polskiej polityce w 2027 roku?",
+   "url": "https://wydarzenia.interia.pl/felietony/news-piec-kluczowych-pytan-na-2027-rok-w-polskiej-polityce,nId,23594280",
+   "opublikowano": "2027-01-02T06:07:22Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:07:22 GMT",
+   "streszczenie": "Zabawę w przewidywania można z grubsza podzielić na dwie grupy. Jedna to prosta projekcja istniejących trendów (nic nowego się nie wydarzy), druga to odważne założenia (zazwyczaj błędne) prowadzące do odważnych tez. Co więc wydarzy się w polskiej polityce w 2027 roku?"
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Lublin. Prognoza pogody w dniu 02.01.2027",
-   "url": "https://wiadomosci.onet.pl/lublin/lublin-prognoza-pogody-w-dniu-02012027/g3qgj1j",
-   "opublikowano": "2027-01-02T04:03:20Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:20 GMT",
-   "streszczenie": "Lublin. Jaka będzie pogoda w mieście? Czy w dniu 02.01.2027 przydadzą się nam parasole? Przedstawiamy najnowsze przewidywania meteorologów. Województwo lubelskie - jaka jest aktualna prognoza pogody?"
+   "tytul": "Nowe informacje ws. protestu przed TK. Radna pokazała dokument",
+   "url": "https://wydarzenia.interia.pl/kraj/news-nowe-informacje-ws-protestu-przed-tk-radna-pokazala-dokument,nId,23595332",
+   "opublikowano": "2027-01-02T06:05:22Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:05:22 GMT",
+   "streszczenie": "Zgromadzenie publiczne przed Trybunałem Konstytucyjnym zostało zarejestrowane na kolejny okres - od 6 stycznia do 30 listopada 2027 roku. Informację o przyjęciu zgłoszenia takiego zgromadzenia zamieszczono w BIP warszawskiego Ratusza."
   },
   {
-   "zrodlo": "Onet Wiadomości",
+   "zrodlo": "Interia Fakty",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Łódź - jakiej pogody możemy się spodziewać 02.01.2027?",
-   "url": "https://wiadomosci.onet.pl/lodz/lodz-prognoza-pogody-w-dniu-02012027/fc73zdc",
-   "opublikowano": "2027-01-02T04:03:19Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:19 GMT",
-   "streszczenie": "Łódź - czy dzisiejsza pogoda będzie sprzyjać mieszkańcom? Czy w dniu 02.01.2027 przydadzą się nam parasole? Pokazujemy najnowsze przewidywania meteorologów. Województwo łódzkie - prognoza pogody."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Kraków: Jaka pogoda na dziś? Prognoza w dniu 02.01.2027",
-   "url": "https://wiadomosci.onet.pl/krakow/krakow-prognoza-pogody-w-dniu-02012027/s16j5bq",
-   "opublikowano": "2027-01-02T04:03:17Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:17 GMT",
-   "streszczenie": "Kraków - jaka będzie pogoda w twoim mieście? Czy aura w dniu 02.01.2027 sprzyjać będzie przebywaniu na świeżym powietrzu? Sprawdź, jaka pogoda czeka nas dziś. Prezentujemy najnowsze informacje meteorologiczne. Prognoza pogody - województwo małopolskie."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Kielce. Prognoza pogody w dniu 02.01.2027",
-   "url": "https://wiadomosci.onet.pl/kielce/kielce-prognoza-pogody-w-dniu-02012027/49tz0tm",
-   "opublikowano": "2027-01-02T04:03:14Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:14 GMT",
-   "streszczenie": "Prognoza pogody dla miasta Kielce. Co przyniesie aura w dniu 02.01.2027? Prezentujemy najnowsze przewidywania meteorologów. Prognoza pogody - województwo świętokrzyskie. Czy warunki dziś pozwolą na spokojny spacer? Sprawdzamy."
-  },
-  {
-   "zrodlo": "Onet Wiadomości",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Katowice - 02.01.2027. Prognoza pogody w mieście",
-   "url": "https://wiadomosci.onet.pl/slask/katowice-prognoza-pogody-w-dniu-02012027/cd4dlnj",
-   "opublikowano": "2027-01-02T04:03:14Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 04:03:14 GMT",
-   "streszczenie": "Katowice. Prognoza pogody w twoim mieście. Jak będzie pogoda na zewnątrz w dniu 02.01.2027? Przedstawiamy najnowsze przewidywania meteorologów. Województwo śląskie - jaka jest aktualna prognoza pogody?"
+   "tytul": "\"Nie wolno nam się zgodzić\". Premier Izraela zabrał głos po ataku na Iran",
+   "url": "https://wydarzenia.interia.pl/bliski-wschod/news-nie-wolno-nam-sie-zgodzic-premier-izraela-zabral-glos-po-ata,nId,23595334",
+   "opublikowano": "2027-01-02T05:25:10Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 05:25:10 GMT",
+   "streszczenie": "Stanowiłyby zagrożenie dla Izraela, Stanów Zjednoczonych i wolnego świata. To sytuacja, na którą nie wolno nam się zgodzić - mówił premier Izraela Gadi Eisenkot uzasadniając piątkowy atak. Według niego Iran w ostatnim czasie przyspieszył pracę nad pozyskaniem broni jądrowej i innej broni masowego rażenia. Eisenkot wskazywał, że celem nowej fali uderzeń jest zadanie Teheranowi \"znaczącego i długotrwałego ciosu\"."
   },
   {
    "zrodlo": "Interia Fakty",
@@ -2316,7 +2247,7 @@
    "url": "https://wydarzenia.interia.pl/bliski-wschod/news-iranskie-ataki-odwetowe-na-izrael-media-slychac-eksplozje-i,nId,23595331",
    "opublikowano": "2027-01-01T23:57:37Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 23:57:37 GMT",
-   "streszczenie": "W odpowiedzi na nowe ataki sił Izraela i USA na cele w Iranie, armia irańska rozpoczęła ataki rakietowe przeciwko Izraelowi - podały w nocy z piątku na sobotę irańskie media. Jak podała AFP, w Jerozolimie i Tel Awiwie słuchać było eksplozje, a wcześniej syreny alarmowe."
+   "streszczenie": "W odpowiedzi na nowe ataki sił Izraela i USA na cele w Iranie, armia irańska rozpoczęła ataki rakietowe przeciwko Izraelowi - podały w nocy z piątku na sobotę irańskie media. Jak podała AFP, w Jerozolimie i Tel Awiwie słychać było eksplozje, a wcześniej syreny alarmowe."
   },
   {
    "zrodlo": "Interia Fakty",
@@ -2369,84 +2300,104 @@
    "streszczenie": "Groźne zdarzenie drogowe z udziałem biskupa kieleckiego Jana Piotrowskiego. Do kolizji doszło w piątek na wysokości miejscowości Kobylniki - potwierdziła Interii policja. - Ksiądz biskup wyszedł bez szwanku. Nic mu się nie stało - powiedział w rozmowie z portalem \"Echo Dnia\" rzecznik prasowy diecezji kieleckiej."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Most Krymski po ukraińskich atakach. Jest nowe nagranie, widać zniszczenia",
-   "url": "https://wydarzenia.interia.pl/ukraina-rosja/news-most-krymski-po-ukrainskich-atakach-jest-nowe-nagranie-widac,nId,23595195",
-   "opublikowano": "2027-01-01T20:57:25Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:57:25 GMT",
-   "streszczenie": "Ruch na Moście Krymskim został wznowiony, mimo że konstrukcja przeprawy ma liczne odkształcenia. Skalę zniszczeń widać na nagraniach z trasy, które pojawiły się w sieci. To efekt systematycznych ukraińskich ataków na kluczowy dla Rosji most."
+   "tytul": "Artur Bartkiewicz: Orędzie Tuska to zapowiedź jego planu na wybory",
+   "url": "https://www.rp.pl/komentarze/art45707121-artur-bartkiewicz-oredzie-tuska-to-zapowiedz-jego-planu-na-wybory",
+   "opublikowano": "2027-01-02T08:16:52Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 09:16:52 +0100",
+   "streszczenie": "Konstrukcja orędzia Donalda Tuska jest wyraźną zapowiedzią strategii premiera i Koalicji Obywatelskiej na nadchodzące wybory parlamentarne. Tematem przewodnim będzie bezpieczeństwo i obrona dorobku obecnej koalicji rządzącej."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Trump \"rozważa kolejną interwencję\"? Doniesienia z amerykańskich kręgów",
-   "url": "https://wydarzenia.interia.pl/bliski-wschod/news-trump-rozwaza-kolejna-interwencje-nowe-doniesienia-i-pilna-r,nId,23595312",
-   "opublikowano": "2027-01-01T20:33:13Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:33:13 GMT",
-   "streszczenie": "Donald Trump rozmawiał z premierem Izraela Gadim Eisenkotem na temat Iranu - donosi Axios. Według jednego ze źródeł portalu Waszyngton \"rozważa kolejną interwencję\" w tym kraju, do której mógłby dołączyć również Tel Awiw. W trakcie wcześniejszego spotkania prezydenta USA z doradcami \"omówiono potrzebę przygotowań\" do tego typu operacji - twierdzi anonimowy urzędnik."
+   "tytul": "Jak bezpiecznie kupować w internecie i nie paść ofiarą oszustów",
+   "url": "https://www.rp.pl/konsumenci/art45704381-jak-bezpiecznie-kupowac-w-internecie-i-nie-pasc-ofiara-oszustow",
+   "opublikowano": "2027-01-02T08:00:36Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 09:00:36 +0100",
+   "streszczenie": "Jakie prawa przysługują konsumentowi, który otrzymał towar niezgodny z opisem? Czy bank zwróci pieniądze wypłacone oszustowi za pomocą blika? Do kogo należy kierować zawiadomienia o podejrzanych stronach sprzedażowych? Odpowiedzi w poradniku „Rz”."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Tragiczny początek roku pod Otwockiem. Zginęła 17-latka",
-   "url": "https://wydarzenia.interia.pl/mazowieckie/news-tragiczny-poczatek-roku-pod-otwockiem-zginela-17-latka,nId,23595197",
-   "opublikowano": "2027-01-01T20:02:54Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:02:54 GMT",
-   "streszczenie": "17-latka zginęła w wypadku, do którego doszło w piątek we wsi Dąbrówka w powiecie otwockim - potwierdziła Interii policja. Za kierownicą siedział 18-letni mężczyzna, który - z niewyjaśnionych dotąd przyczyn -na prostym odcinku drogi stracił panowanie nad pojazdem. Sprawę badają służby."
+   "tytul": "Piotr Zaremba: W polskiej polityce pewniki trzeba odłożyć do szuflady",
+   "url": "https://www.rp.pl/plus-minus/art45702681-piotr-zaremba-w-polskiej-polityce-pewniki-trzeba-odlozyc-do-szuflady",
+   "opublikowano": "2027-01-02T08:00:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 09:00:00 +0100",
+   "streszczenie": "Po prawej stronie wcale nie wszyscy grają na utworzenie wspólnego, stabilnego rządu po tegorocznych wyborach."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Polacy wybrali najbardziej wpływowego polityka. Zacięty bój o fotel lidera",
-   "url": "https://wydarzenia.interia.pl/kraj/news-polacy-wybrali-najbardziej-wplywowego-polityka-zaciety-boj-o,nId,23595189",
-   "opublikowano": "2027-01-01T19:25:27Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:25:27 GMT",
-   "streszczenie": "Karol Nawrocki i Donald Tusk zdominowali zestawienie najbardziej wpływowych polityków w Polsce. W sondażu United Surveys by IBRiS dla Wirtualnej Polski obaj uzyskali niemal identyczny wynik, a różnica między nimi mieści się w granicach błędu statystycznego. Pozostałych polityków pozostawili w tyle."
+   "tytul": "USA zrzuciły „matkę wszystkich bomb” na irańską wyspę Farsi",
+   "url": "https://www.rp.pl/konflikty-zbrojne/art45707081-usa-zrzucily-matke-wszystkich-bomb-na-iranska-wyspe-farsi",
+   "opublikowano": "2027-01-02T07:59:59Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:59:59 +0100",
+   "streszczenie": "Ostatni raz USA użyły GBU-43, nazywanej „matką wszystkich bomb”, dekadę temu podczas konfliktu w Afganistanie. Tym razem potężny ładunek został zrzucony na wyspę Farsi, gdzie mieści się baza wojskowa Iranu."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "\"Chciałbym do bólu szczerze przedstawić\". Orędzie premiera Tuska",
-   "url": "https://wydarzenia.interia.pl/kraj/news-chcialbym-do-bolu-szczerze-przedstawic-oredzie-premiera-tusk,nId,23595193",
-   "opublikowano": "2027-01-01T19:02:13Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:02:13 GMT",
-   "streszczenie": "-Musimy być bardzo skupieni, odporni na kłamstwa i robić swoje. To będzie krytyczny czas. Pierwszy taki od roku 1989 - powiedział premier Donald Tusk w noworocznym orędziu. Wymienił też zagrożenia, z jakimi przyjdzie nam się zmierzyć w 2027 roku. - W pełni poznamy znaczenie słów \"doktryna Gierasimowa\" czy inaczej \"wojna nowej generacji\" - dodał premier. Jak stwierdził, \"to już się zaczęło\"."
+   "tytul": "Po atakach USA i Izraela Iran grozi tankowcom. Ogłosił zakaz zawijania do terminali",
+   "url": "https://www.rp.pl/konflikty-zbrojne/art45707131-po-atakach-usa-i-izraela-iran-grozi-tankowcom-oglosil-zakaz-zawijania-do-terminali",
+   "opublikowano": "2027-01-02T07:34:37Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:34:37 +0100",
+   "streszczenie": "Irański Korpus Strażników Rewolucji Islamskiej ogłosił, że od soboty od godz. 14.30 czasu polskiego (17.00 w Iranie) tankowce nie mogą zawijać do terminali w Zatoce Perskiej i Zatoce Omańskiej. Zagroził atakiem na jednostki, które naruszą zakaz, i poinformował o uderzeniach na cele w Bahrajnie i Omanie."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Rosja grozi kolejnemu europejskiemu krajowi. \"Maksymalnie się zbliżyli\"",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-rosja-grozi-kolejnemu-europejskiemu-krajowi-maksymalnie-sie,nId,23595172",
-   "opublikowano": "2027-01-01T18:16:33Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 18:16:33 GMT",
-   "streszczenie": "Rosja ponownie odgraża się Holandii. - Królestwo Niderlandów zbliżyło się maksymalnie do statusu uczestnika konfliktu zbrojnego - ocenił rosyjski ambasador w tym kraju Władimir Tarabrin. Ma to związek z doniesieniami o udziale firmy Destinus w atakach przeprowadzanych przez Ukrainę na agresora. Prokuratura nie dopatrzyła się jednak żadnych nieprawidłowości."
+   "tytul": "USA i Izrael zaatakowały Iran. W Bangladeszu otwarto ogień do protestujących",
+   "url": "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45707071-usa-i-izrael-zaatakowaly-iran-w-bangladeszu-otwarto-ogien-do-protestujacych",
+   "opublikowano": "2027-01-02T07:17:33Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:17:33 +0100",
+   "streszczenie": "Przedstawiamy przegląd najważniejszych wydarzeń mijającej nocy: USA i Izrael uderzają w Iran, a Demokraci w Kongresie przygotowują prawo, które powstrzyma ataki; służby bezpieczeństwa w środkowym Bangladeszu otworzyły ogień do zwolenników obalonej premier Sheikh Hasiny; prawie pół tysiąca zdarzeń w trakcie nocnej wichury w województwie małopolskim."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Trump złożył podpis, Chiny grzmią. \"Działania odwetowe\"",
-   "url": "https://wydarzenia.interia.pl/zagranica/news-trump-zlozyl-podpis-chiny-grzmia-dzialania-odwetowe,nId,23595180",
-   "opublikowano": "2027-01-01T17:43:06Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 17:43:06 GMT",
-   "streszczenie": "Chińskie Ministerstwo Handlu zagroziło Stanom Zjednoczonym odwetem po podpisaniu przez Donalda Trumpa ustawy zakazującej wprowadzania chińskich samochodów na amerykański rynek co najmniej do 2042 roku - podała agencja Reutera. Emocje między państwami budzi też inny dokument. Mówiąc o nim, Trump ostrzegał przed \"III wojną światową\"."
+   "tytul": "Donald Trump: Na 70 proc. Modżtaba Chamenei został zabity",
+   "url": "https://www.rp.pl/konflikty-zbrojne/art45707091-donald-trump-na-70-proc-modztaba-chamenei-zostal-zabity",
+   "opublikowano": "2027-01-02T06:54:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:54:00 +0100",
+   "streszczenie": "Prezydent Donald Trump potwierdził, że podczas przeprowadzonego przez wojska USA i Izraela wznowionego ataku na Iran wzięto na cel irańskie władze, w tym najwyższego przywódcę Modżtabę Chameneiego. W rozmowie z „The New York Times” Trump ocenił, iż jest „50 do 50, może 70 do 30” szans, że Chamenei zginął."
   },
   {
-   "zrodlo": "Interia Fakty",
+   "zrodlo": "Rzeczpospolita",
    "kategoria": "NEWS",
    "region": "poland",
-   "tytul": "Ksiądz nie zapuka do każdych drzwi. W wielu parafiach obowiązują formularze",
-   "url": "https://wydarzenia.interia.pl/religia/news-ksiadz-nie-zapuka-do-kazdych-drzwi-coraz-wiecej-parafii-zmie,nId,23594318",
-   "opublikowano": "2027-01-01T17:30:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 17:30:00 GMT",
-   "streszczenie": "Kolęda 2026/2027 w wielu parafiach rozpocznie się tuż po Nowym Roku. Nie wszędzie jednak ksiądz zapuka do drzwi bez wcześniejszego zgłoszenia. Kiedy można spodziewać się wizyty duszpasterskiej i jak przygotować się na przyjęcie kapłana?"
+   "tytul": "Sondaż: Co trzeci Polak uważa, że pod koniec 2027 roku premierem będzie Tusk",
+   "url": "https://www.rp.pl/polityka/art45707061-sondaz-co-trzeci-polak-uwaza-ze-pod-koniec-2027-roku-premierem-bedzie-tusk",
+   "opublikowano": "2027-01-02T06:48:10Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:48:10 +0100",
+   "streszczenie": "Niemal połowa Polaków spodziewa się, że w 2027 roku dojdzie do zmiany premiera - wynika z sondażu SW Research dla rp.pl."
+  },
+  {
+   "zrodlo": "Rzeczpospolita",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "W 2027 r. czeka nas „zaćmienie stulecia”. Kolejnego takiego większość ludzkości może nie dożyć",
+   "url": "https://www.rp.pl/nauka/art45706221-w-2027-r-czeka-nas-zacmienie-stulecia-kolejnego-takiego-wiekszosc-ludzkosci-moze-nie-dozyc",
+   "opublikowano": "2027-01-02T06:13:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:13:00 +0100",
+   "streszczenie": "W tym roku czeka nas „zaćmienie stulecia”. 2 sierpnia Słońce zostanie zakryte przez Księżyc, w efekcie czego w części Europy, Afryki i Bliskiego Wschodu podziwiać będzie można całkowite zaćmienie. W Egipcie potrwa ono ponad 6 minut. Kolejne tak długie zaćmienie pojawi się dopiero w 2114 r."
+  },
+  {
+   "zrodlo": "Rzeczpospolita",
+   "kategoria": "NEWS",
+   "region": "poland",
+   "tytul": "Rząd chce surowiej traktować pijanych kierowców. Podwójna kara za dwie ofiary",
+   "url": "https://www.rp.pl/wypadki/art45696171-rzad-chce-surowiej-traktowac-pijanych-kierowcow-podwojna-kara-za-dwie-ofiary",
+   "opublikowano": "2027-01-02T05:57:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:57:00 +0100",
+   "streszczenie": "Po zmianie kodeksu karnego pijani kierowcy mają rzadziej unikać więzienia. Resort sprawiedliwości liczy się z tym, że za kraty może trafiać dodatkowo ok. 4,2 tys. kierowców rocznie."
   },
   {
    "zrodlo": "Rzeczpospolita",
@@ -2499,104 +2450,24 @@
    "streszczenie": "„Po dekadach irańskiego mordowania, terroru i wymuszeń długie czekanie dobiegło końca” – napisał Donald Trump w oświadczeniu po nowych uderzeniach USA na Iran. Prezydent nazwał Strażników Rewolucji „rakiem”, który trzeba wykorzenić, i ostrzegł Teheran przed atakami na energetykę w regionie."
   },
   {
-   "zrodlo": "Rzeczpospolita",
+   "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "USA i Izrael zaatakowały Iran. Celem w Meszhedzie miał być najwyższy przywódca kraju",
-   "url": "https://www.rp.pl/konflikty-zbrojne/art45706911-usa-i-izrael-zaatakowaly-iran-celem-w-meszhedzie-mial-byc-najwyzszy-przywodca-kraju",
-   "opublikowano": "2027-01-01T23:09:00Z",
-   "opublikowano_surowe": "Sat, 02 Jan 2027 00:09:00 +0100",
-   "streszczenie": "Stany Zjednoczone i Izrael przeprowadziły w piątek późnym wieczorem czasu polskiego zmasowane uderzenia na Iran. Według mediów w Meszhedzie Izrael próbował zabić najwyższego przywódcę Iranu Modżtabę Chameneiego. Donald Trump ogłosił, że „długie czekanie dobiegło końca”. Iran odpowiedział ostrzałem rakietowym Izraela."
+   "region": "warsaw",
+   "tytul": "Warszawa pozbywa się kopciuchów. Ratusz podał liczby",
+   "url": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-ostatni-rok-na-wymiane-piecow-na-wegiel-ile-kopciuchow-pozostalo-w-stolicy-st9413342",
+   "opublikowano": "2027-01-02T07:51:54Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:51:54 GMT",
+   "streszczenie": "W zasobie komunalnym pozostało jeszcze do wymiany 48 pieców niespełniających norm. Ich liczba spadła już o 97 procent. Stołeczny ratusz podsumowuje, że dotychczasowe działania przyniosły oczekiwany efekt: w ciągu dziewięciu lat zmniejszyły się średnioroczne stężenia niebezpiecznych pyłów w powietrzu."
   },
   {
-   "zrodlo": "Rzeczpospolita",
+   "zrodlo": "TVN Warszawa",
    "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Donald Trump rozważa kolejne uderzenia na Kubę. Pentagon przygotowuje plany",
-   "url": "https://www.rp.pl/konflikty-zbrojne/art45706891-donald-trump-rozwaza-kolejne-uderzenia-na-kube-pentagon-przygotowuje-plany",
-   "opublikowano": "2027-01-01T22:34:23Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 23:34:23 +0100",
-   "streszczenie": "Amerykańskie siły zbrojne przygotowują się na możliwość przeprowadzenia drugiej rundy ataków na Kubę – informuje „Wall Street Journal”. Jak twierdzi dziennik, Donald Trump liczy, że groźba dalszych działań militarnych skłoni władze w Hawanie do ustępstw."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Manifestacja przed TK pozostaje na kolejny rok. Jest decyzja",
-   "url": "https://www.rp.pl/sady-i-trybunaly/art45706851-manifestacja-przed-tk-pozostaje-na-kolejny-rok-jest-decyzja",
-   "opublikowano": "2027-01-01T21:26:34Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 22:26:34 +0100",
-   "streszczenie": "Warszawski Ratusz zarejestrował zgromadzenie przed Trybunałem Konstytucyjnym do 30 listopada 2027 roku. Wcześniej spór o możliwość kontynuowania protestu rozstrzygały sądy, uchylając decyzję władz miasta o odmowie przedłużenia zgody."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Brytyjczycy wycofali personel ambasady z Iranu. Trump rozważa, czy wznowić uderzenia",
-   "url": "https://www.rp.pl/konflikty-zbrojne/art45706841-brytyjczycy-wycofali-personel-ambasady-z-iranu-trump-rozwaza-czy-wznowic-uderzenia",
-   "opublikowano": "2027-01-01T20:47:18Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 21:47:18 +0100",
-   "streszczenie": "Donald Trump rozmawiał z premierem Izraela Gadim Eisenkotem o Iranie, a w piątek ma ponownie naradzać się z doradcami nad ewentualnym wznowieniem uderzeń. Decyzja jeszcze nie zapadła. Wielka Brytania tymczasem prewencyjnie wycofała personel swojej ambasady w Teheranie."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "NATO rozszerza system obrony powietrznej o Finlandię",
-   "url": "https://www.rp.pl/konflikty-zbrojne/art45706791-nato-rozszerza-system-obrony-powietrznej-o-finlandie",
-   "opublikowano": "2027-01-01T19:59:17Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:59:17 +0100",
-   "streszczenie": "Z nowym rokiem Finlandia włączyła się do zintegrowanego systemu obrony powietrznej i przeciwrakietowej NATO. Wzmocnienie nadzoru nad północną flanką sojuszu następuje po incydencie z rosyjskim pociskiem, który naruszył fińską przestrzeń powietrzną."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Donald Tusk w orędziu: rok 2027 będzie ekstremalnie wymagający. „To będzie krytyczny czas”",
-   "url": "https://www.rp.pl/polityka/art45706761-donald-tusk-w-oredziu-rok-2027-bedzie-ekstremalnie-wymagajacy-to-bedzie-krytyczny-czas",
-   "opublikowano": "2027-01-01T19:07:13Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 20:07:13 +0100",
-   "streszczenie": "Rok 2027 będzie ekstremalnie wymagający, a presja Rosji może znacząco wzrosnąć – ostrzegł Donald Tusk w noworocznym orędziu. Premier przekonywał, że Polska już mierzy się z rosyjską „wojną nowej generacji”, a weta prezydenta odbierają rządowi część narzędzi do walki z nią. Obok ostrzeżeń przedstawił bilans 2026 r., który nazwał udanym."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Leon XIV w Nowy Rok upomniał się o chrześcijan z Mozambiku. Ścięto 34 mężczyzn",
-   "url": "https://www.rp.pl/kosciol/art45706731-leon-xiv-w-nowy-rok-upomnial-sie-o-chrzescijan-z-mozambiku-scieto-34-mezczyzn",
-   "opublikowano": "2027-01-01T18:48:41Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:48:41 +0100",
-   "streszczenie": "Pierwszego dnia 2027 roku papież Leon XIV upomniał się o chrześcijan z północnego Mozambiku. Przed świętami dżihadyści powiązani z Państwem Islamskim uprowadzili z kaplicy w prowincji Niassa około 50 mężczyzn, a 34 z nich znaleziono później ściętych. Papież wezwał władze do ochrony życia i wolności religijnej, a w homilii przestrzegł przed „kultem władzy”."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Andrzej Domański: Mimo weta prezydenta wrócimy do obniżki podatku PIT",
-   "url": "https://www.rp.pl/budzet-i-podatki/art45706721-andrzej-domanski-mimo-weta-prezydenta-wrocimy-do-obnizki-podatku-pit",
-   "opublikowano": "2027-01-01T18:41:38Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:41:38 +0100",
-   "streszczenie": "Rząd ponownie podejmie próbę obniżenia podatków dla części podatników, po tym jak po koniec listopada prezydent Karol Nawrocki zablokował zmiany w PIT – zapowiada Andrzej Domański, wicepremier, minister finansów i gospodarki."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Drony Kuby niepokoją amerykański wywiad. Służby ostrzegają Kongres",
-   "url": "https://www.rp.pl/konflikty-zbrojne/art45706661-drony-kuby-niepokoja-amerykanski-wywiad-sluzby-ostrzegaja-kongres",
-   "opublikowano": "2027-01-01T18:21:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:21:00 +0100",
-   "streszczenie": "Kuba dysponuje zdolnościami, które mogą stanowić zagrożenie dla USA – wynika z odtajnionego listu szefów amerykańskich agencji wywiadowczych. Służby zwracają uwagę na rozwój kubańskiego programu dronowego i współpracę Hawany z innymi państwami."
-  },
-  {
-   "zrodlo": "Rzeczpospolita",
-   "kategoria": "NEWS",
-   "region": "poland",
-   "tytul": "Ukryty Ład. Recenzja nowego tomu poezji Michała Muszalika",
-   "url": "https://www.rp.pl/plus-minus/art45703181-ukryty-lad-recenzja-nowego-tomu-poezji-michala-muszalika",
-   "opublikowano": "2027-01-01T18:18:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 19:18:00 +0100",
-   "streszczenie": "Bilet do Buffalo symbolizuje radość, ale i nadzieję, gdyż okazuje się czymś zaskakującym."
+   "region": "warsaw",
+   "tytul": "Drugie życie domków fińskich. Wiadomo, kto zajmie się ich prowadzeniem",
+   "url": "https://tvn24.pl/tvnwarszawa/mokotow/warszawa-drugie-zycie-domkow-finskich-wiadomo-kto-zajmie-sie-ich-prowadzeniem-st9413634",
+   "opublikowano": "2027-01-02T07:48:49Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:48:49 GMT",
+   "streszczenie": "Domki fińskie na Polu Mokotowskim przez lata czekały na modernizację. Pół roku temu udało się w końcu je odtworzyć, by mogły służyć mieszkańcom. Od tamtej pory nic się w nich jednak nie dzieje. Stołeczny ratusz wybrał instytucję, której powierzy opiekę nad tym miejscem."
   },
   {
    "zrodlo": "TVN Warszawa",
@@ -2727,26 +2598,6 @@
    "opublikowano": "2026-12-31T11:43:54Z",
    "opublikowano_surowe": "Thu, 31 Dec 2026 11:43:54 GMT",
    "streszczenie": "Na ostatnim odcinku drugiej linii metra na Bemowie trwają odbiory i kontrole nadzoru budowlanego. \"Jeśli wszystko pójdzie zgodnie z planem, pod koniec stycznia pojedziemy już metrem do stacji Karolin\" - poinformował prezydent Warszawy Rafał Trzaskowski."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Udawali, że dzwonią z banku. Mieszkaniec Otwocka stracił 440 tysięcy",
-   "url": "https://tvn24.pl/tvnwarszawa/okolice/warszawa-udawali-ze-dzwonia-z-banku-mieszkaniec-otwocka-stracil-440-tysiecy-st9411838",
-   "opublikowano": "2026-12-31T10:30:23Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 10:30:23 GMT",
-   "streszczenie": "Para z Warszawy miała podszywać się pod pracowników banku, by wyłudzać pieniądze. Śledczy trafili na jej trop poprzez sprawę mieszkańca Otwocka, który stracił 440 tysięcy złotych. Ich zdaniem, ofiarami oszustwa padło co najmniej osiem osób, a szkody mogą sięgać łącznie dwóch milionów złotych."
-  },
-  {
-   "zrodlo": "TVN Warszawa",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Pijany kierowca uderzył w drzewo. Twierdził, że nie prowadził auta",
-   "url": "https://tvn24.pl/tvnwarszawa/bialoleka/warszawa-pijany-kierowca-uderzyl-w-drzewo-twierdzil-ze-nie-prowadzil-auta-st9411734",
-   "opublikowano": "2026-12-31T09:47:13Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 09:47:13 GMT",
-   "streszczenie": "W drugi dzień świąt Bożego Narodzenia nietrzeźwy kierowca wjechał w drzewo na warszawskiej Białołęce. Później próbował przekonać policjantów, że to nie on prowadził auto. Został zatrzymany i usłyszał zarzut. Grozi mu deportacja."
   },
   {
    "zrodlo": "RMF24 Warszawa",
@@ -2902,6 +2753,16 @@
    "zrodlo": "Gazeta Stołeczna",
    "kategoria": "NEWS",
    "region": "warsaw",
+   "tytul": "Metro, największa wystawa w Polsce i kolejne zmiany w centrum. Co zburzą, co zbudują w Warszawie w 2027 roku",
+   "url": "https://warszawa.wyborcza.pl/warszawa/7,54420,33199192,co-zburza-a-co-zbuduja-w-2027-r-w-warszawie-czy-wystartowac.html",
+   "opublikowano": "2027-01-02T05:52:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 05:52:00 GMT",
+   "streszczenie": "Pięć hoteli, trzy stacje metra, dwa wieżowce, wielki basen... i start inwestycji za miliard zł. Będziemy też oglądać widowiskowe rozbiórki i finisz inwestycji zapowiadanej od kilkunastu lat. Tak się zapowiada 2027 rok w Warszawie."
+  },
+  {
+   "zrodlo": "Gazeta Stołeczna",
+   "kategoria": "NEWS",
+   "region": "warsaw",
    "tytul": "Ponad 20 milionów gastroturystów i 110 milionów złotych długów. Kulinarna bańka Warszawy pęka",
    "url": "https://warszawa.wyborcza.pl/warszawa/7,54420,32490235,21-milionow-turystow-i-110-mln-zl-dlugow-dwie-twarzy-warszawskiej.html",
    "opublikowano": "2027-01-02T05:00:00Z",
@@ -3037,16 +2898,6 @@
    "opublikowano": "2026-12-30T18:39:00Z",
    "opublikowano_surowe": "Wed, 30 Dec 2026 18:39:00 GMT",
    "streszczenie": "Od czwartku 31 grudnia Warszawiacy będą mogli szusować po wyremontowanym stoku narciarskim w Ośrodku Górka Szczęśliwicka - informuje stołeczny ratusz."
-  },
-  {
-   "zrodlo": "Gazeta Stołeczna",
-   "kategoria": "NEWS",
-   "region": "warsaw",
-   "tytul": "Rekord wszech czasów na lotnisku w Modlinie. \"Na 2027 rok dostaliśmy nowe zadanie\"",
-   "url": "https://warszawa.wyborcza.pl/warszawa/7,54420,33199056,rekord-wszech-czasow-na-lotnisku-w-modlinie-na-2027-rok-dostalismy.html",
-   "opublikowano": "2026-12-30T16:51:00Z",
-   "opublikowano_surowe": "Wed, 30 Dec 2026 16:51:00 GMT",
-   "streszczenie": "Lotnisko Modlin pobiło historyczny rekord i po raz pierwszy od otwarcia 14 lat temu odprawiło 4 mln podróżnych w jednym roku. W następnym sezonie szykuje się kolejny, bo Ryanair będzie mieć w tutejszej bazie już dziewięć samolotów, a Wizz Air dołoży trzeci. Czy zaczną się też inwestycje?"
   },
   {
    "zrodlo": "TechCrunch",
@@ -3602,6 +3453,106 @@
    "zrodlo": "Spider’s Web",
    "kategoria": "Tech",
    "region": "poland",
+   "tytul": "Zeszpecili wybrzeże Bałtyku, teraz pora na Tatry. \"Najwyżej położony hotel tej klasy w Polsce\"",
+   "url": "https://spidersweb.pl/2027/01/hotel-salamandra-widok-tatry.html",
+   "opublikowano": "2027-01-02T08:17:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 09:17:00 +0100",
+   "streszczenie": "Zeszpecili wybrzeże Bałtyku, teraz pora na Tatry. \"Najwyżej położony hotel tej klasy w Polsce\""
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Chcesz wykupić subskrypcję Google Gemini? Sprawdź, ile i za co zapłacisz",
+   "url": "https://spidersweb.pl/2027/01/google-gemini-ai-plus-pro-cennik-abonament-subskrypcja-2027.html",
+   "opublikowano": "2027-01-02T08:00:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 09:00:00 +0100",
+   "streszczenie": "Chcesz wykupić subskrypcję Google Gemini? Sprawdź, ile i za co zapłacisz"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Fotowoltaika wyprzedziła wiatr w Polsce. Zwycięstwo jest jednak dość dziwne",
+   "url": "https://spidersweb.pl/2027/01/fotowoltaika-wyprzedzila-wiatr-polska-2026.html",
+   "opublikowano": "2027-01-02T07:45:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:45:00 +0100",
+   "streszczenie": "Fotowoltaika wyprzedziła wiatr w Polsce. Zwycięstwo jest jednak dość dziwne"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Microsoft każe płacić za kolejne funkcje. Dostało się aplikacjom, które są z nami od dekad",
+   "url": "https://spidersweb.pl/2027/01/microsoft-paint-notatnik-platne-funkcje-ai.html",
+   "opublikowano": "2027-01-02T07:30:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:30:00 +0100",
+   "streszczenie": "Microsoft każe płacić za kolejne funkcje. Dostało się aplikacjom, które są z nami od dekad"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Apple zabezpiecza dostawy pamięci na lata. Nam zostaje figa z makiem",
+   "url": "https://spidersweb.pl/2027/01/apple-micron-dostawy-pamieci-lpddr5x.html",
+   "opublikowano": "2027-01-02T07:15:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:15:00 +0100",
+   "streszczenie": "Apple zabezpiecza dostawy pamięci na lata. Nam zostaje figa z makiem"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Czipy Nvidii są kradzione na potęgę. No to czas na lokalizatory",
+   "url": "https://spidersweb.pl/2027/01/nvidia-kradziez-przemyt-czipow-rozwiazanie-usa-lokalizatory.html",
+   "opublikowano": "2027-01-02T07:02:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:02:00 +0100",
+   "streszczenie": "Czipy Nvidii są kradzione na potęgę. No to czas na lokalizatory"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Mam 3 powerbanki i wszystkie rozładowane. Przez rok pisałem o bezpieczeństwie, a sam oblałem test",
+   "url": "https://spidersweb.pl/2027/01/bezpieczenstwo-polakow-rachunek-sumienia.html",
+   "opublikowano": "2027-01-02T06:47:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:47:00 +0100",
+   "streszczenie": "Mam 3 powerbanki i wszystkie rozładowane. Przez rok pisałem o bezpieczeństwie, a sam oblałem test"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Jak zmienić media społecznościowe? Wystarczy posłuchać polskiego zespołu",
+   "url": "https://spidersweb.pl/2027/01/muzyka-konca-lata-male-dionizje-opinia.html",
+   "opublikowano": "2027-01-02T06:31:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:31:00 +0100",
+   "streszczenie": "Jak zmienić media społecznościowe? Wystarczy posłuchać polskiego zespołu"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Wszechświat mógł tworzyć własne wehikuły czasu. Fizyk mówi, jak działały",
+   "url": "https://spidersweb.pl/2027/01/wszechswiat-mogl-tworzyc-wlasne-wehikuly-czasu.html",
+   "opublikowano": "2027-01-02T06:16:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:16:00 +0100",
+   "streszczenie": "Wszechświat mógł tworzyć własne wehikuły czasu. Fizyk mówi, jak działały"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "iPhone Duo w 2027 roku. Już kupić czy nadal czekać?",
+   "url": "https://spidersweb.pl/2027/01/iphone-duo-czy-warto-kupic-2027-rok.html",
+   "opublikowano": "2027-01-02T06:01:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:01:00 +0100",
+   "streszczenie": "iPhone Duo w 2027 roku. Już kupić czy nadal czekać?"
+  },
+  {
+   "zrodlo": "Spider’s Web",
+   "kategoria": "Tech",
+   "region": "poland",
    "tytul": "Wystarczy wejść na zhakowaną stronę. Hakerzy na żywo budują atak na iPhone’y z iOS 27, który kradnie zalogowane sesje",
    "url": "https://spidersweb.pl/2027/01/d0wnp0ur-iphone-luka-bezpieczenstwa.html",
    "opublikowano": "2027-01-01T15:50:00Z",
@@ -3647,106 +3598,6 @@
    "opublikowano": "2027-01-01T15:10:00Z",
    "opublikowano_surowe": "Fri, 01 Jan 2027 16:10:00 +0100",
    "streszczenie": "Tesla w końcu pokazała nowego Optimusa. Roboty grają w piłkę i noszą kanapę, a firma zapewnia, że nikt nimi nie steruje"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Afera z ukrytym skanerem w Claudzie trafia do sądu. Użytkownicy pozywają Anthropic za sprawdzanie ich komputerów",
-   "url": "https://spidersweb.pl/2027/01/claude-szpiegowanie-pozew.html",
-   "opublikowano": "2027-01-01T15:00:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 16:00:00 +0100",
-   "streszczenie": "Afera z ukrytym skanerem w Claudzie trafia do sądu. Użytkownicy pozywają Anthropic za sprawdzanie ich komputerów"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Trump straszy III wojną światową wywołaną z powodu chipów. Po czym robi krok w jej kierunku",
-   "url": "https://spidersweb.pl/2027/01/trump-tajwan-chiny-wojna-procesory.html",
-   "opublikowano": "2027-01-01T08:15:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:15:00 +0100",
-   "streszczenie": "Trump straszy III wojną światową wywołaną z powodu chipów. Po czym robi krok w jej kierunku"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Kasują 12 tys. kierunków studiów, \"bo AI\". Nie ma już miejsca dla humanistów",
-   "url": "https://spidersweb.pl/2027/01/chiny-studia-ai.html",
-   "opublikowano": "2027-01-01T08:00:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 09:00:00 +0100",
-   "streszczenie": "Kasują 12 tys. kierunków studiów, \"bo AI\". Nie ma już miejsca dla humanistów"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Amerykanie chcą wojskowej ochrony na Księżycu. Szykuje się zadyma",
-   "url": "https://spidersweb.pl/2027/01/amerykanie-chca-wojskowej-ochrony-na-ksiezycu-szykuje-sie-zadyma.html",
-   "opublikowano": "2027-01-01T07:45:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:45:00 +0100",
-   "streszczenie": "Amerykanie chcą wojskowej ochrony na Księżycu. Szykuje się zadyma"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Na te jabłka czekałem od lat. Jedno najdroższe, drugie najtańsze",
-   "url": "https://spidersweb.pl/2027/01/apple-topowe-sprzety-2026-iphone-duo-macbook-neo.html",
-   "opublikowano": "2027-01-01T07:30:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:30:00 +0100",
-   "streszczenie": "Na te jabłka czekałem od lat. Jedno najdroższe, drugie najtańsze"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Pod Martwą Wisłą pojadą pociągi. Oby nie skończyło się na tylko dokumentacji",
-   "url": "https://spidersweb.pl/2027/01/pkp-plk-tunel-kolejowy-gdansk.html",
-   "opublikowano": "2027-01-01T07:15:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:15:00 +0100",
-   "streszczenie": "Pod Martwą Wisłą pojadą pociągi. Oby nie skończyło się na tylko dokumentacji"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Rozmawiał z Claude'em, a do drzwi zapukała policja. Wcześniej Anthropic zawiadomił FBI",
-   "url": "https://spidersweb.pl/2027/01/claude-wloch-atak-na-prokuratora.html",
-   "opublikowano": "2027-01-01T07:01:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 08:01:00 +0100",
-   "streszczenie": "Rozmawiał z Claude'em, a do drzwi zapukała policja. Wcześniej Anthropic zawiadomił FBI"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Spędziłem rok w kryzysie pamięci. Kupiłem nowy telefon, ale z resztą się wstrzymałem",
-   "url": "https://spidersweb.pl/2027/01/2026-kryzys-pamieci-dram-podsumowanie.html",
-   "opublikowano": "2027-01-01T06:45:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:45:00 +0100",
-   "streszczenie": "Spędziłem rok w kryzysie pamięci. Kupiłem nowy telefon, ale z resztą się wstrzymałem"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Koniec świata to będzie zwykły i nudny dzień. W ogóle nie liczę na spektakularny finał",
-   "url": "https://spidersweb.pl/2027/01/jaki-bedzie-koniec-swiata-felieton.html",
-   "opublikowano": "2027-01-01T06:30:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:30:00 +0100",
-   "streszczenie": "Koniec świata to będzie zwykły i nudny dzień. W ogóle nie liczę na spektakularny finał"
-  },
-  {
-   "zrodlo": "Spider’s Web",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "W niecały rok zrobiłem ponad 2000 zdjęć. Telefonem pewnie mniej niż 200",
-   "url": "https://spidersweb.pl/2027/01/kodak-fz-55-wrazenia-po-roku.html",
-   "opublikowano": "2027-01-01T06:15:00Z",
-   "opublikowano_surowe": "Fri, 01 Jan 2027 07:15:00 +0100",
-   "streszczenie": "W niecały rok zrobiłem ponad 2000 zdjęć. Telefonem pewnie mniej niż 200"
   },
   {
    "zrodlo": "MamStartup",
@@ -3902,6 +3753,26 @@
    "zrodlo": "CyberDefence24",
    "kategoria": "Tech",
    "region": "poland",
+   "tytul": "Masz zapas gotówki w domu? Atak na bank to kwestia czasu",
+   "url": "https://cyberdefence24.pl/biznes-i-finanse/masz-zapas-gotowki-w-domu-atak-na-bank-to-kwestia-czasu",
+   "opublikowano": "2027-01-02T07:01:01Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:01:01 +0100",
+   "streszczenie": "Banki w Europie czasowo wyłączają aplikacje, ograniczają dostęp do kont i wstrzymują część usług z powodu cyberzagrożeń. Komisja Nadzoru Finansowego ostrzega, że podobne scenariusze trzeba brać pod uwagę również w Polsce. Nie oznacza to, że pieniądze klientów są zagrożone. Problemem może być jednak brak dostępu do nich wtedy, gdy będą potrzebne. Jak się przygotować na taki scenariusz?"
+  },
+  {
+   "zrodlo": "CyberDefence24",
+   "kategoria": "Tech",
+   "region": "poland",
+   "tytul": "Jaki to będzie rok dla polskiego biznesu? Pieniądze, technologie, surowe obowiązki",
+   "url": "https://cyberdefence24.pl/biznes-i-finanse/jaki-to-bedzie-rok-dla-polskiego-biznesu-pieniadze-technologie-surowe-obowiazki",
+   "opublikowano": "2027-01-02T06:12:01Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 07:12:01 +0100",
+   "streszczenie": "Zaledwie 8,4 proc. polskich przedsiębiorstw zatrudniających co najmniej 10 osób korzystało ze sztucznej inteligencji w 2025 roku. Średnia unijna wynosiła w tym czasie 20 proc. To jeden z sygnałów ostrzegawczych dla polskiej gospodarki. Michał Kanownik, prezes Związku Cyfrowa Polska, w rozmowie z CyberDefence24 wskazuje najważniejsze wyzwania na 2027 rok. Mówi o konieczności przyspieszenia inwestycji w cyberbezpieczeństwo, rozwój AI i infrastrukturę cyfrową. Zwraca również uwagę na potrzebę większego zaangażowania prywatnego kapitału i lepszego przygotowania polskich firm do technologicznej tra"
+  },
+  {
+   "zrodlo": "CyberDefence24",
+   "kategoria": "Tech",
+   "region": "poland",
    "tytul": "Korzystasz z dyktafonu AI od Plaud? Wykradziono tajemnice lekarskie, próbki głosu i inne wrażliwe dane",
    "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/korzystasz-z-dyktafonu-ai-od-plaud-wykradziono-tajemnice-lekarskie-probki-glosu-i-inne-wrazliwe-dane",
    "opublikowano": "2027-01-01T13:43:23Z",
@@ -4029,26 +3900,6 @@
    "streszczenie": "Minister infrastruktury Dariusz Klimczak ogłosił osiągnięcie zdolności operacyjnej przez CSIRT Infrastruktura. Zespół Reagowania na Incydenty Bezpieczeństwa Komputerowego odpowiada za trzy sektory: transport, wodę pitną oraz odprowadzanie ścieków."
   },
   {
-   "zrodlo": "CyberDefence24",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Migracja do kryptografii postkwantowej musi przyspieszyć. Agencje alarmują",
-   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/migracja-do-kryptografii-postkwantowej-musi-przyspieszyc-agencje-alarmuja",
-   "opublikowano": "2026-12-31T10:26:19Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 11:26:19 +0100",
-   "streszczenie": "CISA, NSA oraz NIST wezwały do jak najszybszej migracji z czterech popularnych algorytmów kryptograficznych do kryptografii postkwantowej. Jest to efekt najnowszych osiągnięć laboratoriów, które zajmują się bezpieczeństwem informacji. Część z wymienionych algorytmów wykorzystywana jest w kryptowalutach, usługach VPN, podpisach cyfrowych czy HTTPS."
-  },
-  {
-   "zrodlo": "CyberDefence24",
-   "kategoria": "Tech",
-   "region": "poland",
-   "tytul": "Zhakowano platformę dla dorosłych. Mogły wyciec wrażliwe dane użytkowników",
-   "url": "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/zhakowano-platforme-dla-doroslych-mogly-wyciec-wrazliwe-dane-uzytkownikow",
-   "opublikowano": "2026-12-31T09:20:02Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 10:20:02 +0100",
-   "streszczenie": "W wyniku cyberataku na platformę randkową dla dorosłych mogło dojść do wycieku wrażliwych danych na temat użytkowników. Mowa o np. orientacji seksualnej oraz hasłach."
-  },
-  {
    "zrodlo": "Dental Tribune",
    "kategoria": "Stomatologia",
    "region": "world",
@@ -4147,6 +3998,26 @@
    "opublikowano": "2026-12-21T11:48:49Z",
    "opublikowano_surowe": "Mon, 21 Dec 2026 11:48:49 +0000",
    "streszczenie": "Richard Ollive presents a guide to putting together your retirement plan as a private dentist, including incorporating previous NHS employment. Moving from NHS dentistry to private practice can offer more control over both your working life and earning potential. But it also means thinking differently about how you save for retirement. For many dentists, the…"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "100 lat walki z próchnicą. Jak zmienił się stan uzębienia szwedzkich dzieci?",
+   "url": "https://dentonet.pl/lekarz/100-lat-walki-z-prochnica-jak-zmienil-sie-stan-uzebienia-szwedzkich-dzieci/",
+   "opublikowano": "2027-01-02T06:08:19Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:08:19 +0000",
+   "streszczenie": "W ciągu ostatniego stulecia stan uzębienia dzieci i młodzieży ze Szwecji wyraźnie się poprawił. Jeszcze w połowie XX w. 12-latkowie mieli średnio ponad osiem zębów dotkniętych próchnicą, wypełnionych lub utraconych z jej powodu. Obecnie wskaźnik ten wynosi mniej niż jeden. Systematyczny przegląd badań przeprowadzony przez naukowców z Uniwersytetu w Göteborgu pokazuje skalę tych zmian, ale […]"
+  },
+  {
+   "zrodlo": "Dentonet",
+   "kategoria": "Stomatologia",
+   "region": "poland",
+   "tytul": "Podgrzewany tytoń a zdrowie przyzębia. Ryzyko podobne jak przy paleniu papierosów?",
+   "url": "https://dentonet.pl/lekarz/podgrzewany-tyton-a-zdrowie-przyzebia-ryzyko-podobne-jak-przy-paleniu-papierosow/",
+   "opublikowano": "2027-01-02T06:06:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 06:06:00 +0000",
+   "streszczenie": "Produkty tytoniowe do podgrzewania nie muszą być bezpieczniejszą alternatywą dla tradycyjnych papierosów – przynajmniej w kontekście zdrowia przyzębia. Badanie opublikowane w „BMC Oral Health” wykazało, że ich użytkownicy mają podobne niekorzystne parametry periodontologiczne jak osoby palące papierosy. W obu grupach stwierdzono m.in. większą liczbę kieszonek przyzębnych niż u osób niepalących. Produkty tytoniowe do podgrzewania zyskują […]"
   },
   {
    "zrodlo": "Dentonet",
@@ -4279,26 +4150,6 @@
    "streszczenie": "Europejska Federacja Periodontologii (EFP) opublikowała nowe wytyczne kliniczne dotyczące leczenia zapalenia dziąseł wywołanego przez biofilm nazębny. Eksperci podkreślają w nich znaczenie profesjonalnego usuwania płytki bakteryjnej, indywidualnego instruktażu higieny jamy ustnej oraz motywowania pacjentów do regularnej kontroli biofilmu. Wśród zaleceń znalazły się również wskazówki dotyczące szczoteczek elektrycznych, past do zębów i higieny przestrzeni międzyzębowych. Zaczerwienienie, obrzęk […]"
   },
   {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "Implantologia. Czy zachowanie wyrostka zębodołowego po ekstrakcji ogranicza potrzebę augmentacji?",
-   "url": "https://dentonet.pl/lekarz/implantologia-czy-zachowanie-wyrostka-zebodolowego-po-ekstrakcji-ogranicza-potrzebe-augmentacji/",
-   "opublikowano": "2026-12-29T06:03:10Z",
-   "opublikowano_surowe": "Tue, 29 Dec 2026 06:03:10 +0000",
-   "streszczenie": "Zachowanie wyrostka zębodołowego po ekstrakcji ma ograniczać utratę objętości kości i ułatwiać późniejsze leczenie implantologiczne. Skuteczność tej procedury po usunięciu kilku sąsiadujących zębów jest jednak zagadnieniem wymagającym dalszych badań. W nowej analizie sprawdzono, czy korzyści z tej procedury dotyczą również przypadków, w których usunięto kilka sąsiadujących zębów. Uzyskane wyniki wskazują na niższe szanse konieczności późniejszej […]"
-  },
-  {
-   "zrodlo": "Dentonet",
-   "kategoria": "Stomatologia",
-   "region": "poland",
-   "tytul": "UE potrzebuje lepszej opieki zdrowotnej nad seniorami",
-   "url": "https://dentonet.pl/lekarz/ue-potrzebuje-lepszej-opieki-zdrowotnej-nad-seniorami/",
-   "opublikowano": "2026-12-28T06:58:20Z",
-   "opublikowano_surowe": "Mon, 28 Dec 2026 06:58:20 +0000",
-   "streszczenie": "Mieszkańcy UE żyją coraz dłużej, ale nie wszędzie mają równe szanse na zachowanie zdrowia i samodzielności w starszym wieku. Wyrównać te dysproporcje mają programy walki z rakiem i chorobami układu krążenia oraz planowana strategia zdrowia neurologicznego. Samo wyznaczenie standardów jednak nie wystarczy – potrzebne są fundusze na profilaktykę, leczenie i opiekę długoterminową, szczególnie w Europie […]"
-  },
-  {
    "zrodlo": "Reasons to be Cheerful",
    "kategoria": "Dobre",
    "region": "world",
@@ -4402,6 +4253,26 @@
    "zrodlo": "Nauka w Polsce",
    "kategoria": "Dobre",
    "region": "poland",
+   "tytul": "W niedzielę Ziemia znajdzie się najbliżej Słońca",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116647%2Cw-niedziele-ziemia-znajdzie-sie-najblizej-slonca.html",
+   "opublikowano": "2027-01-02T08:10:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:10:00 +0000",
+   "streszczenie": "W niedzielę Ziemia znajdzie się najbliżej Słońca tryton sob., 01/02/2027 - 09:10 2 minuty"
+  },
+  {
+   "zrodlo": "Nauka w Polsce",
+   "kategoria": "Dobre",
+   "region": "poland",
+   "tytul": "Ssaki mają niektóre geny pozwalające na odrastanie kończyn",
+   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116618%2Cssaki-maja-niektore-geny-pozwalajace-na-odrastanie-konczyn.html",
+   "opublikowano": "2027-01-02T08:01:00Z",
+   "opublikowano_surowe": "Sat, 02 Jan 2027 08:01:00 +0000",
+   "streszczenie": "Ssaki mają niektóre geny pozwalające na odrastanie kończyn tryton sob., 01/02/2027 - 09:01 4 minuty"
+  },
+  {
+   "zrodlo": "Nauka w Polsce",
+   "kategoria": "Dobre",
+   "region": "poland",
    "tytul": "Naukowcy: noworoczne postanowienia mają większe szanse powodzenia, niż sądzimy",
    "url": "https://naukawpolsce.pl/aktualnosci/news%2C116653%2Cnaukowcy-noworoczne-postanowienia-maja-wieksze-szanse-powodzenia-niz",
    "opublikowano": "2027-01-01T11:45:00Z",
@@ -4467,26 +4338,6 @@
    "opublikowano": "2026-12-31T11:20:00Z",
    "opublikowano_surowe": "Thu, 31 Dec 2026 11:20:00 +0000",
    "streszczenie": "Domniemany „Matematyczny kamień z Rosetty” udostępniony w kodzie Lean. Trwa weryfikacja tryton czw., 12/31/2026 - 12:20 3 minuty"
-  },
-  {
-   "zrodlo": "Nauka w Polsce",
-   "kategoria": "Dobre",
-   "region": "poland",
-   "tytul": "Stare opony w produkcji stali",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116613%2Cstare-opony-w-produkcji-stali.html",
-   "opublikowano": "2026-12-31T11:11:01Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 11:11:01 +0000",
-   "streszczenie": "Stare opony w produkcji stali tryton czw., 12/31/2026 - 12:11 2 minuty"
-  },
-  {
-   "zrodlo": "Nauka w Polsce",
-   "kategoria": "Dobre",
-   "region": "poland",
-   "tytul": "Eksperci: na początku roku jest więcej zachowań samobójczych; zwracajmy uwagę na sygnały ostrzegawcze",
-   "url": "https://naukawpolsce.pl/aktualnosci/news%2C116637%2Ceksperci-na-poczatku-roku-jest-wiecej-zachowan-samobojczych-zwracajmy-uwage",
-   "opublikowano": "2026-12-31T10:50:00Z",
-   "opublikowano_surowe": "Thu, 31 Dec 2026 10:50:00 +0000",
-   "streszczenie": "Eksperci: na początku roku jest więcej zachowań samobójczych; zwracajmy uwagę na sygnały ostrzegawcze tryton czw., 12/31/2026 - 11:50 4 minuty"
   },
   {
    "zrodlo": "Nauka w Polsce",
